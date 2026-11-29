@@ -1748,5 +1748,42 @@
         "url": "https://beinsure.com/news/united-fidelity-bank-collapse-marks-biggest-us-bank-failure/"
       }
     ]
+  },
+  {
+    "id": "holidayquarter",
+    "m": "business",
+    "mod": "Business model",
+    "title": "The holiday quarter: how to read Black Friday numbers, and what buy now, pay later really costs",
+    "added": "2026-11-29",
+    "layers": [
+      "For many retailers, November and December are the season that decides the year. Rent, wages and warehouses cost roughly the same every month, but sales jump at the end of the year, so the last quarter can carry a large share of annual profit. That is why the days after Thanksgiving get so much attention. In 2026, Adobe Analytics, which measures checkouts on US retail websites, counted $13.1 billion of online spending on Black Friday, up 11.1% from $11.8 billion in 2025, and expects $275.1 billion online across November and December, up 6.7%. Cyber Monday is forecast to be the biggest single day at $15.1 billion. A growing slice of those purchases is paid in installments: Adobe expects buy now, pay later (BNPL) to fund $21.3 billion of holiday spending, up 6.6%, including $807 million on Black Friday and $1.09 billion on Cyber Monday.",
+      "Read every holiday headline with three questions. First, dollars or units? Adobe measures dollars spent. If prices are 3-4% higher than last year, a sales gain of 11% means roughly 7-8% more stuff, not 11%. Economists call the first number nominal and the inflation-adjusted one real. Second, which channel? Online sales have grown faster than total retail for years: in the third quarter of 2026, Census data show e-commerce up 10.4% from a year earlier against 5.6% for all retail, with online at 17.9% of the total. So an online record can partly be shoppers moving from stores to phones; store foot traffic on Black Friday 2026 fell 2.2%, according to PassBy data. Third, at what price? Adobe expected Cyber Week discounts of up to 30% off, with electronics and toys among the deepest. Sales bought with deep markdowns can lift revenue and still cut profit. BNPL works like this: at checkout you split a purchase, usually into four payments over about six weeks, often with no interest if you pay on time. The store pays the BNPL company a fee, typically larger than a card fee, because the option makes shoppers more likely to buy and to buy more. The BNPL company earns from that fee, from late fees, and on longer plans from interest.",
+      "This matters because the same few numbers move stocks, shape hiring and tell you about the economy. When a retailer reports holiday results, look for comparable sales (sales at stores and sites open at least a year, which strips out growth from simply opening more locations), gross margin (did discounting eat the gains?), and inventory (leftover goods mean more markdowns in January). A company can announce record sales and see its stock fall because margins shrank or because the number missed what investors expected. For the economy, strong spending with shrinking real growth can mean households are stretching: Adobe expected Cyber Week online sales of everyday items such as personal hygiene products and clothing basics to run well above September levels, a sign shoppers use deals to stock up on necessities, not just gifts. BNPL adds a blind spot: many plans have not shown up fully on credit reports, so neither lenders nor the shopper always see how many are open at once.",
+      "Treat a holiday sales record as a starting point, not a verdict. Subtract inflation, ask whether the money moved channels rather than grew, and check whether the discounts left any profit. For your own spending, an installment plan is a loan with a short fuse: it is cheap if every payment is made on time and expensive once a late fee or a missed payment hits, and the danger is not one plan but five, each small enough to ignore. A simple rule is to add up all open plans as if they were one card balance and ask whether you would carry that balance on a card.",
+      [
+        "Is this sales number in dollars or in units, and what was inflation over the same year?",
+        "Did sales grow overall, or did they move from stores to online?",
+        "How deep were the discounts, and what happened to gross margin and inventory?",
+        "If I add up every installment plan I have open, what is the total, and when is each payment due?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Adobe, US holiday shopping season to hit record $275.1 billion online, Sept 28, 2026",
+        "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+      },
+      {
+        "name": "MarketReview, Black Friday online spending hits record $13.1 billion, up 11.1%, Nov 28, 2026",
+        "url": "https://www.marketreview.com/news/black-friday-online-spending-2026/"
+      },
+      {
+        "name": "Latin Times, Record online sales, declining store traffic: the hidden story behind Black Friday 2026, Nov 28, 2026",
+        "url": "https://www.latintimes.com/us-black-friday-online-spending-record-essentials-601969"
+      },
+      {
+        "name": "PolicyRix, Black Friday beats forecast at $13.1 billion: reading the numbers, Nov 28, 2026",
+        "url": "https://www.policyrix.com/news/2026-11-28/black-friday-2026-online-spending-13-1-billion-adobe-results-analysis"
+      }
+    ]
   }
 ]

@@ -2029,5 +2029,87 @@
         "url": "https://quartr.com/events/mercadolibre-inc-meli-q3-2026_3ePJ0Q3l"
       }
     ]
+  },
+  {
+    "ticker": "RKLB",
+    "name": "Rocket Lab",
+    "country": "United States",
+    "sector": "Industrials",
+    "theme": "Space launch, satellites and spacecraft parts",
+    "what": "Rocket Lab launches small satellites on its Electron rocket, builds spacecraft and their components for NASA, the US military and commercial customers, and is developing a larger reusable rocket called Neutron.",
+    "past": {
+      "label": "Revenue, Q3 2025",
+      "value": "$155 M",
+      "detail": "A year earlier, in the quarter to September 2025, Rocket Lab had revenue of $155.1 million and a net loss of $18.3 million."
+    },
+    "current": {
+      "label": "Revenue, Q3 2026",
+      "value": "$268 M",
+      "growth": 72.7,
+      "detail": "Record revenue of $267.8 million rose 73% from a year earlier and $34 million from the prior quarter. Gross profit was $90.1 million, about a 33.6% margin; the non-GAAP gross margin was 38.4%, down from 41.9%. The net loss widened to $79.7 million ($0.12 per share), including a $27.3 million loss on retiring debt and $21.3 million of costs for its pending Iridium deal; adjusted EBITDA was a loss of $18.0 million, narrower than $26.3 million a year earlier."
+    },
+    "future": {
+      "label": "Backlog, Sept 30, 2026",
+      "value": "$3.57 B",
+      "detail": "Backlog rose 52% in one quarter to a record $3.57 billion, including a record 117 launches, after nearly $1 billion of new launch contracts and $470 million of new space systems contracts. Guidance for Q4 2026 is revenue of $270-290 million, a non-GAAP gross margin of 39-41% and an adjusted EBITDA loss of $14-20 million. Neutron's first launch is now targeted for no earlier than 2027, with 16 Neutron missions already booked."
+    },
+    "drivers": [
+      "Revenue up 73% to a record $268 million in Q3 2026",
+      "Backlog up 52% in a quarter to $3.57 billion",
+      "Over $515 million of Neutron launch contracts signed in Q3",
+      "More than 55 spacecraft in production for NASA, the Space Development Agency, the US Space Force and companies",
+      "About $4.45 billion of cash on Sept 30, 2026, after raising $3.9 billion by selling new shares"
+    ],
+    "risks": [
+      "Still loss-making: net loss of $79.7 million in Q3 2026",
+      "Neutron's first launch slipped to no earlier than 2027",
+      "Share sales of $3.9 billion in nine months dilute existing owners",
+      "Large pending acquisition of Iridium Communications must be integrated",
+      "Non-GAAP gross margin fell to 38.4% from 41.9%",
+      "Heavy reliance on government space and defense budgets"
+    ],
+    "watch": [
+      "Neutron test milestones and first launch date",
+      "Whether backlog keeps turning into revenue at the guided pace",
+      "Gross margin moving into the guided 39-41% range",
+      "Closing and integration of the Iridium deal",
+      "Path from adjusted EBITDA losses to breakeven"
+    ],
+    "why": "Rocket Lab is one of the few companies outside SpaceX that both launches rockets regularly and builds the satellites and parts that ride on them, so it can sell a customer the whole mission. Revenue grew 73% in Q3 2026 and backlog jumped 52% to $3.57 billion as defense and commercial customers booked launches and spacecraft. It is still losing money and has funded its growth by selling large amounts of new stock.",
+    "expect": {
+      "company": [
+        "Q4 2026 revenue of $270-290 million (Nov 9, 2026)",
+        "Q4 2026 non-GAAP gross margin of 39-41% and adjusted EBITDA loss of $14-20 million (Nov 9, 2026)",
+        "Neutron first launch no earlier than 2027 (Nov 9, 2026)"
+      ],
+      "analysts": [
+        "Q3 revenue beat consensus of about $257 million, but the loss per share was wider than expected and shares fell more than 5% in premarket trading (Finviz, Nov 10, 2026)",
+        "Q4 revenue consensus midpoint of about $265.5 million, below the company's $280 million guidance midpoint (Finviz, Nov 10, 2026)"
+      ]
+    },
+    "scenarios": {
+      "bull": "Neutron flies successfully in 2027, the backlog converts to revenue on schedule, margins rise as more parts are made in-house, and the Iridium deal adds steady satellite service revenue.",
+      "base": "Revenue keeps growing with the backlog, losses narrow slowly, and Neutron's first flight lands sometime in 2027.",
+      "bear": "Neutron slips again or fails early tests, government budgets shift, integration costs from the Iridium deal weigh on results, and more share sales dilute owners further."
+    },
+    "updated": "2026-11-29",
+    "radar": {
+      "added": "2026-11-29",
+      "why": "Revenue rose 73% to a record $268 million in Q3 2026 and backlog jumped 52% in a single quarter to $3.57 billion, as launch and spacecraft orders from defense and commercial customers piled up (Rocket Lab, Nov 9, 2026)."
+    },
+    "sources": [
+      {
+        "name": "Rocket Lab, Third quarter 2026 financial results (Form 8-K exhibit 99.1), Nov 9, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000073/rklb-11092026ex991.htm"
+      },
+      {
+        "name": "Finviz, Rocket Lab shares fall over 5% after Q3 earnings miss despite 73% revenue growth and record backlog, Nov 10, 2026",
+        "url": "https://finviz.com/news/419807/rocket-lab-shares-fall-over-5-after-q3-earnings-miss-despite-73-revenue-growth-and-record-backlog"
+      },
+      {
+        "name": "24/7 Wall St., Rocket Lab Q3 2026: record backlog jumps 52% as revenue surges 73%, Nov 9, 2026",
+        "url": "https://247wallst.com/cards/rocket-lab-q3-2026-earnings-rklb-01m712hck90bj2bj3d6f4jpjy4"
+      }
+    ]
   }
 ]

@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-11-29-black-friday-online-record",
+    "date": "2026-11-29",
+    "kind": "Signal",
+    "m": "economy",
+    "title": "Americans spend a record $13.1 billion online on Black Friday",
+    "stat": "$13.1B",
+    "statLabel": "US online spending on Black Friday, Nov 27, 2026, up 11.1% from 2025 (Adobe Analytics)",
+    "body": "Shoppers spent $13.1 billion online on Black Friday, up 11.1% from $11.8 billion a year earlier and about $200 million above Adobe's September forecast of $12.9 billion. Adobe tracks checkouts on US retail websites, so the figure counts dollars, not items, and leaves out spending in stores, where foot traffic fell 2.2% from last year according to PassBy data cited by Latin Times. Buy now, pay later plans carried $807 million of Black Friday spending in Adobe's forecast, and Adobe expects $21.3 billion of the season's purchases to be split into installments, up 6.6%, with 82% of that done on phones. Adobe still expects the full November-December season to reach $275.1 billion online, up 6.7%, with Cyber Monday the biggest day at $15.1 billion.",
+    "why": "A record in dollars is not the same as a record in goods: with prices still rising, part of the 11.1% is inflation, and the steady move from stores to screens means online growth overstates total spending. For a business, the holiday quarter can decide the whole year's profit, so how deep the discounts were matters as much as sales. For your own money, an installment plan is still borrowing: four small payments are easy to stack across several stores and hard to see in one place.",
+    "lessons": [
+      "holidayquarter",
+      "inflation",
+      "gooddebt"
+    ],
+    "sources": [
+      {
+        "name": "MarketReview, Black Friday online spending hits record $13.1 billion, up 11.1%, Nov 28, 2026",
+        "url": "https://www.marketreview.com/news/black-friday-online-spending-2026/"
+      },
+      {
+        "name": "Adobe, US holiday shopping season to hit record $275.1 billion online, Sept 28, 2026",
+        "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+      },
+      {
+        "name": "Latin Times, Record online sales, declining store traffic: the hidden story behind Black Friday 2026, Nov 28, 2026",
+        "url": "https://www.latintimes.com/us-black-friday-online-spending-record-essentials-601969"
+      }
+    ]
+  },
+  {
     "id": "2026-11-28-united-fidelity-bank-fails",
     "date": "2026-11-28",
     "kind": "Signal",

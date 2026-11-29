@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "assets": [
     {
       "id": "gold",
@@ -40,21 +40,17 @@
         "code": "XAG"
       },
       "context": {
-        "value": "$40.67/oz",
-        "label": "Spot silver bid, Nov 25, 2026 (2:41 pm ET)",
-        "detail": "Silver fell from about $50 on Nov 12 to 14-month lows near $41, pressured by expected Fed rate hikes and a selloff in tech stocks. It swings harder than gold: it jumped 5% on Nov 23 during a brief tech rally, then gave it back.",
+        "value": "$43.70/oz",
+        "label": "Silver, Nov 27, 2026",
+        "detail": "Silver bounced to $43.70, up 6.5% for the week, from 14-month lows near $41 on Nov 25, as gold also recovered from its lowest level in about a year. It remains well below the roughly $50 of Nov 12, with expected Fed rate hikes still weighing on metals.",
         "sources": [
           {
-            "name": "Kitco, Precious metals text quotes, Nov 25, 2026",
-            "url": "https://www.kitco.com/price/precious-metals/text-quotes"
+            "name": "Marketcalls, Weekly roundup 28 November 2026: TCS jumps, Nifty run ends, Nov 28, 2026",
+            "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-28-november-2026.html"
           },
           {
-            "name": "Trading Economics, Silver news stream, Nov 13-25, 2026",
-            "url": "https://tradingeconomics.com/commodity/silver/news/601262"
-          },
-          {
-            "name": "Khaleej Times, Gold drops 3% to over one-year low, Nov 12, 2026",
-            "url": "https://www.khaleejtimes.com/business/gold-drops-3-to-over-one-year-low-as-fading-middle-east-peace-hopes-fan-inflation-fears"
+            "name": "The Rio Times, Global economy briefing, Nov 28, 2026",
+            "url": "https://www.riotimesonline.com/global-economy-briefing-november-28-2026/"
           }
         ]
       }
@@ -140,13 +136,13 @@
       "unit": "US$ per million BTU (Henry Hub futures)",
       "what": "Heats homes and runs power plants. US prices depend on weather, storage levels and how much is exported as LNG.",
       "context": {
-        "value": "about $3.67/MMBtu",
-        "label": "US natural gas futures (Henry Hub), Nov 24, 2026",
-        "detail": "US gas prices rose toward nine-month highs as storage fell by a larger-than-expected 24 billion cubic feet in the week to Nov 20 and LNG exports stayed strong. Record production and mild weather forecasts limit the gains.",
+        "value": "about $3.52/MMBtu",
+        "label": "US natural gas futures (Henry Hub), Nov 26, 2026",
+        "detail": "Gas slipped from a more than nine-month high near $3.70 reached on Nov 25 as forecasts turned milder, even though storage fell by 24 billion cubic feet in the week to Nov 20, leaving 3.858 trillion cubic feet in the ground. Prices swung more than 6% in a day earlier in the week on changing weather forecasts.",
         "sources": [
           {
-            "name": "Trading Economics, Natural gas news stream, Nov 16-25, 2026",
-            "url": "https://tradingeconomics.com/commodity/natural-gas/news/601655"
+            "name": "Trading Economics, Natural gas news stream, Nov 23-26, 2026",
+            "url": "https://tradingeconomics.com/commodity/natural-gas/news/505925"
           }
         ]
       }
@@ -201,13 +197,17 @@
       "unit": "Index vs six major currencies",
       "what": "Measures the dollar against the euro, yen, pound and others. A stronger dollar makes imports cheaper for Americans and dollar debts heavier for other countries.",
       "context": {
-        "value": "about 103.8",
-        "label": "US dollar index, Nov 25, 2026",
-        "detail": "The dollar climbed to its highest level since April 2025 in mid-November as Fed officials signaled more rate hikes to fight inflation. Higher US rates attract money into dollars, and safe-haven buying during the stock selloff and new tariffs added support.",
+        "value": "about 104.0",
+        "label": "US dollar index, Nov 27, 2026",
+        "detail": "The dollar index rose 0.36% to 104.035 on Friday, near its highest since April 2025, as markets priced in a December Fed rate hike after core PCE inflation reached 3.3%. Higher expected US rates draw money into dollars.",
         "sources": [
           {
-            "name": "Trading Economics, Dollar news stream, Nov 17-25, 2026",
-            "url": "https://tradingeconomics.com/united-states/currency/news/601984"
+            "name": "The Rio Times, Global economy briefing, Nov 28, 2026",
+            "url": "https://www.riotimesonline.com/global-economy-briefing-november-28-2026/"
+          },
+          {
+            "name": "Marketcalls, Weekly roundup 28 November 2026: TCS jumps, Nifty run ends, Nov 28, 2026",
+            "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-28-november-2026.html"
           }
         ]
       }
@@ -327,13 +327,17 @@
       "unit": "Index points",
       "what": "225 large Japanese companies. Moves with the yen, exports and chip stocks.",
       "context": {
-        "value": "57,002",
-        "label": "Nikkei 225 close, Nov 25, 2026",
-        "detail": "The Nikkei fell 2.8% on Nov 25 and is down from about 61,100 on Nov 13, as Wall Street's AI selloff hit Japanese chip and tech stocks such as SoftBank. New US tariff plans on China, the EU and other economies added pressure.",
+        "value": "58,711",
+        "label": "Nikkei 225 close, Nov 27, 2026",
+        "detail": "The Nikkei rebounded 4.0% over the week to 58,711, recovering from the Nov 25 drop to about 57,000 as the global AI and chip rally returned. It is still below the roughly 61,100 level of mid-November.",
         "sources": [
           {
-            "name": "Trading Economics, Nikkei 225 news stream, Nov 13-25, 2026",
-            "url": "https://tradingeconomics.com/japan/stock-market/news/600983"
+            "name": "Marketcalls, Weekly roundup 28 November 2026: TCS jumps, Nifty run ends, Nov 28, 2026",
+            "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-28-november-2026.html"
+          },
+          {
+            "name": "The Rio Times, Global economy briefing, Nov 28, 2026",
+            "url": "https://www.riotimesonline.com/global-economy-briefing-november-28-2026/"
           }
         ]
       }
@@ -365,13 +369,17 @@
       "unit": "Index points",
       "what": "Korea's main index, dominated by chipmakers such as Samsung and SK Hynix, so it swings with the AI chip cycle.",
       "context": {
-        "value": "4,697",
-        "label": "KOSPI close, Nov 25, 2026",
-        "detail": "The KOSPI fell 6.2% on Nov 25 after jumping 6.3% the day before, driven by swings in chipmakers Samsung Electronics and SK Hynix. It hit a ten-month low on Nov 23 on AI worries and fears of tighter US chip export rules, and South Korea is among 16 partners facing new US import duties.",
+        "value": "4,916",
+        "label": "KOSPI close, Nov 27, 2026",
+        "detail": "Korea's market jumped 4.3% on Friday, Nov 27, to 4,916, after the 6.2% fall on Nov 25, as chip stocks recovered with the global AI rally. The weekly gain was only about 0.9%, showing how violently the market is swinging with Samsung and SK Hynix.",
         "sources": [
           {
-            "name": "Trading Economics, South Korea stock market news stream, Nov 23-25, 2026",
-            "url": "https://tradingeconomics.com/south-korea/stock-market/news/501560"
+            "name": "The Rio Times, Global economy briefing, Nov 28, 2026",
+            "url": "https://www.riotimesonline.com/global-economy-briefing-november-28-2026/"
+          },
+          {
+            "name": "Marketcalls, Weekly roundup 28 November 2026: TCS jumps, Nifty run ends, Nov 28, 2026",
+            "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-28-november-2026.html"
           }
         ]
       }

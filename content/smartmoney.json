@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -287,6 +287,18 @@
     }
   ],
   "flows": [
+    {
+      "title": "Foreign investors bought Indian stocks for 19 sessions in a row",
+      "stat": "₹17,630 cr",
+      "statLabel": "Net purchases of Indian shares by foreign institutional investors, week to Nov 27, 2026",
+      "detail": "Foreign institutions bought a net ₹17,629.73 crore of Indian shares in the holiday-shortened week, extending a 19-session buying streak after ₹32,647 crore the week before, even as the Nifty 50 fell 0.75% and the rupee firmed to about 92.99 per dollar. Local institutions bought a net ₹6,332.90 crore. Investors are positioning ahead of the RBI's Dec 4 decision, where most economists expect a rate hike after inflation crossed 6%.",
+      "sources": [
+        {
+          "name": "Marketcalls, Weekly roundup 28 November 2026: TCS jumps, Nifty run ends, Nov 28, 2026",
+          "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-28-november-2026.html"
+        }
+      ]
+    },
     {
       "title": "Speculators sold copper for seven straight weeks",
       "stat": "$10.8B",
