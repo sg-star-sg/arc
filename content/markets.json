@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "assets": [
     {
       "id": "gold",
@@ -13,17 +13,13 @@
         "code": "XAU"
       },
       "context": {
-        "value": "$3,582/oz",
-        "label": "Spot gold, Nov 26, 2026 (about 05:30 UTC)",
-        "detail": "Gold touched an intraday low of $3,427 on Nov 25, its lowest in about 15 months, then recovered to close near $3,600 as short sellers covered. Expectations of a December Fed rate hike after hot inflation data keep the dollar firm and weigh on metals that pay no income.",
+        "value": "about $3,655/oz",
+        "label": "Spot gold, Nov 30, 2026 (morning in Europe)",
+        "detail": "Gold touched $3,700 early on Monday, then traded near $3,655. It gained over 3% last week, rebounding from 15-month lows, but is still down about 15% this year and has been moving with stocks.",
         "sources": [
           {
-            "name": "Centrino Capital, Market news, Nov 26, 2026",
-            "url": "https://centrinocapital.com/insights/market-news-2026-11-26"
-          },
-          {
-            "name": "Saxo Bank, Market Quick Take, Nov 26, 2026",
-            "url": "https://home.saxo/en-gb/content/articles/macro/market-quick-take---nasdaq-briefly-hits-bear-market-territory-before-paring-losses---26-november-2026-26112026"
+            "name": "XTB, Morning wrap: market gains, AI optimism returns, Nov 30, 2026",
+            "url": "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-market-gains-ai-optimism-eeturns-30-11-2026"
           }
         ]
       }
@@ -117,13 +113,21 @@
       "unit": "US$ per barrel (futures)",
       "what": "The global oil benchmark. Moves with supply decisions by OPEC+, conflict in the Gulf, and demand from China and the US.",
       "context": {
-        "value": "$90.84/bbl",
-        "label": "Brent crude, Nov 27, 2026",
-        "detail": "Brent fell about 4% on Friday to around $91 in thin holiday trading. US commercial crude stocks rose 1.1 million barrels to 418.9 million in the week to Nov 20, and gasoline stocks rose 1.7 million barrels.",
+        "value": "$92.19/bbl",
+        "label": "Brent crude (February contract), early Nov 30, 2026",
+        "detail": "Brent rose 1.5% on Monday after OPEC+ left output targets unchanged and put off 2027 quotas until June. The expiring January contract lost nearly 20% in November as Gulf supply recovered toward 75-85% of pre-war levels, Russian exports rose and the IEA projected a surplus.",
         "sources": [
           {
-            "name": "The Rio Times, Global economy briefing, Nov 28, 2026",
-            "url": "https://www.riotimesonline.com/global-economy-briefing-november-28-2026/"
+            "name": "AP via WSLS, Asian markets advance following last week's recovery on Wall Street, Nov 30, 2026",
+            "url": "https://www.wsls.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/"
+          },
+          {
+            "name": "XTB, Morning wrap: market gains, AI optimism returns, Nov 30, 2026",
+            "url": "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-market-gains-ai-optimism-eeturns-30-11-2026"
+          },
+          {
+            "name": "TMGM, Daily Financial Breakfast: OPEC+ delays quotas, Nov 30, 2026",
+            "url": "https://www.tmgm.com/en/analysis/market-insight/morning-brief-2026-11-29"
           }
         ]
       }
@@ -327,17 +331,17 @@
       "unit": "Index points",
       "what": "225 large Japanese companies. Moves with the yen, exports and chip stocks.",
       "context": {
-        "value": "58,711",
-        "label": "Nikkei 225 close, Nov 27, 2026",
-        "detail": "The Nikkei rebounded 4.0% over the week to 58,711, recovering from the Nov 25 drop to about 57,000 as the global AI and chip rally returned. It is still below the roughly 61,100 level of mid-November.",
+        "value": "60,071",
+        "label": "Nikkei 225 close, Nov 30, 2026",
+        "detail": "The Nikkei rose 2.3% to 60,070.75, up about 17% this year, as Asian markets followed Wall Street's best week since its correction. The yen stayed weak near 159.7 per dollar despite a hawkish tone from Bank of Japan Governor Ueda.",
         "sources": [
           {
-            "name": "Marketcalls, Weekly roundup 28 November 2026: TCS jumps, Nifty run ends, Nov 28, 2026",
-            "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-28-november-2026.html"
+            "name": "AP via WSLS, Asian markets advance following last week's recovery on Wall Street, Nov 30, 2026",
+            "url": "https://www.wsls.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/"
           },
           {
-            "name": "The Rio Times, Global economy briefing, Nov 28, 2026",
-            "url": "https://www.riotimesonline.com/global-economy-briefing-november-28-2026/"
+            "name": "XTB, Morning wrap: market gains, AI optimism returns, Nov 30, 2026",
+            "url": "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-market-gains-ai-optimism-eeturns-30-11-2026"
           }
         ]
       }
@@ -369,17 +373,17 @@
       "unit": "Index points",
       "what": "Korea's main index, dominated by chipmakers such as Samsung and SK Hynix, so it swings with the AI chip cycle.",
       "context": {
-        "value": "4,916",
-        "label": "KOSPI close, Nov 27, 2026",
-        "detail": "Korea's market jumped 4.3% on Friday, Nov 27, to 4,916, after the 6.2% fall on Nov 25, as chip stocks recovered with the global AI rally. The weekly gain was only about 0.9%, showing how violently the market is swinging with Samsung and SK Hynix.",
+        "value": "5,221",
+        "label": "KOSPI close, Nov 30, 2026",
+        "detail": "Korea's market jumped 6.2% on Monday to 5,221.17, after authorities expanded the market stabilization fund by $8 billion and chip stocks rallied. Taiwan's Taiex rose 4.6% the same day.",
         "sources": [
           {
-            "name": "The Rio Times, Global economy briefing, Nov 28, 2026",
-            "url": "https://www.riotimesonline.com/global-economy-briefing-november-28-2026/"
+            "name": "AP via WSLS, Asian markets advance following last week's recovery on Wall Street, Nov 30, 2026",
+            "url": "https://www.wsls.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/"
           },
           {
-            "name": "Marketcalls, Weekly roundup 28 November 2026: TCS jumps, Nifty run ends, Nov 28, 2026",
-            "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-28-november-2026.html"
+            "name": "XTB, Morning wrap: market gains, AI optimism returns, Nov 30, 2026",
+            "url": "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-market-gains-ai-optimism-eeturns-30-11-2026"
           }
         ]
       }
@@ -396,17 +400,13 @@
         "code": "bitcoin"
       },
       "context": {
-        "value": "about $60,700",
-        "label": "Bitcoin, Nov 26, 2026",
-        "detail": "Bitcoin hovered near $60,000, close to its lowest since September 2024. Bitcoin funds lost $453.1 million on Nov 25, a seventh straight day of outflows, mostly from BlackRock's IBIT.",
+        "value": "about $59,900",
+        "label": "Bitcoin, Nov 30, 2026 (morning in Europe)",
+        "detail": "Bitcoin rose 1.2% to about $59,900 and ether 2% to about $1,670 as stocks rallied, after a run of outflows from bitcoin funds in late November.",
         "sources": [
           {
-            "name": "Saxo Bank, Market Quick Take, Nov 26, 2026",
-            "url": "https://home.saxo/en-gb/content/articles/macro/market-quick-take---nasdaq-briefly-hits-bear-market-territory-before-paring-losses---26-november-2026-26112026"
-          },
-          {
-            "name": "Hyperdash, Midday Market Overview, Nov 26, 2026",
-            "url": "https://hyperdash.com/news/european-stocks-rally-as-us-markets-close-for-thanksgiving-oil-jumps-on-red-sea-strike"
+            "name": "XTB, Morning wrap: market gains, AI optimism returns, Nov 30, 2026",
+            "url": "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-market-gains-ai-optimism-eeturns-30-11-2026"
           }
         ]
       }

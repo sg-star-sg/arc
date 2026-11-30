@@ -1785,5 +1785,42 @@
         "url": "https://www.policyrix.com/news/2026-11-28/black-friday-2026-online-spending-13-1-billion-adobe-results-analysis"
       }
     ]
+  },
+  {
+    "id": "landedcost",
+    "m": "world",
+    "mod": "Commodities",
+    "title": "Freight, insurance and landed cost: why the price on the screen is not what anyone pays",
+    "added": "2026-11-30",
+    "layers": [
+      "A benchmark price like Brent is the price of oil at one place and time: a cargo loaded at a terminal in the North Sea. Nobody's refinery sits there. Between the seller's tank and the buyer's tank the oil has to be shipped, insured, financed and unloaded, and each step costs money. The total the buyer pays to get the goods into their own hands is called the landed cost. The amount the seller keeps after paying to get the goods to market is called the netback. The benchmark sits between the two, and in calm times the gaps are small enough to ignore. In late 2026 they are not: on Nov 29 seven OPEC+ producers said shipping and insurance costs had reached more than one third of the value of the oil itself.",
+      "Contracts spell out who pays for what using standard trade terms. Under FOB (free on board), the seller's job ends when the cargo is loaded; the buyer arranges and pays for the ship and insurance. Under CIF (cost, insurance and freight), the seller pays to ship and insure the cargo to the buyer's port and builds that into the price. On top of normal hull insurance, ships entering a war zone pay an additional war risk premium, quoted as a percentage of the ship's value for a single voyage or a seven-day period. A committee of Lloyd's and other London underwriters, the Joint War Committee, lists the waters that count as high risk, and the Strait of Hormuz is on that list. Before the 2026 Gulf war the premium there was around 0.25% of hull value, about $250,000 for a $100 million tanker. Reported rates hit 7.5% to 10% in July, and Lloyd's List data put them at 7% to 9% per voyage on Nov 9, roughly $8 million for the same ship. The cargo needs its own war cover too, which Argus put at 10% to 20% of cargo value at the March peak. A very large tanker carries about 2 million barrels, so an $8 million hull premium alone adds about $4 a barrel before freight, cargo cover or delays.",
+      "These costs move money between buyers and sellers without showing up in the benchmark. When it costs more to get Gulf oil out, Gulf producers must sell at a discount to compete with oil from safer routes, so their netback falls even if Brent is flat, while refiners near safe supply gain. That is why the same OPEC+ statement could complain about costs while Brent fell nearly 20% in November. Volumes fall too: UKMTO counted 308 crossings of the Strait in the seven days to Nov 11, about 65% below pre-war levels, as some owners decide no premium is worth the risk. Any business that imports goods faces the same logic. A cheaper supplier abroad can lose to a dearer one nearby once freight, insurance, duties and the cash tied up in weeks at sea are added. Comparing quotes on different terms (one FOB, one delivered) compares two different things.",
+      "Always ask what a price includes and where it applies. A commodity's headline price, a supplier's quote or a company's selling price can hide large costs that someone else is paying. For investors, the question is who carries those costs: a producer stuck behind a dangerous route, a shipowner earning record rates, an insurer collecting premiums but exposed to big losses, or a buyer who can switch suppliers. For a business, compare suppliers on landed cost, not on the quote, and read the trade term on every contract.",
+      [
+        "Is this price FOB or delivered, and who pays for freight, insurance and delays?",
+        "What is the netback to the producer after transport and insurance, and how has it changed?",
+        "How much of the cost could disappear quickly if the risk eased, and who would gain?",
+        "Could a nearer or safer supplier beat a cheaper one on landed cost?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "GSM Global News (Interfax), Seven OPEC+ countries to end monthly meetings, Nov 30, 2026",
+        "url": "https://gsmglobalnews.com/article/d20261130-opecseven1.html"
+      },
+      {
+        "name": "Global Oil Shock, War risk premium on tankers: what AWRP costs, updated Sept 17, 2026",
+        "url": "https://globaloilshock.com/en/glossary/war-risk-premium/"
+      },
+      {
+        "name": "House of Saud, Iran's Navy says 1 of 3 tankers hit mine and caught fire in Hormuz, Nov 29, 2026",
+        "url": "https://houseofsaud.com/iran-navy-tanker-mine-hormuz-nov28/"
+      },
+      {
+        "name": "Al Jazeera, US official says Hormuz insurance hits $64m: is the strait really open?, Nov 18, 2026",
+        "url": "https://www.aljazeera.com/news/2026/11/18/us-official-says-hormuz-insurance-hits-64m-is-the-strait-really-open"
+      }
+    ]
   }
 ]

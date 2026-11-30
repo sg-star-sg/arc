@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -417,6 +417,34 @@
     }
   ],
   "insiders": [
+    {
+      "company": "Coherent",
+      "ticker": "COHR",
+      "who": "Stephen Pagliuca, director",
+      "what": "Bought 251,910 shares at $183.70-$221.52, about $49.9 million",
+      "date": "2026-11-24",
+      "detail": "The purchases were made in 25 transactions from Nov 20 to 24 and reported on two Form 4s, not under a pre-set trading plan. Coherent makes lasers and optical parts used in AI data center networks. A director spending this much signals confidence, not that the price is right.",
+      "sources": [
+        {
+          "name": "Insider Flow, week of November 21-28, 2026 (Amber Voss, Substack)",
+          "url": "https://amberallocates.substack.com/p/insider-flow-week-of-november-2128"
+        }
+      ]
+    },
+    {
+      "company": "Borr Drilling",
+      "ticker": "BORR",
+      "who": "Tor Olav Trøim, director",
+      "what": "Bought 10 million shares at $3.38-$3.94, about $34.4 million",
+      "date": "2026-11-24",
+      "detail": "He bought 9 million shares at an average $3.38 on Nov 20 and 1 million at $3.94 on Nov 24, with no trading plan. Borr owns offshore drilling rigs that oil companies rent, so its fortunes follow oil producers' spending.",
+      "sources": [
+        {
+          "name": "Insider Flow, week of November 21-28, 2026 (Amber Voss, Substack)",
+          "url": "https://amberallocates.substack.com/p/insider-flow-week-of-november-2128"
+        }
+      ]
+    },
     {
       "company": "Palantir Technologies",
       "ticker": "PLTR",

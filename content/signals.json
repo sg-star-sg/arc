@@ -1,5 +1,38 @@
 [
   {
+    "id": "2026-11-30-opec-delays-2027-quotas",
+    "date": "2026-11-30",
+    "kind": "Signal",
+    "m": "world",
+    "title": "OPEC+ puts off its 2027 oil quotas as members fight over capacity",
+    "stat": "1/3+",
+    "statLabel": "Shipping and insurance costs as a share of the oil's own value, per seven OPEC+ producers, Nov 29, 2026",
+    "body": "At a video meeting on Sunday, Nov 29, OPEC+ left production targets unchanged and disclosed no output plan for 2027. Members could not agree on how much each country can pump, which is the baseline for its quota, so the group will finish a review of production capacity by March 2027 and set quotas in June; Reuters reported Iraq held up the review while pressing for a higher allocation. The seven core producers (Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman) also said they will stop meeting monthly, because the 3.85 million barrels a day of voluntary cuts made in 2023 were fully restored by September 2026. Their statement warned that attacks on energy infrastructure have pushed shipping and insurance costs to more than a third of the value of the oil itself. Brent rose 1.5% to $92.19 on Monday after losing nearly 20% in November.",
+    "why": "With no new quota decision until mid-2027, the oil price will be set more by war damage, shipping lanes and demand than by OPEC+ policy, so expect bigger swings at the pump and in heating bills. Quotas tied to capacity also give each member a reason to overstate what it can produce, which makes the cartel harder to hold together. And when freight and insurance can cost a third of a cargo's value, the price on the screen is not what buyers pay or sellers keep.",
+    "lessons": [
+      "landedcost",
+      "oil"
+    ],
+    "sources": [
+      {
+        "name": "GSM Global News (Interfax), Seven OPEC+ countries to end monthly meetings, Nov 30, 2026",
+        "url": "https://gsmglobalnews.com/article/d20261130-opecseven1.html"
+      },
+      {
+        "name": "TMGM, Daily Financial Breakfast: OPEC+ delays quotas, Nov 30, 2026",
+        "url": "https://www.tmgm.com/en/analysis/market-insight/morning-brief-2026-11-29"
+      },
+      {
+        "name": "MUFG Research, Oil update: OPEC+ passes on production decisions for 2027, Nov 30, 2026",
+        "url": "https://www.mufgresearch.com/commodities/commodities-update-november-30-2026"
+      },
+      {
+        "name": "AP via WSLS, Asian markets advance following last week's recovery on Wall Street, Nov 30, 2026",
+        "url": "https://www.wsls.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/"
+      }
+    ]
+  },
+  {
     "id": "2026-11-29-black-friday-online-record",
     "date": "2026-11-29",
     "kind": "Signal",

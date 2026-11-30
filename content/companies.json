@@ -2111,5 +2111,85 @@
         "url": "https://247wallst.com/cards/rocket-lab-q3-2026-earnings-rklb-01m712hck90bj2bj3d6f4jpjy4"
       }
     ]
+  },
+  {
+    "ticker": "5803",
+    "yahoo": "5803.T",
+    "name": "Fujikura",
+    "country": "Japan",
+    "sector": "Industrials",
+    "theme": "Optical fiber and connectors that wire AI data centers",
+    "what": "Fujikura, listed in Tokyo as 5803, makes optical fiber, cables and connectors that link servers in data centers and telecom networks, along with power cables, electronic parts and automotive wiring.",
+    "past": {
+      "label": "Operating profit, first half FY2025",
+      "value": "¥90.2 B",
+      "detail": "In the six months to September 2025, net sales were ¥559.0 billion, operating profit ¥90.2 billion and net profit ¥67.1 billion."
+    },
+    "current": {
+      "label": "Operating profit, first half FY2026",
+      "value": "¥235.0 B",
+      "growth": 160.6,
+      "detail": "In the six months to September 2026, net sales rose 55.2% to ¥867.4 billion and operating profit rose 160.6% to ¥235.0 billion, an operating margin of about 27%. Net profit rose 168.5% to ¥180.3 billion, or ¥108.87 a share against ¥40.56. According to an analysis cited by The Inference, ¥217.7 billion of the operating profit came from the Information and Communication business that serves data centers."
+    },
+    "future": {
+      "label": "Full-year operating profit guidance (to March 2027)",
+      "value": "¥429 B",
+      "detail": "On Nov 10, 2026 Fujikura raised its full-year sales forecast to ¥1.768 trillion (from ¥1.755 trillion, up 49.5%), trimmed its operating profit forecast to ¥429 billion (from ¥432 billion, up 127.3%) and kept net profit at ¥326 billion (up 107.4%). That implies second-half operating profit of about ¥194 billion, below the ¥235 billion earned in the first half, so the company itself expects margins to come down from their peak."
+    },
+    "drivers": [
+      "Demand for optical fiber and connectors to link AI servers inside and between data centers",
+      "Operating profit up 160.6% and margin about 27% in the first half",
+      "Full-year sales guidance raised to ¥1.768 trillion",
+      "Most profit now comes from the Information and Communication business"
+    ],
+    "risks": [
+      "Guidance implies lower operating profit in the second half than the first",
+      "Nomura downgraded the stock to Neutral and expects operating profit to fall in the year to March 2028, doubting data center margins can hold (Nov 2026)",
+      "Profit depends heavily on a few large data center buyers and the timing of their orders",
+      "Raw material supply could limit a fast ramp in fiber output",
+      "Results are in yen, so currency moves change what foreign investors see",
+      "The share price has swung sharply on each guidance update"
+    ],
+    "watch": [
+      "Second-half operating margin against the first half's 27%",
+      "Orders from data center customers and any change to full-year guidance",
+      "Whether sales growth holds as profit growth slows",
+      "Outlook for the year to March 2028 when it is first given"
+    ],
+    "why": "AI data centers need huge amounts of optical fiber and dense connectors to move data between chips, and Fujikura is one of the suppliers that scaled up early. That turned it from a sleepy cable maker into one of Japan's fastest-growing industrial companies, with operating profit up 161% in the first half. Its own guidance now points to slower profit in the second half, which is why analysts are divided.",
+    "expect": {
+      "company": [
+        "FY2026 (to March 2027) net sales of ¥1.768 trillion, raised from ¥1.755 trillion (Nov 10, 2026)",
+        "FY2026 operating profit of ¥429 billion, cut from ¥432 billion (Nov 10, 2026)",
+        "FY2026 net profit of ¥326 billion, unchanged (Nov 10, 2026)"
+      ],
+      "analysts": [
+        "Nomura cut its rating to Neutral from Buy and expects operating profit to decline in the year to March 2028, citing doubts that data center optics margins can hold and uncertain order timing (Ad Hoc News, Nov 28, 2026)"
+      ]
+    },
+    "scenarios": {
+      "bull": "Data center builders keep ordering more fiber and connectors than expected, margins stay near first-half levels, and guidance is raised again.",
+      "base": "Sales keep growing with data center spending, but margins drift down from the first-half peak as competitors add capacity.",
+      "bear": "Large customers slow or delay orders, prices for data center optics fall, and profit drops in the year to March 2028 as Nomura expects."
+    },
+    "updated": "2026-11-30",
+    "radar": {
+      "added": "2026-11-30",
+      "why": "First-half operating profit jumped 161% to ¥235 billion on demand for optical fiber and connectors for AI data centers, and Fujikura raised its full-year sales forecast on Nov 10, 2026. Its guidance also implies a weaker second half, and Nomura downgraded the stock in late November, so expectations are now being tested."
+    },
+    "sources": [
+      {
+        "name": "RTTNews, Fujikura H1 profit soars; revises FY26 outlook, Nov 10, 2026",
+        "url": "https://www.rttnews.com/3712385/fujikura-h1-profit-soars-revises-fy26-outlook.aspx"
+      },
+      {
+        "name": "The Inference, Fujikura banked ¥235 billion, mostly from AI fiber, then guided to ¥194 billion in the second half, Nov 13, 2026",
+        "url": "https://theinference.org/article/fujikura-banked-235-billion-mostly-from-ai-fiber-then-guided-to-194-billion-in-the-second-half"
+      },
+      {
+        "name": "Ad Hoc News, Fujikura rebounds as traders look past Nomura's two-notch target cut, Nov 28, 2026",
+        "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/fujikura-rebounds-as-traders-look-past-nomura-s-two-notch-target-cut/70563149"
+      }
+    ]
   }
 ]
