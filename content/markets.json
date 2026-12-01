@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "assets": [
     {
       "id": "gold",
@@ -36,17 +36,13 @@
         "code": "XAG"
       },
       "context": {
-        "value": "$43.70/oz",
-        "label": "Silver, Nov 27, 2026",
-        "detail": "Silver bounced to $43.70, up 6.5% for the week, from 14-month lows near $41 on Nov 25, as gold also recovered from its lowest level in about a year. It remains well below the roughly $50 of Nov 12, with expected Fed rate hikes still weighing on metals.",
+        "value": "above $44/oz",
+        "label": "Silver futures, Nov 30, 2026",
+        "detail": "Silver fell toward $41 on Nov 26 after US core PCE inflation hit 3.3%, touched its weakest level since August 2025, then climbed back above $44 on Nov 30 as a global tech rally eased pressure on metals. Markets fully price a 25 basis point Fed hike in December, which raises the cost of holding a metal that pays no interest.",
         "sources": [
           {
-            "name": "Marketcalls, Weekly roundup 28 November 2026: TCS jumps, Nifty run ends, Nov 28, 2026",
-            "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-28-november-2026.html"
-          },
-          {
-            "name": "The Rio Times, Global economy briefing, Nov 28, 2026",
-            "url": "https://www.riotimesonline.com/global-economy-briefing-november-28-2026/"
+            "name": "Trading Economics, Silver news feed (Silver extends gains amid equity rally, Nov 30, 2026)",
+            "url": "https://tradingeconomics.com/commodity/silver/news/601732"
           }
         ]
       }
@@ -63,17 +59,13 @@
         "code": "XPT"
       },
       "context": {
-        "value": "$1,269/oz",
-        "label": "Spot platinum bid, Nov 25, 2026 (2:41 pm ET)",
-        "detail": "Platinum fell alongside gold and silver, from about $1,519 on Nov 12, as a stronger dollar and rate-hike bets weighed on metals.",
+        "value": "above $1,300/oz",
+        "label": "Platinum futures, Nov 27, 2026",
+        "detail": "Platinum rebounded above $1,300 after sliding to its lowest in more than a year on Nov 25, as steadier stock markets eased selling across precious metals. Gains were capped by bets on a December Fed rate hike, a forecast 265,000-ounce market surplus for 2026 and weak demand from carmakers.",
         "sources": [
           {
-            "name": "Kitco, Precious metals text quotes, Nov 25, 2026",
-            "url": "https://www.kitco.com/price/precious-metals/text-quotes"
-          },
-          {
-            "name": "Khaleej Times, Gold drops 3% to over one-year low, Nov 12, 2026",
-            "url": "https://www.khaleejtimes.com/business/gold-drops-3-to-over-one-year-low-as-fading-middle-east-peace-hopes-fan-inflation-fears"
+            "name": "Trading Economics, Platinum news feed (Platinum rebounds from over 1-year low, Nov 27, 2026)",
+            "url": "https://tradingeconomics.com/commodity/platinum/news/595615"
           }
         ]
       }
@@ -86,21 +78,17 @@
       "unit": "US$ per pound (futures)",
       "what": "The metal of wiring, grids, motors and data centers. Its price is read as a gauge of global industrial demand, especially China's.",
       "context": {
-        "value": "about $5.37/lb",
-        "label": "US copper futures, Nov 26, 2026",
-        "detail": "London copper hit an 11-month low of $11,685.92 a ton on Nov 24 and was down more than 16% for November, on course for the biggest monthly fall since January 2015, as funds cut positions on expected Fed rate hikes and the AI stock selloff. It rebounded more than 3% on Nov 26, and physical buyers in China were paying record import premiums.",
+        "value": "$12,289/t",
+        "label": "LME three-month copper, Nov 30, 2026 (early Asia trading)",
+        "detail": "Copper was heading for its worst month since 2011, down more than 13% in November by Reuters' count, as margin calls from falling stocks forced funds to sell metals. LME inventories rose 35% from mid-October to 346,175 tons on Nov 27, and traders are watching for a possible US tariff on refined copper.",
         "sources": [
           {
-            "name": "The Commodity Merchant, Copper fell 19% in a month and the warehouses filled up, Nov 26, 2026",
-            "url": "https://commoditymerchant.substack.com/p/copper-fell-19-in-a-month-and-the"
+            "name": "Business Recorder (Reuters), Copper edges higher but heads for worst month in 15 years, Nov 30, 2026",
+            "url": "https://www.brecorder.com/news/40451287/copper-edges-higher-but-heads-for-worst-month-in-15-years"
           },
           {
-            "name": "INDIA IPO (citing Financial Express), Copper heads for worst monthly drop since 2015, Nov 26, 2026",
-            "url": "https://www.indiaipo.in/news/detail/copper-heads-for-worst-monthly-drop-since-2015-prices-slide-16-to-11-month-low"
-          },
-          {
-            "name": "FinScans (citing FXStreet), Copper rebounds over 3% after hitting 11-month low on LME, Nov 26, 2026",
-            "url": "https://finscans.com/news/2026/11/26/copper-rebounds-over-3-after-hitting-11-month-low-on-lme"
+            "name": "Ecofin Agency, Copper prices fall 16% in November, Dec 1, 2026",
+            "url": "https://www.ecofinagency.com/news-industry/0112-61326-copper-prices-fall-16-in-november-headed-for-their-worst-monthly-performance-in-15-years"
           }
         ]
       }
@@ -140,13 +128,17 @@
       "unit": "US$ per million BTU (Henry Hub futures)",
       "what": "Heats homes and runs power plants. US prices depend on weather, storage levels and how much is exported as LNG.",
       "context": {
-        "value": "about $3.52/MMBtu",
-        "label": "US natural gas futures (Henry Hub), Nov 26, 2026",
-        "detail": "Gas slipped from a more than nine-month high near $3.70 reached on Nov 25 as forecasts turned milder, even though storage fell by 24 billion cubic feet in the week to Nov 20, leaving 3.858 trillion cubic feet in the ground. Prices swung more than 6% in a day earlier in the week on changing weather forecasts.",
+        "value": "$3.433/mmBtu",
+        "label": "US natural gas futures (January contract), Nov 30, 2026 (06:44 GMT)",
+        "detail": "Gas fell 4.6% to $3.491 on Nov 27 after touching a nine-month high, as forecasts turned milder after the Thanksgiving storm, and slipped another 1.66% early on Nov 30. The latest storage withdrawal of 24 billion cubic feet was in line with the five-year average.",
         "sources": [
           {
-            "name": "Trading Economics, Natural gas news stream, Nov 23-26, 2026",
-            "url": "https://tradingeconomics.com/commodity/natural-gas/news/505925"
+            "name": "Business Recorder (Reuters), US natural gas drops as warmer weather outlook curbs heating demand, Nov 29, 2026",
+            "url": "https://www.brecorder.com/news/40451223/us-natural-gas-drops-as-warmer-weather-outlook-curbs-heating-demand"
+          },
+          {
+            "name": "WiseVoter, Natural gas futures fall on mild weather outlook, Nov 30, 2026",
+            "url": "https://wisevoter.com/world/us/2026/11/30/natural-gas-futures-fall-mild-weather-outlook"
           }
         ]
       }
@@ -243,13 +235,13 @@
       "unit": "Vanguard Real Estate ETF (VNQ), US$, a live stand-in for listed real estate",
       "what": "Real estate investment trusts own offices, warehouses, apartments, towers and data centers and pay out most of their income. They trade daily and are sensitive to interest rates.",
       "context": {
-        "value": "+13.0% YTD",
-        "label": "FTSE Nareit All Equity REITs total return, year to date through Oct 31, 2026",
-        "detail": "REITs rose 4.7% in October and beat the broad US stock market, which fell 0.8%, as the 10-year Treasury yield dropped from 5.27% to 4.91%. REITs borrow heavily and compete with bonds for income investors, so falling yields tend to help them.",
+        "value": "+14.4% YTD",
+        "label": "FTSE Nareit All Equity REITs total return, year to date through Nov 30, 2026",
+        "detail": "REITs returned 1.18% in November even as the S&P 500 had a correction, led by regional malls (+6.3%), health care (+4.8%) and retail (+4.8%). Data center REITs lost 6.0% with the AI stock selloff and mortgage REITs fell 5.4%.",
         "sources": [
           {
-            "name": "Nareit, REITs rebounded in October, leading broader equities, Nov 9, 2026",
-            "url": "https://www.reit.com/news/blog/market-commentary/reits-rebounded-october-leading-broader-equities"
+            "name": "Nareit, FTSE Nareit US Real Estate Index Series daily returns, as of Nov 30, 2026",
+            "url": "https://www.reit.com/sites/default/files/returns/DomesticReturns.pdf"
           }
         ]
       }
@@ -354,13 +346,21 @@
       "unit": "Index points",
       "what": "30 large companies on the Bombay Stock Exchange, a gauge of India's fast-growing economy.",
       "context": {
-        "value": "83,339.26",
-        "label": "BSE Sensex close, Nov 27, 2026 (Nifty 50: 25,607.20)",
-        "detail": "The Sensex fell 0.7% in a four-day week and the Nifty 50 lost 0.75%, ending a four-week winning streak, as banks and Tata Steel fell while IT stocks such as TCS jumped on the US tech rebound. Foreign investors were net buyers, and many economists expect the Reserve Bank of India to raise rates on Dec 4 after October inflation passed 6%.",
+        "value": "84,483.08",
+        "label": "BSE Sensex close, Dec 1, 2026 (Nifty 50: 25,893.25)",
+        "detail": "The Sensex jumped 2.02% to 85,021 on Nov 30, an 11-month high led by banks, capping its best month since April 2020. After GDP data showed 7.9% growth that evening, it slipped 0.63% on Dec 1 on profit-taking ahead of the RBI's Dec 2-4 meeting, where a rate hike is expected; the rupee closed at 92.50 per dollar.",
         "sources": [
           {
-            "name": "Marketcalls, Weekly Roundup 28 November 2026",
-            "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-28-november-2026.html"
+            "name": "Marketcalls, Post-market report 30 November 2026",
+            "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
+          },
+          {
+            "name": "The Week, Indian shares open lower on profit-taking, Dec 1, 2026",
+            "url": "https://www.theweek.in/news/biz-tech/2026/12/01/dec-indian-shares-open-lower-on-profit-taking.html"
+          },
+          {
+            "name": "Moneycontrol via TradingView, Taking Stock: Nifty slips below 25,900, Sensex sheds 538 points, Dec 1, 2026",
+            "url": "https://www.tradingview.com/news/moneycontrol:44b9fb323094b:0-taking-stock-nifty-slips-below-25-900-sensex-sheds-538-points-auto-stocks-drag-smallcaps-shine/"
           }
         ]
       }

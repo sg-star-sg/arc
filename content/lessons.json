@@ -1822,5 +1822,38 @@
         "url": "https://www.aljazeera.com/news/2026/11/18/us-official-says-hormuz-insurance-hits-64m-is-the-strait-really-open"
       }
     ]
+  },
+  {
+    "id": "nominalgdp",
+    "m": "economy",
+    "mod": "Cycles and crises",
+    "title": "Real vs nominal growth: the deflator, and why money-terms growth pays the bills",
+    "added": "2026-12-01",
+    "layers": [
+      "Every economy can be measured two ways. Nominal GDP adds up everything produced at today's prices, in rupees, dollars or yen. Real GDP measures the same output at a fixed set of base-year prices, so it only rises when the volume of goods and services rises. The gap between the two is the GDP deflator, the price change across everything the economy produces. Roughly, nominal growth equals real growth plus deflator inflation. India's July-September 2026 figures show it clearly: real GDP grew 7.9% and nominal GDP 12.5%, which implies prices across the economy rose a bit over 4%. A year earlier real growth was a similar 8.1%, but nominal growth was only 8.4%, meaning prices barely moved. Almost the same real economy, very different money totals.",
+      "Statisticians build real GDP by deflating each part of output with its own price index (crop prices for farming, factory-gate prices for manufacturing, service prices for services) and adding them up. The deflator that falls out is broader than consumer inflation: it covers business equipment, government services and exports, and it leaves out imports. So it can differ sharply from the consumer price index (CPI). When imported oil gets dearer, CPI jumps but the deflator may not, because India does not produce that oil. When a country's export prices rise, the deflator rises even if shoppers see no change. A low deflator can also flatter real growth: if the price indexes used undercount inflation, more of the nominal gain is booked as real volume. That is why economists check whether the deflator looks plausible against CPI and producer prices before trusting a real growth figure.",
+      "Nominal growth is what pays the bills. Company revenues, wages and tax receipts are all counted in money, so they track nominal GDP far more closely than real GDP. A company selling into a market growing 12% in nominal terms can grow sales 12% without winning a single new customer, which is why stock earnings in high-inflation economies can look strong while living standards rise slowly. Debt works the same way: what matters for whether a government or household can carry its debt is nominal income growth (g) compared with the interest rate on the debt (r). When g is above r, debt shrinks relative to income even without paying it down; when r is above g, debt grows on its own. This is also why central banks care: strong real growth plus a rising deflator is the mix that tells the RBI it can raise rates, as it is expected to do in December 2026 after inflation passed 6%, without choking the economy.",
+      "Whenever you see a growth number, ask whether it is real or nominal, then look at the gap. A big gap means inflation is doing much of the work: good for borrowers and tax collectors, bad for savers and anyone on a fixed income. A tiny gap, or a deflator well below consumer inflation, deserves a second look before you believe the real number. For your own money, compare your salary and your business revenue with nominal growth: if they rise slower than the economy's money total, you are falling behind even if they are going up. And judge investment returns in real terms, because a 10% return in a 6% inflation country is a smaller gain than 6% in a 2% one.",
+      [
+        "Is this growth figure real or nominal, and what is the gap between them?",
+        "Does the implied deflator look consistent with consumer and producer inflation?",
+        "Are my income and my debts growing faster or slower than nominal GDP?",
+        "Is the interest rate on this debt above or below nominal income growth?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Upstox, India's GDP grows 7.9% in Q2, manufacturing and services drive expansion, Nov 30, 2026",
+        "url": "https://upstox.com/news/business-news/economy/india-s-gdp-grows-7-9-in-q2-manufacturing-services-drive-expansion/article-204187/"
+      },
+      {
+        "name": "Scroll, India's GDP grew at 7.9% in July-September quarter, says Centre, Nov 30, 2026",
+        "url": "https://scroll.in/latest/1097435/indias-gdp-grew-at-7-9-in-july-september-quarter-says-centre"
+      },
+      {
+        "name": "The Week, Indian shares open lower on profit-taking, Dec 1, 2026",
+        "url": "https://www.theweek.in/news/biz-tech/2026/12/01/dec-indian-shares-open-lower-on-profit-taking.html"
+      }
+    ]
   }
 ]

@@ -2191,5 +2191,89 @@
         "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/fujikura-rebounds-as-traders-look-past-nomura-s-two-notch-target-cut/70563149"
       }
     ]
+  },
+  {
+    "ticker": "CLS",
+    "yahoo": "CLS",
+    "name": "Celestica",
+    "country": "Canada",
+    "sector": "Technology",
+    "theme": "Network switches and server hardware built for AI data centers",
+    "what": "Celestica, based in Toronto, designs and builds data center network switches, servers and storage for hyperscalers and AI labs, and makes electronics for aerospace, defense, industrial and health care customers.",
+    "past": {
+      "label": "Revenue, full year 2025",
+      "value": "$12.39 B",
+      "detail": "Revenue rose 28% in 2025 from $9.65 billion in 2024, adjusted earnings per share rose to $6.05 from $3.88, the adjusted operating margin was 7.5% and free cash flow was $458.3 million."
+    },
+    "current": {
+      "label": "Revenue, Q3 2026",
+      "value": "$5.83 B",
+      "growth": 83,
+      "detail": "In the quarter to September 2026 revenue rose 83% from $3.19 billion and adjusted EPS rose 109% to $3.30. The cloud and connectivity segment (CCS) grew 102% to $4.87 billion with an 8.9% margin, and networking revenue grew 68% on 800G switches. The adjusted operating margin rose to 8.5% from 7.6%. Results beat the $5.47 billion revenue and $2.96 EPS analysts expected."
+    },
+    "future": {
+      "label": "Company outlook, 2027 revenue",
+      "value": "$40.0 B",
+      "detail": "On Oct 26, 2026 Celestica guided to about $40 billion of 2027 revenue (about 90% growth), adjusted EPS of $21.50, a 9.0% adjusted operating margin and $1.5-2.0 billion of capital spending. For 2026 it raised revenue guidance to $21.0 billion and EPS to $11.55 but cut expected free cash flow to $460 million from $600 million to fund inventory for 2027. It said customer forecasts for 2028, from programs already awarded, are meaningfully higher than its 2027 outlook."
+    },
+    "drivers": [
+      "AI data center switches: 800G now, with 1.6T expected to overtake 800G revenue in 2027",
+      "Ten 1.6T switch programs won, including a scale-up switch for AMD's Helios platform",
+      "Hyperscaler and AI lab customers expanding data center networks",
+      "Adding factory capacity in Texas, Monterrey, Thailand, Japan and Malaysia"
+    ],
+    "risks": [
+      "Three customers made up 66% of Q3 2026 revenue (35%, 17% and 14%)",
+      "2027 will use cash: capex of $1.5-2.0 billion and inventory build before the revenue arrives",
+      "AI spending could cool before 2028 forecasts turn into orders",
+      "Share count rose about 10% in 2026 after a $3.45 billion stock sale",
+      "Contract manufacturing margins are thin, under 10%",
+      "The stock fell 36% in a month after its Q3 beat as AI hardware stocks sold off"
+    ],
+    "watch": [
+      "Q4 2026 revenue against guidance of $6.275-6.575 billion",
+      "Progress of 1.6T switch ramps and the AMD Helios program",
+      "Free cash flow and inventory as it builds for 2027",
+      "Any change in the share of revenue from its top three customers"
+    ],
+    "why": "Hyperscalers and AI labs are buying network switches as fast as they buy chips, and Celestica builds many of them to its own designs, so its cloud segment more than doubled in a year. Margins are rising as more revenue comes from its own hardware platforms. Its first 2027 outlook calls for revenue to roughly double again, which is why expectations, and the risk of disappointment, are high.",
+    "expect": {
+      "company": [
+        "Q4 2026 revenue of $6.275-6.575 billion and adjusted EPS of $3.37-3.57 (Oct 26, 2026)",
+        "2026 revenue of $21.0 billion and adjusted EPS of $11.55, raised; free cash flow cut to $460 million (Oct 26, 2026)",
+        "2027 revenue of about $40.0 billion, adjusted EPS of $21.50 and capex of $1.5-2.0 billion (Oct 26, 2026)"
+      ],
+      "analysts": [
+        "Analysts tracked by TIKR expect normalized 2027 EPS of $22.24, slightly above the company's $21.50, and the stock traded at about 14 times forward earnings against a five-year average of 25 (Nov 3, 2026)"
+      ]
+    },
+    "scenarios": {
+      "bull": "The 1.6T switch ramps arrive on schedule, top customers keep raising forecasts, and 2028 orders confirm growth beyond the 2027 outlook.",
+      "base": "Revenue roughly doubles in 2027 as guided, margins edge up, but heavy capex keeps free cash flow negative until 2028.",
+      "bear": "One of its three largest customers cuts or delays orders, inventory built for 2027 sits unsold, and margins and cash flow fall short."
+    },
+    "updated": "2026-12-01",
+    "radar": {
+      "added": "2026-12-01",
+      "why": "Q3 2026 revenue jumped 83% to $5.83 billion on AI data center switches, and on Oct 26 Celestica guided to about $40 billion of revenue in 2027, roughly double 2026. The stock then fell 36% in a month with other AI hardware names, so the gap between orders and sentiment is wide."
+    },
+    "sources": [
+      {
+        "name": "Celestica, Q3 2026 financial results (GlobeNewswire via Investing News), Oct 26, 2026",
+        "url": "https://investingnews.com/celestica-announces-third-quarter-2026-financial-results-and-will-hold-2026-investor-and-analyst-day/"
+      },
+      {
+        "name": "Celestica, Q4 and full-year 2025 results, Jan 28, 2026",
+        "url": "https://corporate.celestica.com/node/16971"
+      },
+      {
+        "name": "Celestica Q3 2026 earnings call and investor day transcript (roic.ai), Oct 27, 2026",
+        "url": "https://www.roic.ai/quote/TSX-CLS/transcripts/2026-year/3-quarter"
+      },
+      {
+        "name": "TIKR, Celestica lost 36% in a month, Nov 3, 2026",
+        "url": "https://www.tikr.com/blog/celestica-lost-36-in-a-month-cibc-sees-101-upside-from-here"
+      }
+    ]
   }
 ]
