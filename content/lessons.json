@@ -1855,5 +1855,38 @@
         "url": "https://www.theweek.in/news/biz-tech/2026/12/01/dec-indian-shares-open-lower-on-profit-taking.html"
       }
     ]
+  },
+  {
+    "id": "realrates",
+    "m": "economy",
+    "mod": "Money and banks",
+    "title": "Real interest rates: how a central bank brakes an economy, and why it takes so long",
+    "added": "2026-12-02",
+    "layers": [
+      "A central bank sets one short-term interest rate, but what matters to people deciding whether to borrow is the real rate: the interest rate minus the inflation they expect. Borrowing at 13.75% when prices rise 4.6% a year costs about 9% in real terms, because the money you repay is worth less than the money you borrowed, but only by 4.6%. That is roughly Brazil's position in late 2026: a 13.75% benchmark and 4.6% inflation. India shows the opposite case: its repo rate was 5.50% while retail inflation crossed 6% in October 2026, so its real policy rate was slightly below zero, which is why most economists expected the Reserve Bank of India to raise rates again at its Dec 2-4 meeting. Economists compare the real rate with the neutral rate, the level that neither speeds up nor slows down an economy. Above neutral, policy is a brake; below it, an accelerator. The neutral rate cannot be observed directly and is estimated with wide error bands, so central banks steer partly by watching what happens.",
+      "A rate decision travels to the real economy through several channels. The credit channel: banks reprice loans, so car loans, credit cards, mortgages and working-capital lines get dearer, and fewer people and firms borrow. The investment channel: a company compares a project's expected return with its cost of capital, and when that cost jumps, marginal factories, stores and hires get postponed. The wealth channel: higher rates lower the present value of future cash flows, so stock and property prices tend to fall and people feel less rich. The exchange-rate channel: higher rates attract foreign money, which strengthens the currency and makes imports cheaper, pulling inflation down. The expectations channel: if people believe the bank will do whatever it takes, they ask for smaller pay rises and firms raise prices less. Brazil's third-quarter 2026 numbers show the first two channels at work: household spending fell 0.1%, investment fell 0.7% and trade-dependent services such as wholesale and retail fell 1.3%, while farming and industry, which depend more on export demand, still grew.",
+      "Milton Friedman described monetary policy as working with 'long and variable lags', and the lag is the whole difficulty. Existing loans are often fixed for years, projects already underway get finished, and households run down savings before they cut back. So growth often holds up for months after rates rise, tempting a bank to tighten more, and then weakens together as old loans roll over at higher rates. By the time the slowdown shows up in GDP, the damage is already in the pipeline. Brazil's central bank began cutting rates in early 2026 and stopped after about eight months when a weaker currency and supply shocks pushed inflation back up; its economy then shrank 0.4% in July-September, the first contraction since 2021. A central bank that waits for inflation to reach target before easing usually waits too long, and one that eases early risks inflation returning, so most act on forecasts rather than current data.",
+      "Look past the headline rate to the real rate, and compare it with inflation and with the country's own history. A high real rate means saving pays and borrowing hurts: deposits and short-term bonds earn well above inflation, while borrowers, small businesses and stocks of companies that depend on credit suffer, often with a delay of a year or more. A negative real rate means the opposite, and quietly erodes cash savings. When rates have been high for a while, the question is not whether growth slows but when, and which sectors feel it first: shops, builders and lenders usually go before exporters. For a business owner, a long stretch of high real rates is the time to keep debt short and flexible and to hold cash, because customers will pull back with a lag even if sales look fine today.",
+      [
+        "What is the inflation-adjusted cost of borrowing here, and how does it compare with this country's past?",
+        "Has the central bank's rate been above neutral long enough for the lag to start biting?",
+        "Which of my customers or holdings depend most on credit, and would feel a slowdown first?",
+        "Is the central bank reacting to today's inflation or to its forecast?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Reuters via TimesLIVE, Brazil economy contracts for first time since 2021, Dec 2, 2026",
+        "url": "https://www.timeslive.co.za/news/world/2026-12-02-brazil-economy-contracts-for-first-time-since-2021/"
+      },
+      {
+        "name": "Euronews, Brazil's economy shrinks 0.4% in its first quarterly contraction in five years, Dec 2, 2026",
+        "url": "https://euronews.com/2026/12/02/brazils-economy-shrinks-04-in-its-first-quarterly-contraction-in-five-years"
+      },
+      {
+        "name": "Kotak Neo, RBI monetary policy meeting begins today, Dec 2, 2026",
+        "url": "https://www.kotakneo.com/news/regulations/rbi-monetary-policy-meeting-december-2-4-2026-repo-rate-decision-date-time-and-hike-expectations/"
+      }
+    ]
   }
 ]

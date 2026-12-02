@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "assets": [
     {
       "id": "gold",
@@ -59,13 +59,13 @@
         "code": "XPT"
       },
       "context": {
-        "value": "above $1,300/oz",
-        "label": "Platinum futures, Nov 27, 2026",
-        "detail": "Platinum rebounded above $1,300 after sliding to its lowest in more than a year on Nov 25, as steadier stock markets eased selling across precious metals. Gains were capped by bets on a December Fed rate hike, a forecast 265,000-ounce market surplus for 2026 and weak demand from carmakers.",
+        "value": "about $1,340/oz",
+        "label": "Platinum futures, Dec 1, 2026",
+        "detail": "Platinum is down about 36% this year as investors pull money from platinum ETFs and a firmer dollar and higher yields weigh on precious metals. The World Platinum Investment Council now expects a 468,000-ounce market surplus in 2026, up from the 265,000 ounces it forecast in September, and ETF holdings to fall by 490,000 ounces.",
         "sources": [
           {
-            "name": "Trading Economics, Platinum news feed (Platinum rebounds from over 1-year low, Nov 27, 2026)",
-            "url": "https://tradingeconomics.com/commodity/platinum/news/595615"
+            "name": "FXEmpire, Brent oil slips as supply builds, EUR/USD and metals weaken on strong dollar, Dec 1, 2026",
+            "url": "https://www.fxempire.com/forecasts/article/brent-oil-slips-as-supply-builds-eur-usd-and-metals-weaken-on-strong-dollar-1648814"
           }
         ]
       }
@@ -152,16 +152,16 @@
       "what": "The interest rate the US government pays to borrow for ten years. It sets the tone for mortgage rates and for how much investors pay for stocks.",
       "context": {
         "value": "4.93%",
-        "label": "US 10-year Treasury yield, Nov 27, 2026",
-        "detail": "The 10-year yield rose 6 basis points to about 4.93%, the 2-year to 4.70% and the 30-year to 5.32%, as investors moved out of safe bonds and back into stocks. Traders heavily favor a Fed rate increase in December, with the jobs report due next week.",
+        "label": "US 10-year Treasury yield, Dec 1, 2026",
+        "detail": "The 10-year yield held near 4.93%, with the two-year near 4.74%, as futures priced close to a 100% chance that the Fed raises rates by a quarter point at its Dec 8-9 meeting. Stronger-than-expected factory and job-openings data on Dec 1 kept pressure on bonds ahead of Friday's jobs report.",
         "sources": [
           {
-            "name": "The Boston Report, Stocks surge on Black Friday, week up 5%, Nov 28, 2026",
-            "url": "https://thebostonreport.com/2026/11/28/stocks-black-friday-half-day-close-weekly-gains-november-27-2026"
+            "name": "The Motley Fool, Stock market today, Dec. 1: Stocks roar back after a brutal November, Dec 1, 2026",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
           },
           {
-            "name": "The Rio Times, Global economy briefing, Nov 28, 2026",
-            "url": "https://www.riotimesonline.com/global-economy-briefing-november-28-2026/"
+            "name": "Kitco, Gold rises, silver rallies as dollar eases ahead of key U.S. jobs data, Dec 1, 2026",
+            "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am"
           }
         ]
       }
@@ -254,17 +254,17 @@
       "unit": "Index points",
       "what": "500 large US companies weighted by size. The benchmark most US investors measure themselves against.",
       "context": {
-        "value": "7,297.49",
-        "label": "S&P 500 close, Nov 27, 2026",
-        "detail": "The index rose 1.6% in Friday's half-day session and 5.6% for the week, with all 11 sectors higher and consumer stocks leading. The rebound came even as Treasury yields rose and traders bet heavily on a Fed rate increase in December.",
+        "value": "7,404.20",
+        "label": "S&P 500 close, Dec 1, 2026",
+        "detail": "The index rose 0.8% on Dec 1, adding to Monday's gain, as stocks bounced back from a brutal November. Data showed November factory activity (ISM 55.4) and October job openings (7.74 million, the most since May 2024) beating forecasts, which keeps a quarter-point Fed rate increase on Dec 9 almost fully priced in.",
         "sources": [
           {
-            "name": "The Boston Report, Stocks surge on Black Friday, week up 5%, Nov 28, 2026",
-            "url": "https://thebostonreport.com/2026/11/28/stocks-black-friday-half-day-close-weekly-gains-november-27-2026"
+            "name": "The Motley Fool, Stock market today, Dec. 1: Stocks roar back after a brutal November, Dec 1, 2026",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
           },
           {
-            "name": "The Rio Times, Global economy briefing, Nov 28, 2026",
-            "url": "https://www.riotimesonline.com/global-economy-briefing-november-28-2026/"
+            "name": "Kitco, Gold rises, silver rallies as dollar eases ahead of key U.S. jobs data, Dec 1, 2026",
+            "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am"
           }
         ]
       }
@@ -277,17 +277,17 @@
       "unit": "Index points",
       "what": "Heavy in technology and AI companies, so it moves more than the S&P 500.",
       "context": {
-        "value": "24,129.50",
-        "label": "Nasdaq Composite close, Nov 27, 2026",
-        "detail": "The Nasdaq gained 2.3% on Friday and 6.7% for the week as chip stocks bounced: the Philadelphia semiconductor index rose 4.7% on the day.",
+        "value": "24,800.05",
+        "label": "Nasdaq Composite close, Dec 1, 2026",
+        "detail": "The Nasdaq rose 1.3% on Dec 1 after a 1.45% gain on Nov 30, led by a recovery in technology and chip stocks; Dell rose 7.5% and Bloom Energy 18% on reports that SpaceX plans 4.3 gigawatts of its fuel cells for an AI data center.",
         "sources": [
           {
-            "name": "The Boston Report, Stocks surge on Black Friday, week up 5%, Nov 28, 2026",
-            "url": "https://thebostonreport.com/2026/11/28/stocks-black-friday-half-day-close-weekly-gains-november-27-2026"
+            "name": "The Motley Fool, Stock market today, Dec. 1: Stocks roar back after a brutal November, Dec 1, 2026",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
           },
           {
-            "name": "The Rio Times, Global economy briefing, Nov 28, 2026",
-            "url": "https://www.riotimesonline.com/global-economy-briefing-november-28-2026/"
+            "name": "Kitco, Gold rises, silver rallies as dollar eases ahead of key U.S. jobs data, Dec 1, 2026",
+            "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am"
           }
         ]
       }
@@ -300,17 +300,17 @@
       "unit": "Index points",
       "what": "Europe's best-known index of 40 large German companies, many of them exporters and industrial firms.",
       "context": {
-        "value": "25,441.24",
-        "label": "Germany's DAX close, Nov 27, 2026",
-        "detail": "The DAX gained about 2.6% for the week as global stocks rebounded, though it remains below the 26,745 level of Nov 13. November inflation came in below forecasts in Spain (4.1%) and France (2.9%).",
+        "value": "25,558.80",
+        "label": "Germany's DAX close, Dec 1, 2026",
+        "detail": "The DAX rose about 0.7% on Dec 1, bouncing back after a decline the session before, as euro-area inflation cooled to 3.7% in November's flash estimate from 4.0% in October, below the 3.9% expected, with core inflation at 2.4%.",
         "sources": [
           {
-            "name": "Marketcalls, Weekly Roundup 28 November 2026",
-            "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-28-november-2026.html"
+            "name": "MarketScreener (MT Newswires), German DAX index bounces back as eurozone inflation cools, Dec 1, 2026",
+            "url": "https://www.marketscreener.com/news/german-dax-index-bounces-back-as-eurozone-inflation-cools-ce7851dfd189f42d"
           },
           {
-            "name": "The Rio Times, Global economy briefing, Nov 28, 2026",
-            "url": "https://www.riotimesonline.com/global-economy-briefing-november-28-2026/"
+            "name": "Kitco, Gold rises, silver rallies as dollar eases ahead of key U.S. jobs data, Dec 1, 2026",
+            "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am"
           }
         ]
       }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -429,6 +429,48 @@
     }
   ],
   "insiders": [
+    {
+      "company": "Unusual Machines",
+      "ticker": "UMAC",
+      "who": "Allan Thomas Evans, CEO and director",
+      "what": "Bought 100,000 shares at $9.45-$10.21, about $992,000",
+      "date": "2026-11-30",
+      "detail": "He now holds 265,491 shares directly and 1,423,650 more through 8 Consulting LLC, which he owns. The company makes drone parts and components.",
+      "sources": [
+        {
+          "name": "Investing.com, Unusual Machines CEO buys nearly $1 million in company shares, Dec 2, 2026",
+          "url": "https://www.investing.com/news/insider-trading-news/unusual-machines-ceo-buys-nearly-1-million-in-company-shares-93CH-5061039"
+        }
+      ]
+    },
+    {
+      "company": "Galaxy Digital",
+      "ticker": "GLXY",
+      "who": "Michael Novogratz, CEO",
+      "what": "Bought 501,913 shares at an average of $11.61, about $5.8 million",
+      "date": "2026-11-20",
+      "detail": "The purchase, filed Nov 25, raised his direct holding 66% to 1,261,913 shares, during a month when bitcoin ETFs had record outflows. Insiders across the market sold $39 for every $1 they bought in the week to Nov 27.",
+      "sources": [
+        {
+          "name": "Unusual Whales, Insider buying: Galaxy Digital and Kodiak CEOs buy shares, Nov 27, 2026",
+          "url": "https://unusualwhales.com/news/insider-buying-ceos-galaxy-digital-kodiak-hornbeck-week-2026-11-27"
+        }
+      ]
+    },
+    {
+      "company": "Hornbeck Offshore Services",
+      "ticker": "HOS",
+      "who": "Todd Hornbeck, President and CEO",
+      "what": "Bought 202,300 shares at an average of $5.02, about $1.0 million",
+      "date": "2026-11-20",
+      "detail": "Hornbeck runs offshore supply vessels for the oil and gas industry.",
+      "sources": [
+        {
+          "name": "Unusual Whales, Insider buying: Galaxy Digital and Kodiak CEOs buy shares, Nov 27, 2026",
+          "url": "https://unusualwhales.com/news/insider-buying-ceos-galaxy-digital-kodiak-hornbeck-week-2026-11-27"
+        }
+      ]
+    },
     {
       "company": "Energy Transfer",
       "ticker": "ET",

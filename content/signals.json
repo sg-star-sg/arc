@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-02-brazil-economy-shrinks",
+    "date": "2026-12-02",
+    "kind": "Signal",
+    "m": "world",
+    "title": "Brazil's economy shrinks for the first time since 2021",
+    "stat": "-0.4%",
+    "statLabel": "Brazil's GDP change, July-September 2026 vs the previous quarter (IBGE, released Dec 2, 2026)",
+    "body": "Brazil's economy shrank 0.4% in July-September from the quarter before, its first contraction since 2021 and slightly worse than the 0.3% drop economists expected. Services, the largest part of the economy, fell 0.4%, its first decline since the 2020 pandemic, with wholesale and retail trade down 1.3%; household spending slipped 0.1% and business investment fell 0.7%, while farming grew 0.6% and industry 1%. The central bank's benchmark rate sits at 13.75%, and it halted a rate-cutting cycle in November, just eight months after it began, because a weaker currency and supply shocks pushed inflation to 4.6%, above its 3% target. With inflation at 4.6%, that leaves borrowers paying roughly 9 percentage points above inflation, one of the steepest real rates among large economies.",
+    "why": "This is what a very high real interest rate does: it works slowly, through shoppers and companies that stop borrowing, and then shows up all at once in the growth numbers. Brazil now faces the hard choice every central bank fears, cutting rates to save growth while inflation is still above target, or holding them and risking a deeper slump. If you hold emerging-market or Latin American funds, Brazil's rate path and its currency, the real, will move your returns as much as company profits.",
+    "lessons": [
+      "realrates",
+      "inflationtarget",
+      "gdpinside"
+    ],
+    "sources": [
+      {
+        "name": "Reuters via TimesLIVE, Brazil economy contracts for first time since 2021, Dec 2, 2026",
+        "url": "https://www.timeslive.co.za/news/world/2026-12-02-brazil-economy-contracts-for-first-time-since-2021/"
+      },
+      {
+        "name": "Euronews, Brazil's economy shrinks 0.4% in its first quarterly contraction in five years, Dec 2, 2026",
+        "url": "https://euronews.com/2026/12/02/brazils-economy-shrinks-04-in-its-first-quarterly-contraction-in-five-years"
+      }
+    ]
+  },
+  {
     "id": "2026-12-01-india-gdp-7-9-percent",
     "date": "2026-12-01",
     "kind": "Signal",

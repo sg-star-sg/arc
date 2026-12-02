@@ -2275,5 +2275,82 @@
         "url": "https://www.tikr.com/blog/celestica-lost-36-in-a-month-cibc-sees-101-upside-from-here"
       }
     ]
+  },
+  {
+    "ticker": "BE",
+    "yahoo": "BE",
+    "name": "Bloom Energy",
+    "country": "United States",
+    "sector": "Industrials",
+    "theme": "On-site fuel-cell power for AI data centers",
+    "what": "Bloom Energy, based in San Jose, makes solid-oxide fuel cells that turn natural gas or hydrogen into electricity on site, letting data centers and factories get power without waiting years for a grid connection.",
+    "past": {
+      "label": "Revenue, Q3 2025",
+      "value": "$519.0 M",
+      "detail": "A year before its breakout quarter, Bloom's quarterly revenue was $519.0 million, GAAP operating income was just $7.8 million, GAAP gross margin was 29.2% and it lost $0.10 a share."
+    },
+    "current": {
+      "label": "Revenue, Q3 2026",
+      "value": "$1.24 B",
+      "growth": 138,
+      "detail": "Revenue rose 138.1% to a record $1,235.8 million, with product revenue up 179.4% to $1,073.6 million. GAAP gross margin rose to 33.8%, GAAP operating income jumped to $225.4 million and diluted EPS was $0.78 GAAP and $0.94 non-GAAP. Operating cash flow was negative $27.1 million and capital spending was $153.5 million, as the company builds capacity. Bloom was added to the S&P 500."
+    },
+    "future": {
+      "label": "Company outlook, 2026 revenue",
+      "value": "$4.4-4.6 B",
+      "detail": "On Oct 22, 2026 Bloom raised its full-year guidance for the third time this year, to revenue of $4.4-4.6 billion (122% growth at the midpoint), a non-GAAP gross margin of about 34%, non-GAAP operating income of $960 million to $1.03 billion and non-GAAP EPS of $3.10-3.40. It has not given 2027 guidance."
+    },
+    "drivers": [
+      "AI data centers that need power faster than utilities can connect them",
+      "Product sales growing faster than service revenue",
+      "Rising gross and operating margins as volumes scale",
+      "A SpaceX permit filing for about 4.3 GW of fuel cells in Texas, not yet a confirmed contract"
+    ],
+    "risks": [
+      "Neither Bloom nor SpaceX has confirmed a SpaceX supply deal; the filing sets no value, timing or terms",
+      "Cash flow lags profit: operating cash flow was negative in Q3 2026 while capex rose",
+      "Fuel cells run mostly on natural gas, so gas prices and emissions rules matter",
+      "The stock is volatile: it fell to about 45% below its 52-week high before jumping 18% on Dec 1",
+      "Trades at about 15 times trailing sales, so expectations are high"
+    ],
+    "watch": [
+      "Q4 2026 results against the $4.4-4.6 billion full-year guidance",
+      "Whether a SpaceX or other large data-center order is formally announced",
+      "First 2027 guidance",
+      "Operating cash flow turning positive as capacity comes online"
+    ],
+    "why": "Data centers for AI need gigawatts of power quickly, and grid connections can take years, so on-site generation that can be installed in months has become a bottleneck product. Bloom's revenue more than doubled in a year while its operating margin went from near zero to about 18%, and it has raised its 2026 outlook three times.",
+    "expect": {
+      "company": [
+        "2026 revenue of $4.4-4.6 billion, non-GAAP gross margin about 34%, non-GAAP operating income $960 million to $1.03 billion and non-GAAP EPS $3.10-3.40, raised for the third time (Oct 22, 2026)"
+      ],
+      "analysts": [
+        "After the SpaceX filing, JPMorgan pointed to 'significant multi-year volume visibility', RBC Capital Markets to growing interest from large data-center developers, and Evercore ISI called it supportive of demand (Dec 1, 2026)"
+      ]
+    },
+    "scenarios": {
+      "bull": "Large data-center developers, possibly including SpaceX, sign multi-gigawatt orders, margins keep rising with volume and cash flow turns positive in 2027.",
+      "base": "Revenue lands within the raised 2026 guidance and growth continues in 2027, but heavy capacity spending keeps free cash flow thin and the stock swings on each new order report.",
+      "bear": "Reported deals fail to become contracts, grid connections or rival power sources catch up, and the high valuation falls back as growth slows."
+    },
+    "updated": "2026-12-02",
+    "radar": {
+      "added": "2026-12-02",
+      "why": "Q3 2026 revenue rose 138% to a record $1.24 billion and Bloom raised its 2026 outlook for the third time. On Dec 1 the stock jumped about 18% after a SpaceX permit filing showed plans for about 4.3 GW of on-site fuel-cell power at an AI data center in Texas, though no deal has been confirmed."
+    },
+    "sources": [
+      {
+        "name": "Bloom Energy, Q3 2026 financial results (SEC Form 8-K exhibit 99.1), Oct 22, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001664703/000162828026066890/ex991_q326financialresults.htm"
+      },
+      {
+        "name": "Proactive Investors via Yahoo Finance, Bloom Energy jumps 17% as SpaceX plans 4.3GW fuel-cell installation, Dec 1, 2026",
+        "url": "https://finance.yahoo.com/energy/articles/bloom-energy-jumps-17-spacex-171900968.html"
+      },
+      {
+        "name": "24/7 Wall St., A SpaceX permit filing sends Bloom Energy stock up 18%, Dec 1, 2026",
+        "url": "https://247wallst.com/investing/2026/12/01/a-spacex-permit-filing-sends-bloom-energy-stock-up-18/"
+      }
+    ]
   }
 ]
