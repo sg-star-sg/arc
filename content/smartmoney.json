@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -429,6 +429,20 @@
     }
   ],
   "insiders": [
+    {
+      "company": "American Bitcoin",
+      "ticker": "ABTC",
+      "who": "Justin Mateen, director",
+      "what": "Bought 675,000 shares at $5.98, about $4.0 million",
+      "date": "2026-12-02",
+      "detail": "After the purchase he owns 1,167,297 shares, more than double his earlier stake. American Bitcoin mines bitcoin and holds it on its balance sheet, and the buy came with bitcoin down about 27% in a month.",
+      "sources": [
+        {
+          "name": "GuruFocus, Director Justin Mateen buys 675,000 shares of American Bitcoin Corp (ABTC), Dec 3, 2026",
+          "url": "https://www.gurufocus.com/news/9237666/director-justin-mateen-buys-675000-shares-of-american-bitcoin-corp-abtc"
+        }
+      ]
+    },
     {
       "company": "Unusual Machines",
       "ticker": "UMAC",

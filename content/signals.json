@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-03-buffett-dies",
+    "date": "2026-12-03",
+    "kind": "Signal",
+    "m": "legacy",
+    "title": "Warren Buffett dies at 96, leaving a $1.2 trillion company behind",
+    "stat": "$1.2T",
+    "statLabel": "Berkshire Hathaway's market value at Tuesday's close, Dec 1, 2026 (Reuters)",
+    "body": "Berkshire Hathaway said Warren Buffett died peacefully on Dec 1, 2026, at 96. He took control of Berkshire in 1965, when it was a struggling New England textile mill, and turned it into a company that closed Tuesday at a $1.2 trillion valuation, with average compounded returns of about 20% a year under his leadership. The handover was already done: Greg Abel has been chief executive since January 2026, and his son Howard Buffett became chairman in September. Buffett was worth about $160 billion by Bloomberg's count, almost all in Berkshire stock; he pledged in 2006 to give away more than 99% of it, and his remaining shares are to reach four foundations run by his three children by December 31, 2034.",
+    "why": "A company built around one famous person carries key-person risk, and Berkshire spent years shrinking it by naming successors and handing over the jobs while Buffett was alive. The engine he built does not depend on him day to day: Berkshire's insurers held about $178.5 billion of float, other people's premiums it gets to invest, at the end of September. His estate is also a lesson in planning: even the richest investor started moving his fortune decades early, and set dates, trustees and rules so his wishes did not rest on a single document.",
+    "lessons": [
+      "float",
+      "keyperson",
+      "estatetax"
+    ],
+    "sources": [
+      {
+        "name": "Berkshire Hathaway via Business Wire, Berkshire Hathaway announces the passing of Warren E. Buffett, its Chairman Emeritus, Dec 1, 2026",
+        "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
+      },
+      {
+        "name": "Investing.com (Reuters), Warren Buffett dead at 96, Berkshire Hathaway says, Dec 1, 2026",
+        "url": "https://www.investing.com/news/company-news/legendary-investor-and-former-berkshire-hathaway-ceo-warren-buffett-dies-at-96-5059991"
+      },
+      {
+        "name": "Al Jazeera, What happens to Warren Buffett's $160bn fortune after his death?, Dec 2, 2026",
+        "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-brazil-economy-shrinks",
     "date": "2026-12-02",
     "kind": "Signal",

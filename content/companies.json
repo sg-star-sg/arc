@@ -2352,5 +2352,82 @@
         "url": "https://247wallst.com/investing/2026/12/01/a-spacex-permit-filing-sends-bloom-energy-stock-up-18/"
       }
     ]
+  },
+  {
+    "ticker": "SU",
+    "yahoo": "SU.PA",
+    "name": "Schneider Electric",
+    "country": "France",
+    "sector": "Industrials",
+    "theme": "Power gear and cooling that keep AI data centers running",
+    "what": "Schneider Electric, listed in Paris as SU, makes the electrical equipment, power distribution, cooling and automation software that buildings, factories, utilities and data centers use to manage energy.",
+    "past": {
+      "label": "Organic revenue growth target for 2026, before the October upgrade",
+      "value": "10% to 13%",
+      "detail": "Before its third-quarter update, Schneider was guiding to 10% to 13% organic revenue growth and 14% to 19% organic growth in adjusted operating profit (EBITA) for 2026."
+    },
+    "current": {
+      "label": "Revenue, Q3 2026 (July-September)",
+      "value": "€11.46 B",
+      "growth": 17.9,
+      "detail": "Third-quarter revenue rose 17.9% as reported and 16.9% organically, excluding currency and acquisitions, to €11.46 billion, a record for any quarter. Energy Management, 84% of sales, grew 18.8% organically, while Industrial Automation grew 8.1%. North America grew 19.9% and China and East Asia 26.1%. Demand in the data center business was up triple digits, and the company reported another record backlog."
+    },
+    "future": {
+      "label": "2026 guidance, raised Oct 16, 2026",
+      "value": "+12% to +14%",
+      "detail": "Schneider raised its 2026 target to 12% to 14% organic revenue growth and 18% to 21% organic growth in adjusted EBITA, with the adjusted EBITA margin up 100 to 120 basis points organically, which it says implies roughly 19.7% to 19.9%. It cited increasing visibility into 2027 and 2028. Full-year results are due Feb 18, 2027."
+    },
+    "drivers": [
+      "Data center demand up triple digits in Q3 2026, with a record backlog",
+      "Record quarterly revenue of €11.46 billion, up 16.9% organically",
+      "Growth in every region, led by China and East Asia and North America",
+      "Guidance raised for both revenue and profit growth"
+    ],
+    "risks": [
+      "Middle East disruption may hit fourth-quarter supply chains and costs, the company warned",
+      "Industrial Automation is growing far slower, with process automation and China buildings weak",
+      "A large cash acquisition of PTC ($22.6 billion equity value) adds integration and debt risk",
+      "A stronger euro could cut 2026 revenue by €300-400 million at current rates",
+      "Heavy reliance on data center spending, which can slow if AI budgets are cut"
+    ],
+    "watch": [
+      "Data center orders and backlog in the fourth quarter",
+      "Whether price increases keep offsetting tariffs and raw material costs",
+      "Progress and financing of the PTC deal",
+      "2027 targets at full-year results on Feb 18, 2027"
+    ],
+    "why": "AI data centers need far more electricity, switchgear and cooling than ordinary ones, and Schneider is one of the largest suppliers of that equipment worldwide. Its data center demand grew triple digits in three of the last four quarters, according to its CFO, which pushed quarterly revenue to a record and led it to raise 2026 targets. Slower industrial automation and Middle East supply risk are the counterweights.",
+    "expect": {
+      "company": [
+        "2026 organic revenue growth of 12% to 14%, raised from 10% to 13% (Oct 16, 2026)",
+        "2026 organic adjusted EBITA growth of 18% to 21%, raised from 14% to 19% (Oct 16, 2026)",
+        "Adjusted EBITA margin up 100-120 basis points organically, about 19.7% to 19.9% (Oct 16, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "Data center orders keep growing, pricing offsets tariffs, Industrial Automation recovers and the backlog converts to sales through 2027 and 2028.",
+      "base": "Data centers keep Energy Management growing fast while automation stays sluggish and the PTC deal absorbs management attention and cash.",
+      "bear": "AI spending slows, Middle East disruption raises costs, and the PTC deal weighs on margins and the balance sheet."
+    },
+    "updated": "2026-12-03",
+    "radar": {
+      "added": "2026-12-03",
+      "why": "Schneider's third-quarter revenue hit a record €11.46 billion, up 17% organically, with data center demand up triple digits and another record backlog, and it raised its 2026 growth and profit targets on Oct 16, 2026."
+    },
+    "sources": [
+      {
+        "name": "Schneider Electric, Q3 2026 revenues release, Oct 16, 2026",
+        "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026"
+      },
+      {
+        "name": "Utility Dive, Schneider Electric sees record-high Q3 revenue on global data center boom, Oct 19, 2026",
+        "url": "https://www.utilitydive.com/news/schneider-electric-data-center-earnings/833358/"
+      },
+      {
+        "name": "RTTNews, Schneider Electric Q3 revenues climb on data center growth; lifts FY26 outlook, Oct 16, 2026",
+        "url": "https://www.rttnews.com/3699636/schneider-electric-q3-revenues-climb-on-data-center-growth-lifts-fy26-outlook.aspx"
+      }
+    ]
   }
 ]

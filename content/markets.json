@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "assets": [
     {
       "id": "gold",
@@ -13,13 +13,21 @@
         "code": "XAU"
       },
       "context": {
-        "value": "about $3,655/oz",
-        "label": "Spot gold, Nov 30, 2026 (morning in Europe)",
-        "detail": "Gold touched $3,700 early on Monday, then traded near $3,655. It gained over 3% last week, rebounding from 15-month lows, but is still down about 15% this year and has been moving with stocks.",
+        "value": "about $3,702/oz",
+        "label": "Gold, Dec 2, 2026 (8:49 a.m. ET)",
+        "detail": "Gold rose about 2% on Wednesday morning, after slipping 0.8% to $3,625.80 on Nov 30. It climbed even as the 10-year Treasury yield closed above 5% and markets bet on a Fed rate rise on Dec 9, which normally weighs on a metal that pays no interest, while tanker attacks in the Strait of Hormuz kept geopolitical risk high.",
         "sources": [
           {
-            "name": "XTB, Morning wrap: market gains, AI optimism returns, Nov 30, 2026",
-            "url": "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-market-gains-ai-optimism-eeturns-30-11-2026"
+            "name": "Charles Schwab, Tech falls on Huang testimony, Marvell outlook, Dec 2, 2026",
+            "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+          },
+          {
+            "name": "Bloomberg via Swissinfo, Stocks get tech lift as AI rally picks up steam: markets wrap, Nov 30, 2026",
+            "url": "https://swissinfo.ch/eng/asian-stocks%2C-nasdaq-futures-rise-as-ai-rebounds%3A-markets-wrap/92458630"
+          },
+          {
+            "name": "Eurasia Business News, Stock market today, December 2, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
           }
         ]
       }
@@ -101,21 +109,21 @@
       "unit": "US$ per barrel (futures)",
       "what": "The global oil benchmark. Moves with supply decisions by OPEC+, conflict in the Gulf, and demand from China and the US.",
       "context": {
-        "value": "$92.19/bbl",
-        "label": "Brent crude (February contract), early Nov 30, 2026",
-        "detail": "Brent rose 1.5% on Monday after OPEC+ left output targets unchanged and put off 2027 quotas until June. The expiring January contract lost nearly 20% in November as Gulf supply recovered toward 75-85% of pre-war levels, Russian exports rose and the IEA projected a surplus.",
+        "value": "$95.43/bbl",
+        "label": "Brent crude futures, Dec 2, 2026 (10:58 a.m. ET)",
+        "detail": "Brent jumped more than $4 a barrel on Dec 1 after Iran's Revolutionary Guards said three tankers struck mines while leaving the Strait of Hormuz, and rose again on Dec 2 as Iran threatened energy infrastructure across the region. At least 18 tankers were attacked in the Strait in November, but tanker tracking showed Gulf oil exports still above 80% of pre-war levels, which is why some analysts call the rise a risk premium rather than a real supply loss.",
         "sources": [
           {
-            "name": "AP via WSLS, Asian markets advance following last week's recovery on Wall Street, Nov 30, 2026",
-            "url": "https://www.wsls.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/"
+            "name": "Reuters via Business Recorder, Oil extends rally as mounting attacks on Gulf shipping raise supply concerns, Dec 2, 2026",
+            "url": "https://www.brecorder.com/news/40451697/oil-prices-rise-about-1-on-shipping-attacks-in-strait-of-hormuz"
           },
           {
-            "name": "XTB, Morning wrap: market gains, AI optimism returns, Nov 30, 2026",
-            "url": "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-market-gains-ai-optimism-eeturns-30-11-2026"
+            "name": "Reuters via BOE Report, Oil prices extend gains on shipping attacks in Strait of Hormuz, Dec 1, 2026",
+            "url": "https://boereport.com/2026/12/01/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz/"
           },
           {
-            "name": "TMGM, Daily Financial Breakfast: OPEC+ delays quotas, Nov 30, 2026",
-            "url": "https://www.tmgm.com/en/analysis/market-insight/morning-brief-2026-11-29"
+            "name": "Oilprice.com via Yahoo Finance, Oil prices edge lower despite mounting Middle East supply risks, Dec 2, 2026",
+            "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-lower-despite-055000843.html"
           }
         ]
       }
@@ -151,17 +159,21 @@
       "unit": "Yield, %",
       "what": "The interest rate the US government pays to borrow for ten years. It sets the tone for mortgage rates and for how much investors pay for stocks.",
       "context": {
-        "value": "4.93%",
-        "label": "US 10-year Treasury yield, Dec 1, 2026",
-        "detail": "The 10-year yield held near 4.93%, with the two-year near 4.74%, as futures priced close to a 100% chance that the Fed raises rates by a quarter point at its Dec 8-9 meeting. Stronger-than-expected factory and job-openings data on Dec 1 kept pressure on bonds ahead of Friday's jobs report.",
+        "value": "5.05%",
+        "label": "US 10-year Treasury yield close, Dec 1, 2026",
+        "detail": "The 10-year yield closed at 5.05% on Dec 1, its first close above 5% since Nov 19, as strong data fed bets on another Fed rate rise at the Dec 9 meeting. ADP said private employers added 76,000 jobs in November, and the official jobs report is due Dec 4.",
         "sources": [
           {
-            "name": "The Motley Fool, Stock market today, Dec. 1: Stocks roar back after a brutal November, Dec 1, 2026",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+            "name": "Charles Schwab, Tech falls on Huang testimony, Marvell outlook, Dec 2, 2026",
+            "url": "https://www.schwab.com/learn/story/stock-market-update-open"
           },
           {
-            "name": "Kitco, Gold rises, silver rallies as dollar eases ahead of key U.S. jobs data, Dec 1, 2026",
-            "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am"
+            "name": "Investing.com, US private payrolls rise to 76,000 in November - ADP, Dec 2, 2026",
+            "url": "https://www.investing.com/news/economic-indicators/us-private-payrolls-rise-to-76000-in-november--adp-5061672"
+          },
+          {
+            "name": "Eurasia Business News, Stock market today, December 2, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
           }
         ]
       }
@@ -193,17 +205,21 @@
       "unit": "Index vs six major currencies",
       "what": "Measures the dollar against the euro, yen, pound and others. A stronger dollar makes imports cheaper for Americans and dollar debts heavier for other countries.",
       "context": {
-        "value": "about 104.0",
-        "label": "US dollar index, Nov 27, 2026",
-        "detail": "The dollar index rose 0.36% to 104.035 on Friday, near its highest since April 2025, as markets priced in a December Fed rate hike after core PCE inflation reached 3.3%. Higher expected US rates draw money into dollars.",
+        "value": "104.78",
+        "label": "US dollar index, Dec 2, 2026 (8:49 a.m. ET)",
+        "detail": "The dollar index edged up as markets priced a Fed rate rise at the Dec 9 meeting; higher US yields make dollar assets pay more than those in other currencies. The yen stayed weak near 159.6 per dollar on Nov 30.",
         "sources": [
           {
-            "name": "The Rio Times, Global economy briefing, Nov 28, 2026",
-            "url": "https://www.riotimesonline.com/global-economy-briefing-november-28-2026/"
+            "name": "Charles Schwab, Tech falls on Huang testimony, Marvell outlook, Dec 2, 2026",
+            "url": "https://www.schwab.com/learn/story/stock-market-update-open"
           },
           {
-            "name": "Marketcalls, Weekly roundup 28 November 2026: TCS jumps, Nifty run ends, Nov 28, 2026",
-            "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-28-november-2026.html"
+            "name": "Bloomberg via Swissinfo, Stocks get tech lift as AI rally picks up steam: markets wrap, Nov 30, 2026",
+            "url": "https://swissinfo.ch/eng/asian-stocks%2C-nasdaq-futures-rise-as-ai-rebounds%3A-markets-wrap/92458630"
+          },
+          {
+            "name": "Eurasia Business News, Stock market today, December 2, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
           }
         ]
       }
@@ -373,17 +389,17 @@
       "unit": "Index points",
       "what": "Korea's main index, dominated by chipmakers such as Samsung and SK Hynix, so it swings with the AI chip cycle.",
       "context": {
-        "value": "5,221",
-        "label": "KOSPI close, Nov 30, 2026",
-        "detail": "Korea's market jumped 6.2% on Monday to 5,221.17, after authorities expanded the market stabilization fund by $8 billion and chip stocks rallied. Taiwan's Taiex rose 4.6% the same day.",
+        "value": "5,348.86",
+        "label": "KOSPI close, Dec 2, 2026",
+        "detail": "Korea's Kospi rose 64.28 points, or 1.22%, on Dec 2, extending its rebound from 5,221 on Nov 30, a day when chipmakers worldwide extended gains after November's AI-led sell-off.",
         "sources": [
           {
-            "name": "AP via WSLS, Asian markets advance following last week's recovery on Wall Street, Nov 30, 2026",
-            "url": "https://www.wsls.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/"
+            "name": "Seoul Economic Daily, KOSPI closes at 5,348.86, up 64.28 points or 1.22%, Dec 2, 2026",
+            "url": "https://en.sedaily.com/market/2026/12/02/kospi-closes-at-534886-up-6428-points-or-122-percent"
           },
           {
-            "name": "XTB, Morning wrap: market gains, AI optimism returns, Nov 30, 2026",
-            "url": "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-market-gains-ai-optimism-eeturns-30-11-2026"
+            "name": "Bloomberg via Swissinfo, Stocks get tech lift as AI rally picks up steam: markets wrap, Nov 30, 2026",
+            "url": "https://swissinfo.ch/eng/asian-stocks%2C-nasdaq-futures-rise-as-ai-rebounds%3A-markets-wrap/92458630"
           }
         ]
       }
@@ -400,13 +416,21 @@
         "code": "bitcoin"
       },
       "context": {
-        "value": "about $59,900",
-        "label": "Bitcoin, Nov 30, 2026 (morning in Europe)",
-        "detail": "Bitcoin rose 1.2% to about $59,900 and ether 2% to about $1,670 as stocks rallied, after a run of outflows from bitcoin funds in late November.",
+        "value": "about $60,000",
+        "label": "Bitcoin, Dec 2, 2026 (morning in Europe)",
+        "detail": "Bitcoin traded around $59,800 to $60,200 on Wednesday and was down about 27% over 30 days, after falling 1.6% to $58,479 on Nov 30. Bets on another Fed rate rise, which lifted yields and the dollar, have weighed on assets that pay no income.",
         "sources": [
           {
-            "name": "XTB, Morning wrap: market gains, AI optimism returns, Nov 30, 2026",
-            "url": "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-market-gains-ai-optimism-eeturns-30-11-2026"
+            "name": "Eurasia Business News, Stock market today, December 2, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
+          },
+          {
+            "name": "Bloomberg via Swissinfo, Stocks get tech lift as AI rally picks up steam: markets wrap, Nov 30, 2026",
+            "url": "https://swissinfo.ch/eng/asian-stocks%2C-nasdaq-futures-rise-as-ai-rebounds%3A-markets-wrap/92458630"
+          },
+          {
+            "name": "Charles Schwab, Tech falls on Huang testimony, Marvell outlook, Dec 2, 2026",
+            "url": "https://www.schwab.com/learn/story/stock-market-update-open"
           }
         ]
       }

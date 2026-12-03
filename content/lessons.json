@@ -1888,5 +1888,42 @@
         "url": "https://www.kotakneo.com/news/regulations/rbi-monetary-policy-meeting-december-2-4-2026-repo-rate-decision-date-time-and-hike-expectations/"
       }
     ]
+  },
+  {
+    "id": "float",
+    "m": "business",
+    "mod": "Business model",
+    "title": "Insurance float: how other people's money became Berkshire's engine",
+    "added": "2026-12-03",
+    "layers": [
+      "Float is money an insurer holds and invests but that belongs, in the end, to someone else. A property and casualty insurer, the kind that covers cars, homes, businesses and disasters, collects premiums up front and pays claims later, sometimes months later and for some liability and reinsurance policies decades later. In between, the money sits on its balance sheet. Buffett called this a 'collect-now, pay-later model' and described float as 'money we hold and can invest but that does not belong to us.' Berkshire bought its first insurers, National Indemnity and National Fire & Marine, in 1967 for $8.6 million. Its float was $39 million in 1970, $1.6 billion in 1990, $65.8 billion in 2010, $147 billion at the end of 2021 and about $178.5 billion on September 30, 2026.",
+      "Two numbers decide whether float is a gift or a trap. The first is the underwriting result: premiums earned minus claims and expenses. Insurers track it with the combined ratio, claims plus expenses divided by premiums; below 100% means an underwriting profit, above 100% a loss. The second is what the float earns while it is invested, in bonds, Treasury bills or stocks. If an insurer breaks even on underwriting, its float is free money to invest. If it makes an underwriting profit, it is being paid to hold other people's money; Buffett wrote that then 'the float costs us less than nothing.' If it loses money on underwriting, that loss is the cost of the float, like interest on a loan. In Berkshire's third quarter of 2026, insurance underwriting earned $1.35 billion after tax, down from $2.37 billion a year earlier, and investment income on the insurance portfolio was $2.73 billion: two separate profit streams from the same business.",
+      "Float is powerful because it behaves like a loan with no fixed repayment date. Individual claims get paid, but new premiums keep arriving, so the total stays roughly stable as long as the business keeps writing policies; Buffett called it 'a revolving fund' rather than a strict liability, and said Berkshire's float could fall by 'no more than 3%' in any year. That steady pool let Berkshire buy whole companies and big stock positions without borrowing from banks or selling shares. The trap is competition: every insurer wants cheap float, so the industry routinely underprices policies. Buffett noted that in most years the industry's premiums 'have been inadequate to cover claims plus expenses,' and that 'there are a lot of ways to lose money in insurance.' An insurer that chases growth with cheap policies can show rising float for years and then discover, when claims arrive, that it was borrowing at a ruinous price.",
+      "When you look at an insurer, or any business that collects cash before it delivers, ask what the money costs and what it earns. Customer deposits at a bank, subscriptions paid a year in advance, gift cards, airline tickets and payment balances at a fintech app are all cousins of float. They are valuable only if the business does not have to overpay to attract them and does not take wild risks with them. The best insurers are willing to walk away from business priced too cheaply, even when rivals grab market share; the worst grow fastest just before a big loss year. Berkshire's record shows float compounding for almost six decades, but its own quarterly results show the underwriting profit can halve from one year to the next, which is why disciplined pricing, not size, is the real advantage.",
+      [
+        "What is this insurer's combined ratio over five or ten years, not just the last one?",
+        "How large is the float, and is it growing because of new customers or because prices are too low?",
+        "What does the float earn, and how much of the investment portfolio could fall in a crash?",
+        "Where else does a business collect cash before it delivers, and what does that money cost it?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Berkshire Hathaway, third-quarter 2026 earnings release (Form 8-K, Exhibit 99.1), Nov 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001067983/000119312526452530/brka-ex99_1.htm"
+      },
+      {
+        "name": "Artemis, Re/insurance: the engine of Berkshire Hathaway, Warren Buffett (2014 letter)",
+        "url": "https://www.artemis.bm/news/reinsurance-the-engine-of-berkshire-hathaway-warren-buffett/"
+      },
+      {
+        "name": "Insurance Journal, Insurance highlights from Buffett's 2011 letter to Berkshire shareholders, Mar 5, 2012",
+        "url": "https://www.insurancejournal.com/magazines/mag-features/2012/03/05/238104.htm"
+      },
+      {
+        "name": "GuruFocus, Warren Buffett's 2021 annual Berkshire Hathaway shareholder letter (dated Feb 26, 2022)",
+        "url": "https://m.gurufocus.com/news/1654090/warren-buffetts-2021-annual-berkshire-hathaway-shareholder-letter"
+      }
+    ]
   }
 ]
