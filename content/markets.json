@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "assets": [
     {
       "id": "gold",
@@ -44,13 +44,13 @@
         "code": "XAG"
       },
       "context": {
-        "value": "above $44/oz",
-        "label": "Silver futures, Nov 30, 2026",
-        "detail": "Silver fell toward $41 on Nov 26 after US core PCE inflation hit 3.3%, touched its weakest level since August 2025, then climbed back above $44 on Nov 30 as a global tech rally eased pressure on metals. Markets fully price a 25 basis point Fed hike in December, which raises the cost of holding a metal that pays no interest.",
+        "value": "near $46/oz",
+        "label": "Silver, Dec 3, 2026",
+        "detail": "Silver rose toward $46 on Dec 3 after a 12% drop in November, helped by weak private hiring, while markets priced about a 91% chance of a Fed rate rise in December and a strong dollar capped gains.",
         "sources": [
           {
-            "name": "Trading Economics, Silver news feed (Silver extends gains amid equity rally, Nov 30, 2026)",
-            "url": "https://tradingeconomics.com/commodity/silver/news/601732"
+            "name": "Trading Economics, Silver news, Dec 3, 2026",
+            "url": "https://tradingeconomics.com/commodity/silver/news/606034"
           }
         ]
       }
@@ -86,17 +86,13 @@
       "unit": "US$ per pound (futures)",
       "what": "The metal of wiring, grids, motors and data centers. Its price is read as a gauge of global industrial demand, especially China's.",
       "context": {
-        "value": "$12,289/t",
-        "label": "LME three-month copper, Nov 30, 2026 (early Asia trading)",
-        "detail": "Copper was heading for its worst month since 2011, down more than 13% in November by Reuters' count, as margin calls from falling stocks forced funds to sell metals. LME inventories rose 35% from mid-October to 346,175 tons on Nov 27, and traders are watching for a possible US tariff on refined copper.",
+        "value": "$12,378.50/t",
+        "label": "LME three-month copper, Dec 2, 2026 (1700 GMT)",
+        "detail": "Copper rose 0.9% on Dec 2, rebounding from an 11-month low last week that left it 22% below September's record of $14,875. Chinese import premiums have nearly tripled in six weeks, but rate-hike worries, weaker AI stocks and a strong dollar keep speculators wary.",
         "sources": [
           {
-            "name": "Business Recorder (Reuters), Copper edges higher but heads for worst month in 15 years, Nov 30, 2026",
-            "url": "https://www.brecorder.com/news/40451287/copper-edges-higher-but-heads-for-worst-month-in-15-years"
-          },
-          {
-            "name": "Ecofin Agency, Copper prices fall 16% in November, Dec 1, 2026",
-            "url": "https://www.ecofinagency.com/news-industry/0112-61326-copper-prices-fall-16-in-november-headed-for-their-worst-monthly-performance-in-15-years"
+            "name": "Reuters via Kitco, Copper price extends rebound, investors remain wary, Dec 2, 2026",
+            "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/copper-price-extends-rebound-investors-remain-wary"
           }
         ]
       }
@@ -136,17 +132,13 @@
       "unit": "US$ per million BTU (Henry Hub futures)",
       "what": "Heats homes and runs power plants. US prices depend on weather, storage levels and how much is exported as LNG.",
       "context": {
-        "value": "$3.433/mmBtu",
-        "label": "US natural gas futures (January contract), Nov 30, 2026 (06:44 GMT)",
-        "detail": "Gas fell 4.6% to $3.491 on Nov 27 after touching a nine-month high, as forecasts turned milder after the Thanksgiving storm, and slipped another 1.66% early on Nov 30. The latest storage withdrawal of 24 billion cubic feet was in line with the five-year average.",
+        "value": "$3.48/mmBtu",
+        "label": "US natural gas futures (January contract), Dec 3, 2026 (9:24 a.m. ET)",
+        "detail": "Gas eased 0.2% on Dec 3 as El Niño pointed to a milder winter and heating-demand forecasts fell. Analysts expected only a 14 billion cubic foot storage withdrawal for the week, against a five-year average of 40.",
         "sources": [
           {
-            "name": "Business Recorder (Reuters), US natural gas drops as warmer weather outlook curbs heating demand, Nov 29, 2026",
-            "url": "https://www.brecorder.com/news/40451223/us-natural-gas-drops-as-warmer-weather-outlook-curbs-heating-demand"
-          },
-          {
-            "name": "WiseVoter, Natural gas futures fall on mild weather outlook, Nov 30, 2026",
-            "url": "https://wisevoter.com/world/us/2026/11/30/natural-gas-futures-fall-mild-weather-outlook"
+            "name": "Reuters via Business Recorder, US natural gas futures ease, Dec 3, 2026",
+            "url": "https://www.brecorder.com/news/40451843/us-natural-gas-futures-ease"
           }
         ]
       }
@@ -187,12 +179,12 @@
       "what": "What a typical buyer pays on a 30-year fixed loan. It follows the 10-year Treasury yield plus a spread for risk and lender costs.",
       "context": {
         "value": "7.21%",
-        "label": "Freddie Mac 30-year fixed average (PMMS), week of Nov 25, 2026",
-        "detail": "The average 30-year rate eased to 7.21% from 7.28% a week earlier, and the 15-year to 6.54% from 6.66%, following the drop in Treasury yields. A year ago the 30-year averaged 6.23%.",
+        "label": "Freddie Mac 30-year fixed average (PMMS), week of Dec 3, 2026",
+        "detail": "The average 30-year rate held at 7.21%, up from 6.19% a year earlier, and the 15-year rate dipped to 6.50%. Rates have stayed in a narrow range as the 10-year Treasury yield hovers near 5% ahead of the Fed's Dec 9 decision.",
         "sources": [
           {
-            "name": "Freddie Mac, Primary Mortgage Market Survey, Nov 25, 2026",
-            "url": "https://www.freddiemac.com/pmms"
+            "name": "Freddie Mac via GlobeNewswire, Mortgage rates hold steady at 7.21%, Dec 3, 2026",
+            "url": "https://www.globenewswire.com/news-release/2026/12/03/3415130/0/en/mortgage-rates-hold-steady-at-7-21.html"
           }
         ]
       }
@@ -339,17 +331,13 @@
       "unit": "Index points",
       "what": "225 large Japanese companies. Moves with the yen, exports and chip stocks.",
       "context": {
-        "value": "60,071",
-        "label": "Nikkei 225 close, Nov 30, 2026",
-        "detail": "The Nikkei rose 2.3% to 60,070.75, up about 17% this year, as Asian markets followed Wall Street's best week since its correction. The yen stayed weak near 159.7 per dollar despite a hawkish tone from Bank of Japan Governor Ueda.",
+        "value": "61,583",
+        "label": "Nikkei 225 close, Dec 3, 2026",
+        "detail": "The Nikkei rose 1.57% on Dec 3, its sixth straight gain, on a weaker yen and a rally in tech and AI stocks led by SoftBank Group, Kioxia and Advantest.",
         "sources": [
           {
-            "name": "AP via WSLS, Asian markets advance following last week's recovery on Wall Street, Nov 30, 2026",
-            "url": "https://www.wsls.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/"
-          },
-          {
-            "name": "XTB, Morning wrap: market gains, AI optimism returns, Nov 30, 2026",
-            "url": "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-market-gains-ai-optimism-eeturns-30-11-2026"
+            "name": "Trading Economics, Japan stock market news, Dec 3, 2026",
+            "url": "https://tradingeconomics.com/japan/stock-market/news/594914"
           }
         ]
       }
@@ -416,21 +404,21 @@
         "code": "bitcoin"
       },
       "context": {
-        "value": "about $60,000",
-        "label": "Bitcoin, Dec 2, 2026 (morning in Europe)",
-        "detail": "Bitcoin traded around $59,800 to $60,200 on Wednesday and was down about 27% over 30 days, after falling 1.6% to $58,479 on Nov 30. Bets on another Fed rate rise, which lifted yields and the dollar, have weighed on assets that pay no income.",
+        "value": "about $51,000",
+        "label": "Bitcoin, Dec 3-4, 2026",
+        "detail": "Bitcoin fell to about $51,000 on Dec 3, its lowest since August 2024, after the NSA urged a fast move to quantum-resistant encryption and big tech companies backed the call, then slipped below $51,000 again on Dec 4 with an intraday low of $50,078. It is down about 42% this year, and US spot bitcoin ETFs lost $715.6 million on Dec 3 alone.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market today, December 2, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
+            "name": "Fortune, Bitcoin tumbles after tech giants back NSA call on quantum-proof encryption, Dec 3, 2026",
+            "url": "https://fortune.com/2026/12/03/bitcoin-tumbles-anthropic-tech-giants-nsa-call-quantum-computing/"
           },
           {
-            "name": "Bloomberg via Swissinfo, Stocks get tech lift as AI rally picks up steam: markets wrap, Nov 30, 2026",
-            "url": "https://swissinfo.ch/eng/asian-stocks%2C-nasdaq-futures-rise-as-ai-rebounds%3A-markets-wrap/92458630"
+            "name": "CoinTurk, Bitcoin falls below $51,000 as US spot ETFs record $715.6 million net outflow, Dec 4, 2026",
+            "url": "https://en.coin-turk.com/bitcoin-falls-below-51000-as-us-spot-etfs-record-715-6-million-net-outflow/"
           },
           {
-            "name": "Charles Schwab, Tech falls on Huang testimony, Marvell outlook, Dec 2, 2026",
-            "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+            "name": "CoinDesk, Bitcoin slid on a cryptography warning that never said which systems were at risk, Dec 3, 2026",
+            "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
           }
         ]
       }

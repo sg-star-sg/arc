@@ -2429,5 +2429,112 @@
         "url": "https://www.rttnews.com/3699636/schneider-electric-q3-revenues-climb-on-data-center-growth-lifts-fy26-outlook.aspx"
       }
     ]
+  },
+  {
+    "ticker": "SKHY",
+    "yahoo": "SKHY",
+    "name": "SK hynix",
+    "country": "South Korea",
+    "sector": "Technology",
+    "theme": "High-bandwidth memory that feeds AI chips",
+    "what": "SK hynix, based in Korea and listed in Seoul and as a Nasdaq ADR (SKHY), makes DRAM, NAND flash and the high-bandwidth memory (HBM) stacked next to AI accelerators.",
+    "past": {
+      "label": "Revenue, full year 2025",
+      "value": "₩97.15 T",
+      "detail": "SK hynix had record 2025 revenue of 97.15 trillion won, up 46.8%, and operating profit of 47.2 trillion won. Its fourth quarter of 2025 brought in 32.83 trillion won at a 58% operating margin."
+    },
+    "current": {
+      "label": "Revenue, Q3 2026 (July-September)",
+      "value": "₩104.6 T",
+      "growth": 328,
+      "detail": "Third-quarter revenue rose 328% from a year earlier to 104.6 trillion won, the first quarter above 100 trillion won, and operating profit rose 632% to 83.3 trillion won, an 80% operating margin, up from 47% a year earlier. DRAM average prices rose at a high-20% rate from the prior quarter. Net income was 39.8 trillion won, down 58% from the second quarter because of currency and investment losses."
+    },
+    "future": {
+      "label": "Long-term supply agreements, as of Oct 28, 2026",
+      "value": ">50% of 2027-28 capacity",
+      "detail": "SK hynix has long-term agreements with 14 major customers covering more than half of its 2027-2028 production capacity and expects demand to exceed supply through 2030. It expects HBM4 to overtake HBM3E in volume and revenue in Q4 2026, is ramping its M15X fab to full capacity by year-end, expects Yongin Phase 1 to start full operation in 2027, and says investment will increase significantly next year. It plans about 100 trillion won of shareholder returns for 2026."
+    },
+    "drivers": [
+      "HBM4 shipments for AI accelerators, set to become its main product in Q4 2026",
+      "DRAM and NAND prices rising sharply",
+      "Long-term agreements covering more than half of 2027-28 capacity",
+      "New capacity at M15X, Yongin and a $4 billion packaging plant in Indiana"
+    ],
+    "risks": [
+      "Memory is a famously cyclical business, and record margins rest on rising prices",
+      "A top customer, identified by Korean media as Nvidia, paid 14.79% of Jan-Sep revenue, and Nvidia's leadership changed in November",
+      "Samsung is expected by Counterpoint to overtake it in HBM by 2027",
+      "Its China fabs depend on annual US export licenses",
+      "Korean stocks are volatile: the KOSPI fell 6.16% and SK hynix 11.05% on Nov 25, 2026"
+    ],
+    "watch": [
+      "Whether HBM4 overtakes HBM3E in Q4 as planned",
+      "Q4 operating profit against brokerage estimates near 104 trillion won",
+      "The size of 2027 capital spending",
+      "Renewal of US licenses for its China fabs",
+      "Samsung's share of HBM4 supply"
+    ],
+    "why": "AI chips need stacks of high-bandwidth memory, and SK hynix supplies most of Nvidia's: Daishin Securities estimates 55% of its HBM4 this year. Memory shortages pushed its quarterly revenue past 100 trillion won at an 80% operating margin, and customers have locked in more than half of its 2027-28 output. The counterweights are memory's boom-and-bust history and its dependence on a few AI buyers.",
+    "expect": {
+      "company": [
+        "HBM4 to overtake HBM3E in volume and revenue in Q4 2026 (Oct 28, 2026)",
+        "Demand to exceed supply through 2030 (Oct 28, 2026)",
+        "Investment to increase significantly in 2027, timing adjusted flexibly (Oct 28, 2026)",
+        "About 100 trillion won of 2026 shareholder returns, at least 50% of free cash flow (Oct 27, 2026)"
+      ],
+      "analysts": [
+        "Meritz Securities: Q4 2026 operating profit of 103.8 trillion won and 2027 operating profit of 481 trillion won (Nov 1, 2026)",
+        "Hana Securities: Q4 2026 operating profit of 104 trillion won and 2027 of 465 trillion won (Nov 1, 2026)",
+        "Counterpoint: Samsung to overtake SK hynix in HBM starting with HBM4 (Oct 28, 2026)"
+      ]
+    },
+    "scenarios": {
+      "bull": "AI demand keeps memory short through 2030 as the company expects, HBM4 ramps smoothly and new fabs add volume at high prices.",
+      "base": "Long-term agreements keep volumes high in 2027 while prices cool from their peak and Samsung wins back some HBM share.",
+      "bear": "AI spending slows or a key customer cuts orders, memory prices fall as new capacity arrives, and margins shrink as they have in past memory downturns."
+    },
+    "updated": "2026-12-04",
+    "radar": {
+      "added": "2026-12-04",
+      "why": "SK hynix's third-quarter revenue topped 100 trillion won for the first time, up 328% from a year earlier at an 80% operating margin, and long-term deals with 14 customers already cover more than half of its 2027-28 capacity."
+    },
+    "sources": [
+      {
+        "name": "SK hynix Newsroom, Q3 2026 business results, Oct 28, 2026",
+        "url": "https://news.skhynix.com/en/q3-2026-business-results/"
+      },
+      {
+        "name": "Korea Times, SK hynix posts record 2025 profit driven by AI memory boom, Jan 28, 2026",
+        "url": "https://www.koreatimes.co.kr/business/tech-science/20260128/sk-hynix-posts-record-2025-profit-driven-by-ai-memory-boom"
+      },
+      {
+        "name": "investingLive, SK hynix Q3 operating profit beats at 83tn won, unveils 100tn won shareholder payout plan, Oct 27, 2026",
+        "url": "https://investinglive.com/stocks/sk-hynix-q3-operating-profit-beats-at-83tn-won-unveils-100tn-won-shareholder-payout-plan/"
+      },
+      {
+        "name": "Herald Corp, brokerage estimates for SK hynix, Nov 1, 2026",
+        "url": "https://mbiz.heraldcorp.com/article/10925202"
+      },
+      {
+        "name": "Korea JoongAng Daily, Jensen Huang's exit clouds future Nvidia demand for Korean chipmakers, Nov 12, 2026",
+        "url": "https://www.koreajoongangdaily.com/business/jensen-huangs-exit-clouds-future-nvidia-demand-for-korean-chipmakers/12970507"
+      },
+      {
+        "name": "FourWeekMBA, SK hynix's top buyer seen as Nvidia paid 35 trillion won, Nov 17, 2026",
+        "url": "https://fourweekmba.com/ai-sk-hynixs-top-buyer-seen-as-nvidia-paid-35-trillion-won/"
+      },
+      {
+        "name": "Benzinga via Webull, SK hynix Q3 results, Oct 28, 2026",
+        "url": "https://www.webull.com/news/15825833888646144"
+      },
+      {
+        "name": "Tom's Hardware, SK hynix raises a record $26.5 billion in US IPO, Jul 10, 2026",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-raises-a-record-usd26-5-billion-in-historic-u-s-ipo-south-korean-memory-giant-to-fund-massive-hbm-manufacturing-expansions"
+      },
+      {
+        "name": "Coinotag, SK hynix slides 11.05% in KOSPI crash, Nov 26, 2026",
+        "url": "https://en.coinotag.com/sk-hynix-slides-11-05-kospi-crash"
+      }
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -288,14 +288,38 @@
   ],
   "flows": [
     {
-      "title": "Stock funds had their biggest weekly outflow in 14 months",
-      "stat": "-$22.7B",
-      "statLabel": "Net flows into global equity funds, week to Nov 25, 2026 (LSEG Lipper)",
-      "detail": "Investors pulled $22.73 billion from global stock funds, including $30.57 billion from US funds and $7.57 billion from technology funds, while European funds took in $7.29 billion and emerging-market funds had an eighth straight week of inflows. Money market funds lost $49.42 billion, a third weekly outflow, and government bond funds took in $7.14 billion.",
+      "title": "Stock funds swung back to inflows, led by Europe",
+      "stat": "+$17.1B",
+      "statLabel": "Net flows into global equity funds, week to Dec 2, 2026 (LSEG Lipper)",
+      "detail": "Global equity funds took in $17.14 billion after the prior week's big outflow, with European funds adding $11.65 billion, Asian funds $1.75 billion and US funds $690 million. Bond funds lost $4.49 billion, a fourth weekly outflow, while money market funds took in $115.37 billion.",
       "sources": [
         {
-          "name": "Reuters via KFGO, Global equity funds log biggest weekly outflow in 14 months, Nov 27, 2026",
-          "url": "https://kfgo.com/2026/11/27/global-equity-funds-log-biggest-weekly-outflow-in-14-months/"
+          "name": "Reuters via Investing.com, Weekly inflows return to global equity funds, led by purchases in Europe, Dec 4, 2026",
+          "url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin ETFs lost $716 million in a day on quantum fears",
+      "stat": "-$715.6M",
+      "statLabel": "Net flows from US spot bitcoin ETFs, Dec 3, 2026 (Farside Investors data)",
+      "detail": "US spot bitcoin ETFs lost $715.6 million on Dec 3, led by $420.4 million from BlackRock's IBIT and $203.6 million from Fidelity's FBTC, after taking in $190.2 million on Dec 2. Flows for Dec 1-3 totaled about -$840 million as bitcoin fell toward $51,000.",
+      "sources": [
+        {
+          "name": "CoinTurk, Bitcoin falls below $51,000 as US spot ETFs record $715.6 million net outflow, Dec 4, 2026",
+          "url": "https://en.coin-turk.com/bitcoin-falls-below-51000-as-us-spot-etfs-record-715-6-million-net-outflow/"
+        }
+      ]
+    },
+    {
+      "title": "Money market funds passed $8 trillion",
+      "stat": "$8.08T",
+      "statLabel": "US money market fund assets, week ended Dec 2, 2026 (ICI)",
+      "detail": "Money market funds rose $96.74 billion to $8.08 trillion, almost all from institutions ($4.96 trillion, up $93.33 billion), while retail funds held $3.11 trillion. Cash keeps piling up while short-term rates stay high and markets expect the Fed to raise them.",
+      "sources": [
+        {
+          "name": "Investment Company Institute, Money market fund assets, Dec 3, 2026",
+          "url": "https://www.ici.org/research/stats/mmf"
         }
       ]
     },
@@ -332,18 +356,6 @@
         {
           "name": "BigGo Finance, Copper plunges nearly 6% in a single day to seven-month low, Nov 19, 2026",
           "url": "https://finance.biggo.com/news/e7a16a2e-2c79-4d72-9c78-f5fb7ab35144"
-        }
-      ]
-    },
-    {
-      "title": "Bitcoin funds lost money for a seventh straight day",
-      "stat": "$453M",
-      "statLabel": "Net outflows from bitcoin funds, Nov 25, 2026 (Saxo)",
-      "detail": "Bitcoin funds lost $453.1 million on Nov 25, mostly from BlackRock's IBIT, the seventh day of outflows in a row, with bitcoin near $60,000.",
-      "sources": [
-        {
-          "name": "Saxo Bank, Market Quick Take, Nov 26, 2026",
-          "url": "https://home.saxo/en-gb/content/articles/macro/market-quick-take---nasdaq-briefly-hits-bear-market-territory-before-paring-losses---26-november-2026-26112026"
         }
       ]
     },
@@ -404,18 +416,6 @@
       ]
     },
     {
-      "title": "Nearly $8 trillion still sits in money market funds",
-      "stat": "$7.98T",
-      "statLabel": "US money market fund assets, week ended Nov 18 2026 (ICI)",
-      "detail": "Money market funds held $7.98 trillion in the week to November 18, down $3.58 billion from the week before. Government funds held $6.59 trillion of that, and institutions owned $4.86 trillion against $3.11 trillion for retail investors.",
-      "sources": [
-        {
-          "name": "Investment Company Institute, Money Market Fund Assets, Nov 19 2026",
-          "url": "https://www.ici.org/research/stats/mmf"
-        }
-      ]
-    },
-    {
       "title": "Silver ETFs kept adding metal",
       "stat": "4.9M oz",
       "statLabel": "Rise in known silver ETF holdings, October 2026 (Sprott, Bloomberg data)",
@@ -429,6 +429,42 @@
     }
   ],
   "insiders": [
+    {
+      "company": "Natuzzi",
+      "ticker": "NTZ",
+      "who": "Pasquale Natuzzi, director and founder",
+      "what": "Bought 49,115,910 shares at an average of $0.4112, about $20.2 million",
+      "date": "2026-12-01",
+      "detail": "The shares are held indirectly, and the purchase lifted his holding to 80,083,431 shares, up 159%. It was his first open-market purchase in at least 12 months, at a share price under one dollar for the Italian furniture maker.",
+      "sources": [
+        {
+          "name": "SEC Form 4 filing, Natuzzi S.p.A., filed Dec 3, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/900391/000119312526486834/0001193125-26-486834-index.htm"
+        },
+        {
+          "name": "Callisto Ventures, Natuzzi director Pasquale Natuzzi buys $20.2M of stock, Dec 3, 2026",
+          "url": "https://insider.callisto.ventures/news/2026/12/03/ntz-natuzzi-s-p-a-director-pasquale-natuzzi-buys-20-2m-of-stock-first-buy-in-12-months-2a3f27"
+        }
+      ]
+    },
+    {
+      "company": "JBS",
+      "ticker": "JBS",
+      "who": "Wesley Mendonça Batista, director (with Joesley Mendonça Batista, director)",
+      "what": "Each bought 384,300 Class A shares at an average of $12.35, about $4.75 million each",
+      "date": "2026-12-01",
+      "detail": "The brothers, whose family controls the world's largest meat company, each bought through Brazilian depositary receipts at R$68.21-70.10 a share, held indirectly. For Joesley it was the first open-market purchase in 12 months.",
+      "sources": [
+        {
+          "name": "SEC Form 4 filing, JBS N.V. (Wesley Mendonça Batista), filed Dec 3, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1791942/000121390026126614/0001213900-26-126614-index.htm"
+        },
+        {
+          "name": "Callisto Ventures, Joesley Mendonça Batista buys $4.75M of JBS N.V., Dec 3, 2026",
+          "url": "https://insider.callisto.ventures/news/2026/12/03/joesley-mendonca-batista-buys-4-75m-of-jbs-n-v-a-first-open-market-buy-in-12-months-37a2e1"
+        }
+      ]
+    },
     {
       "company": "American Bitcoin",
       "ticker": "ABTC",

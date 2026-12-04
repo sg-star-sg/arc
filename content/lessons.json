@@ -1925,5 +1925,42 @@
         "url": "https://m.gurufocus.com/news/1654090/warren-buffetts-2021-annual-berkshire-hathaway-shareholder-letter"
       }
     ]
+  },
+  {
+    "id": "pqcrypto",
+    "m": "future",
+    "mod": "Future industries",
+    "title": "Post-quantum risk: when the math that locks up money needs replacing",
+    "added": "2026-12-04",
+    "layers": [
+      "Almost every piece of digital money is protected by public-key cryptography. You hold a private key, a secret number, and the world sees a matching public key. Anyone can use the public key to check that a message or payment really came from you, but working backward from the public key to the private one is a math problem so hard that ordinary computers would need an impossibly long time. Bank websites, card payments, software updates and crypto wallets all rest on this. Bitcoin signs every transaction with the Elliptic Curve Digital Signature Algorithm (ECDSA) and, since its Taproot upgrade, Schnorr signatures, both built on an elliptic curve called secp256k1. Whoever can produce a valid signature controls the coins; there is no bank to call to reverse a theft.",
+      "Post-quantum risk is the chance that a new kind of computer, or a new method of attack, makes that hard problem easy. A large enough quantum computer could in principle work out private keys from public keys for the methods widely used today, the RSA and elliptic-curve families. The defense is to switch to post-quantum cryptography, new methods built on problems believed to be hard even for quantum machines, such as hash-based signatures. Switching is slow: every system, device and partner has to upgrade. On Dec 2, 2026 the NSA told operators of US national security systems to 'immediately accelerate' that switch, citing discoveries disclosed by AI companies, while a joint statement with CISA and the National Cyber Director said the advances 'do not present an immediate and widespread threat.' Cloudflare's chief executive told people to assume the risk applies to 'anything that uses RSA or Elliptic Curve cryptography.'",
+      "Two features make this a financial risk and not just a technical one. The first is 'harvest now, decrypt later': in the NSA's words, adversaries 'are already collecting encrypted information to decrypt once the capabilities become available,' so data that must stay secret for years is exposed today even if the breaking machine arrives later. The second is exposure that is already public. In bitcoin, an ordinary SegWit address keeps its public key hidden until the coins are spent, but addresses that have been spent from before, and Taproot outputs, show the public key on the blockchain right away, which is exactly what an attacker would need. Upgrading a decentralized network also needs broad agreement: Solana has targeted March 2027 for post-quantum security, while bitcoin has no date yet, and a draft proposal, BIP-360, is still under discussion. A bank can push a security update overnight; a network of independent owners cannot.",
+      "Judge any asset or company by how exposed it is to a security change and how fast it can adapt. Ask three things: does its value depend on secrets staying secret for many years, who has to agree before it can upgrade, and what happens to holders who do not upgrade in time. Then separate a proven break from a warning. On Dec 3 bitcoin fell about 14% in a day to near $51,000 on a statement that named no system and no algorithm; cybersecurity companies that sell the fix rose sharply. Markets price uncertainty fast and often overshoot in both directions, so the useful work is reading what was actually said, sizing positions so a sudden 15% drop does not force you to sell, and avoiding borrowed money in assets where a single headline can move the price that much.",
+      [
+        "What does this asset's security depend on, and has the owner or network said how and when it will move to post-quantum methods?",
+        "Who must agree before the system can upgrade, and how long has that taken in the past?",
+        "Is the risk a demonstrated break or a warning, and which named systems, if any, are affected?",
+        "If this position fell 15% in a day, would I be forced to sell, or could I wait?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "CBS News, Bitcoin is tanking amid rising quantum computing risks. Here's why, Dec 3, 2026",
+        "url": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/"
+      },
+      {
+        "name": "CoinDesk, Bitcoin slid on a cryptography warning that never said which systems were at risk, Dec 3, 2026",
+        "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+      },
+      {
+        "name": "24/7 Wall St. via Yahoo Finance, What the NSA's new encryption warning means for Bitcoin holders, Dec 3, 2026",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/nsa-encryption-warning-means-bitcoin-123906891.html"
+      },
+      {
+        "name": "Fortune, Bitcoin tumbles after tech giants back NSA call on quantum-proof encryption, Dec 3, 2026",
+        "url": "https://fortune.com/2026/12/03/bitcoin-tumbles-anthropic-tech-giants-nsa-call-quantum-computing/"
+      }
+    ]
   }
 ]

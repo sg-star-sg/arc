@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-04-quantum-encryption-warning",
+    "date": "2026-12-04",
+    "kind": "Signal",
+    "m": "future",
+    "title": "An encryption warning from the NSA knocks bitcoin to a two-year low",
+    "stat": "14%",
+    "statLabel": "Bitcoin's fall from above $59,000 on Dec 2 to about $51,000 on Dec 3, 2026 (CBS News)",
+    "body": "On Dec 2 the NSA told operators of US national security systems to immediately accelerate their move to post-quantum cryptography, saying AI companies had disclosed recent discoveries that, combined with advances in quantum computing, could threaten the encryption protecting sensitive information, and warning that adversaries are already collecting encrypted data to decrypt later. A joint statement from the NSA, CISA and the Office of the National Cyber Director said the advances do not present an immediate and widespread threat, and none of the announcements named bitcoin or any specific algorithm. Big tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle publicly backed the call. Bitcoin, whose ownership is secured by elliptic-curve signatures, fell to as low as $50,800 on Dec 3, its lowest since August 2024; Strategy fell 14.7% and Coinbase 9.8%, while Cloudflare rose 12.5%, and more than $1 billion of leveraged bitcoin bets were liquidated.",
+    "why": "Markets sell first when a risk is real but unmeasured: no one outside the companies knows exactly what was found, so prices fell on the possibility rather than on a proven break. The practical lesson is that every digital asset, from a bank login to a bitcoin wallet, rests on math that may need replacing, and assets that can upgrade their security quickly carry less of this risk than those that need slow, collective agreement to change. It also shows why position size matters in volatile assets: borrowed bets were forced out at the lows.",
+    "lessons": [
+      "pqcrypto",
+      "alts",
+      "leverage"
+    ],
+    "sources": [
+      {
+        "name": "CBS News, Bitcoin is tanking amid rising quantum computing risks. Here's why, Dec 3, 2026",
+        "url": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/"
+      },
+      {
+        "name": "CoinDesk, Bitcoin slid on a cryptography warning that never said which systems were at risk, Dec 3, 2026",
+        "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+      },
+      {
+        "name": "24/7 Wall St. via Yahoo Finance, What the NSA's new encryption warning means for Bitcoin holders, Dec 3, 2026",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/nsa-encryption-warning-means-bitcoin-123906891.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-03-buffett-dies",
     "date": "2026-12-03",
     "kind": "Signal",
