@@ -2536,5 +2536,77 @@
         "url": "https://en.coinotag.com/sk-hynix-slides-11-05-kospi-crash"
       }
     ]
+  },
+  {
+    "ticker": "CRDO",
+    "name": "Credo Technology",
+    "country": "United States",
+    "sector": "Technology",
+    "theme": "The cables and chips that connect AI accelerators",
+    "what": "Credo, based in San Jose, makes active electrical cables, optical transceivers and components, and retimer chips that move data between AI accelerators, switches and servers inside data centers.",
+    "past": {
+      "label": "Revenue, fiscal 2026 (year to May 2, 2026)",
+      "value": "$1.34 B",
+      "detail": "Revenue more than tripled to $1.335 billion from $436.8 million in fiscal 2025, and GAAP net income rose to $472.3 million from $52.2 million. GAAP gross margin improved to 68.0% from 64.8%."
+    },
+    "current": {
+      "label": "Revenue, Q2 fiscal 2027 (quarter to Oct 31, 2026)",
+      "value": "$540.2 M",
+      "growth": 101.5,
+      "detail": "Revenue rose 101.5% from a year earlier and 12.8% from the prior quarter. GAAP net income was $157.0 million, up from $82.6 million, and non-GAAP operating margin was 48.6%. GAAP gross margin slipped to 63.9% from 67.5% a year earlier, partly because of amortization of acquired intangibles."
+    },
+    "future": {
+      "label": "Company guidance, Q3 fiscal 2027 (quarter to Jan 30, 2027)",
+      "value": "$645-655 M",
+      "detail": "Credo expects revenue of $645 million to $655 million, about 19% to 21% above the second quarter, with GAAP gross margin of 62% to 64% and non-GAAP gross margin of 65% to 67%."
+    },
+    "drivers": [
+      "AI clusters that need more and faster links between accelerators",
+      "Active electrical cables replacing passive copper inside racks",
+      "A broader lineup now spanning copper, optical and memory interconnect",
+      "Operating leverage: non-GAAP operating expenses grew far slower than revenue"
+    ],
+    "risks": [
+      "Its sales depend on a small group of AI data-center builders, whose spending can pause, as the Dec 4, 2026 selloff in AI suppliers showed",
+      "Gross margin has drifted down from a year ago",
+      "Goodwill jumped to $986.7 million from $92.8 million after an acquisition, adding integration risk",
+      "Cash and short-term investments fell to $872.6 million from about $1.44 billion in May",
+      "Bigger chip companies compete in optical and connectivity parts"
+    ],
+    "watch": [
+      "Whether Q3 revenue lands in the $645-655 million range",
+      "Gross margin against the 62-64% GAAP guide",
+      "Customer concentration disclosed in its quarterly filing",
+      "Signs that AI capital spending plans are being cut after OpenAI's revenue stall"
+    ],
+    "why": "Every AI accelerator has to talk to thousands of others, and Credo sells the cables and chips that carry that traffic. Its revenue doubled from a year earlier to $540.2 million while non-GAAP operating expenses rose far more slowly, lifting non-GAAP operating margin to 48.6%, and it guided to another roughly 20% jump next quarter. Its fortunes ride on the same few AI builders as the rest of the supply chain.",
+    "expect": {
+      "company": [
+        "Q3 fiscal 2027 revenue of $645-655 million (Dec 1, 2026)",
+        "Q3 GAAP gross margin of 62-64%, non-GAAP 65-67% (Dec 1, 2026)",
+        "Q3 non-GAAP operating expenses of $100-105 million (Dec 1, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "AI builders keep expanding clusters, Credo's newer optical and memory-interconnect products add to cable sales, and margins hold in the guided range.",
+      "base": "Revenue keeps growing with AI data-center construction, while gross margin stays a little below last year as the product mix broadens and acquired intangibles are amortized.",
+      "bear": "A slowdown in AI spending, like the one feared after OpenAI's revenue stall, leads big customers to cut or delay orders, and bigger competitors pressure prices."
+    },
+    "updated": "2026-12-05",
+    "radar": {
+      "added": "2026-12-05",
+      "why": "Credo's revenue rose 101.5% from a year earlier to $540.2 million in the quarter to Oct 31, 2026, and it guided to $645-655 million for the next quarter, as AI data centers buy more of its high-speed cables and connectivity chips."
+    },
+    "sources": [
+      {
+        "name": "Credo Technology, Reports second quarter of fiscal year 2027 financial results (SEC 8-K Exhibit 99.1), Dec 1, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001807794/000162828026076473/credoq22027ex-991.htm"
+      },
+      {
+        "name": "Credo Technology, Reports fourth quarter and fiscal year 2026 financial results (SEC 8-K Exhibit 99.1), Jun 1, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001807794/000162828026039474/credoq42026ex-991.htm"
+      }
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "assets": [
     {
       "id": "gold",
@@ -13,21 +13,13 @@
         "code": "XAU"
       },
       "context": {
-        "value": "about $3,702/oz",
-        "label": "Gold, Dec 2, 2026 (8:49 a.m. ET)",
-        "detail": "Gold rose about 2% on Wednesday morning, after slipping 0.8% to $3,625.80 on Nov 30. It climbed even as the 10-year Treasury yield closed above 5% and markets bet on a Fed rate rise on Dec 9, which normally weighs on a metal that pays no interest, while tanker attacks in the Strait of Hormuz kept geopolitical risk high.",
+        "value": "about $3,719/oz",
+        "label": "Spot gold, Dec 4, 2026 (Kitco, intraday)",
+        "detail": "Gold slipped 0.43% to near $3,718.94 and briefly dipped below $3,700 on Dec 4, even as Treasury yields fell, while silver dropped 1.2% to about $45.36. Traders still expect the Fed to raise rates on Dec 9, which raises the cost of holding a metal that pays no interest.",
         "sources": [
           {
-            "name": "Charles Schwab, Tech falls on Huang testimony, Marvell outlook, Dec 2, 2026",
-            "url": "https://www.schwab.com/learn/story/stock-market-update-open"
-          },
-          {
-            "name": "Bloomberg via Swissinfo, Stocks get tech lift as AI rally picks up steam: markets wrap, Nov 30, 2026",
-            "url": "https://swissinfo.ch/eng/asian-stocks%2C-nasdaq-futures-rise-as-ai-rebounds%3A-markets-wrap/92458630"
-          },
-          {
-            "name": "Eurasia Business News, Stock market today, December 2, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
+            "name": "Eurasia Business News, Stock market today, Dec 4, 2026: OpenAI slowdown hits tech as jobs report lowers yields, Dec 4, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
           }
         ]
       }
@@ -105,21 +97,17 @@
       "unit": "US$ per barrel (futures)",
       "what": "The global oil benchmark. Moves with supply decisions by OPEC+, conflict in the Gulf, and demand from China and the US.",
       "context": {
-        "value": "$95.43/bbl",
-        "label": "Brent crude futures, Dec 2, 2026 (10:58 a.m. ET)",
-        "detail": "Brent jumped more than $4 a barrel on Dec 1 after Iran's Revolutionary Guards said three tankers struck mines while leaving the Strait of Hormuz, and rose again on Dec 2 as Iran threatened energy infrastructure across the region. At least 18 tankers were attacked in the Strait in November, but tanker tracking showed Gulf oil exports still above 80% of pre-war levels, which is why some analysts call the rise a risk premium rather than a real supply loss.",
+        "value": "$90.96/bbl",
+        "label": "Brent crude futures, Dec 4, 2026 (intraday, per CNBC)",
+        "detail": "Brent fell about 2.1% on Dec 4 from Thursday's settlement of $92.94, and US crude fell 1.9% to about $82.74, on a day when stocks slid and the US reported job losses. Earlier in the week Brent had jumped above $95 after attacks on tankers leaving the Strait of Hormuz.",
         "sources": [
+          {
+            "name": "Eurasia Business News, Stock market today, Dec 4, 2026: OpenAI slowdown hits tech as jobs report lowers yields, Dec 4, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
+          },
           {
             "name": "Reuters via Business Recorder, Oil extends rally as mounting attacks on Gulf shipping raise supply concerns, Dec 2, 2026",
             "url": "https://www.brecorder.com/news/40451697/oil-prices-rise-about-1-on-shipping-attacks-in-strait-of-hormuz"
-          },
-          {
-            "name": "Reuters via BOE Report, Oil prices extend gains on shipping attacks in Strait of Hormuz, Dec 1, 2026",
-            "url": "https://boereport.com/2026/12/01/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz/"
-          },
-          {
-            "name": "Oilprice.com via Yahoo Finance, Oil prices edge lower despite mounting Middle East supply risks, Dec 2, 2026",
-            "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-lower-despite-055000843.html"
           }
         ]
       }
@@ -151,21 +139,17 @@
       "unit": "Yield, %",
       "what": "The interest rate the US government pays to borrow for ten years. It sets the tone for mortgage rates and for how much investors pay for stocks.",
       "context": {
-        "value": "5.05%",
-        "label": "US 10-year Treasury yield close, Dec 1, 2026",
-        "detail": "The 10-year yield closed at 5.05% on Dec 1, its first close above 5% since Nov 19, as strong data fed bets on another Fed rate rise at the Dec 9 meeting. ADP said private employers added 76,000 jobs in November, and the official jobs report is due Dec 4.",
+        "value": "5.04%",
+        "label": "US 10-year Treasury yield, Dec 4, 2026 (intraday)",
+        "detail": "The 10-year yield fell about 10 basis points after the November jobs report showed a loss of 6,000 jobs against forecasts of a gain, with September and October revised down by 78,000. Derivatives traders still expect a quarter-point Fed hike on Dec 9.",
         "sources": [
           {
-            "name": "Charles Schwab, Tech falls on Huang testimony, Marvell outlook, Dec 2, 2026",
-            "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+            "name": "Eurasia Business News, Stock market today, Dec 4, 2026: OpenAI slowdown hits tech as jobs report lowers yields, Dec 4, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
           },
           {
-            "name": "Investing.com, US private payrolls rise to 76,000 in November - ADP, Dec 2, 2026",
-            "url": "https://www.investing.com/news/economic-indicators/us-private-payrolls-rise-to-76000-in-november--adp-5061672"
-          },
-          {
-            "name": "Eurasia Business News, Stock market today, December 2, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
+            "name": "StockAnalysis, US economy unexpectedly loses 6,000 jobs in November as unemployment rate falls to 4.0%, Dec 4, 2026",
+            "url": "https://stockanalysis.com/news/us-jobs-report-november-2026"
           }
         ]
       }
@@ -262,17 +246,17 @@
       "unit": "Index points",
       "what": "500 large US companies weighted by size. The benchmark most US investors measure themselves against.",
       "context": {
-        "value": "7,404.20",
-        "label": "S&P 500 close, Dec 1, 2026",
-        "detail": "The index rose 0.8% on Dec 1, adding to Monday's gain, as stocks bounced back from a brutal November. Data showed November factory activity (ISM 55.4) and October job openings (7.74 million, the most since May 2024) beating forecasts, which keeps a quarter-point Fed rate increase on Dec 9 almost fully priced in.",
+        "value": "7,297.07",
+        "label": "S&P 500 close, Dec 4, 2026",
+        "detail": "The index fell 1.47% on Dec 4, ending the week about flat, after the Wall Street Journal reported OpenAI's revenue had stalled at about $50 billion a year, hitting chip and cloud stocks, and the US reported 6,000 fewer jobs in November. Traders still expect a quarter-point Fed rate increase on Dec 9.",
         "sources": [
           {
-            "name": "The Motley Fool, Stock market today, Dec. 1: Stocks roar back after a brutal November, Dec 1, 2026",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+            "name": "STL.News, Stock market closing report, Dec 4, 2026",
+            "url": "https://stl.news/stock-market-closing-report-december-4-2026"
           },
           {
-            "name": "Kitco, Gold rises, silver rallies as dollar eases ahead of key U.S. jobs data, Dec 1, 2026",
-            "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am"
+            "name": "Eurasia Business News, Stock market today, Dec 4, 2026: OpenAI slowdown hits tech as jobs report lowers yields, Dec 4, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
           }
         ]
       }
@@ -285,17 +269,17 @@
       "unit": "Index points",
       "what": "Heavy in technology and AI companies, so it moves more than the S&P 500.",
       "context": {
-        "value": "24,800.05",
-        "label": "Nasdaq Composite close, Dec 1, 2026",
-        "detail": "The Nasdaq rose 1.3% on Dec 1 after a 1.45% gain on Nov 30, led by a recovery in technology and chip stocks; Dell rose 7.5% and Bloom Energy 18% on reports that SpaceX plans 4.3 gigawatts of its fuel cells for an AI data center.",
+        "value": "24,186.78",
+        "label": "Nasdaq Composite close, Dec 4, 2026",
+        "detail": "The Nasdaq fell 2.37% on Dec 4 as Nvidia closed down 7.8% and other AI suppliers slid on the report that OpenAI's annualized revenue was flat since late September and nearly 20% below its own goal. It still ended the week up 0.24%.",
         "sources": [
           {
-            "name": "The Motley Fool, Stock market today, Dec. 1: Stocks roar back after a brutal November, Dec 1, 2026",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+            "name": "STL.News, Stock market closing report, Dec 4, 2026",
+            "url": "https://stl.news/stock-market-closing-report-december-4-2026"
           },
           {
-            "name": "Kitco, Gold rises, silver rallies as dollar eases ahead of key U.S. jobs data, Dec 1, 2026",
-            "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am"
+            "name": "TipRanks, OpenAI's stalled $50 billion revenue pace sends U.S. chip and cloud stocks sliding again, Dec 4, 2026",
+            "url": "https://www.tipranks.com/news/openais-stalled-50-billion-revenue-pace-sends-u-s-chip-and-cloud-stocks-sliding-again"
           }
         ]
       }

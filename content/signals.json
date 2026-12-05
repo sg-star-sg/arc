@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-05-openai-revenue-stalls",
+    "date": "2026-12-05",
+    "kind": "Signal",
+    "m": "future",
+    "title": "OpenAI's sales stall at $50 billion, and its suppliers tumble",
+    "stat": "$750 billion",
+    "statLabel": "OpenAI's computing commitments through 2030, against annualized revenue of about $50 billion at the end of November 2026 (WSJ via TipRanks, Dec 4, 2026)",
+    "body": "The Wall Street Journal reported that OpenAI ended November with about $50 billion in annualized revenue, unchanged from late September and nearly 20% below its own fourth-quarter goal, blaming a sluggish debut for GPT-6.2 and rival Anthropic winning corporate and coding customers. OpenAI has about $750 billion of computing commitments through 2030, including an Oracle data-center deal reportedly worth $300 billion, and is now seeking $20 billion at a $1.25 trillion valuation after earlier seeking $30 billion or more at $1.4 trillion. The companies whose orders rest on those commitments fell hardest on Dec 4: Nvidia closed down 7.8%, Oracle and CoreWeave dropped about 6% and 8% before the open, Samsung and SK hynix each slid more than 6% in Seoul, and SoftBank fell as much as 10% in Tokyo. The Nasdaq closed down 2.37% and the S&P 500 1.47%, on a day when the US also reported 6,000 fewer jobs in November.",
+    "why": "A promise to buy is only as strong as the buyer's ability to pay for it, and much of the AI building boom is booked as backlog on the strength of one customer's growth plans. When that customer's sales flatten, every supplier further down the chain is repriced at once, which is why chipmakers in Korea and Japan fell on news about a private American company. OpenAI says its enterprise revenue run rate doubled in the third quarter and its advertising is scaling fast, so the open question is timing rather than collapse; the habit worth building is checking who a company's biggest customers are and how they will pay.",
+    "lessons": [
+      "custconc",
+      "concentration",
+      "freecashflow"
+    ],
+    "sources": [
+      {
+        "name": "TipRanks, OpenAI's stalled $50 billion revenue pace sends U.S. chip and cloud stocks sliding again, Dec 4, 2026",
+        "url": "https://www.tipranks.com/news/openais-stalled-50-billion-revenue-pace-sends-u-s-chip-and-cloud-stocks-sliding-again"
+      },
+      {
+        "name": "Business Standard (Bloomberg), OpenAI misses revenue target, triggering global AI stock selloff, Dec 4, 2026",
+        "url": "https://www.business-standard.com/amp/world-news/openai-misses-revenue-target-triggering-global-ai-stock-selloff-report-126120400952_1.html"
+      },
+      {
+        "name": "STL.News, Stock market closing report, Dec 4, 2026",
+        "url": "https://stl.news/stock-market-closing-report-december-4-2026"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-quantum-encryption-warning",
     "date": "2026-12-04",
     "kind": "Signal",

@@ -1962,5 +1962,42 @@
         "url": "https://fortune.com/2026/12/03/bitcoin-tumbles-anthropic-tech-giants-nsa-call-quantum-computing/"
       }
     ]
+  },
+  {
+    "id": "custconc",
+    "m": "business",
+    "mod": "Business model",
+    "title": "Customer concentration: when one buyer's plans become everyone's revenue",
+    "added": "2026-12-05",
+    "layers": [
+      "Customer concentration is how much of a company's sales come from a handful of buyers. A business with ten thousand customers can lose one and barely notice; a business where one customer is a fifth of revenue has tied its fate to that customer's fortunes, budget and mood. It matters even more for backlog, the revenue a company has already signed but not yet delivered, which accountants call remaining performance obligations. A huge backlog sounds like certainty, but if most of it comes from one buyer, it is really a bet that this buyer will grow, raise money and keep paying. SK hynix, the Korean memory maker, disclosed that a single top customer, identified by Korean media as Nvidia, paid 14.79% of its revenue in the first nine months of 2026.",
+      "Concentration travels down supply chains. In AI, the chain runs from the model companies that sell to users, to the cloud providers that rent them computing power, to the chipmakers, memory makers and cable makers that build the data centers. Each layer books the layer above it as backlog. OpenAI has about $750 billion of computing commitments through 2030, including an Oracle data-center deal reportedly worth $300 billion, while its own revenue was running at about $50 billion a year at the end of November 2026. A run rate is the latest month's revenue multiplied out to a year, so it shows momentum, not money in hand. When the Wall Street Journal reported that run rate had stopped growing, the shock moved through the whole chain in a day: Nvidia closed down 7.8%, Oracle and CoreWeave fell in early trading, and Samsung, SK hynix and SoftBank dropped in Asia.",
+      "Three forces make concentration risky. The first is bargaining power: a customer that buys a large share of your output can push your prices down, demand custom work and delay payment, because it knows you cannot easily replace it. The second is counterparty risk: a contract is only as good as the buyer's ability to pay, and a buyer that depends on raising new money can fall short if investors cool. OpenAI's finance chief told colleagues in April that slower sales could leave the company unable to honor future computing deals, and OpenAI has since cut its funding target from $30 billion or more to $20 billion. The third is renegotiation: when a key customer struggles, suppliers rarely sue it; they extend terms, cut prices or delay deliveries to keep the relationship, so signed backlog can shrink without any contract being broken. The upside is real too: a big anchor customer can fund a supplier's growth far faster than many small ones, which is why fast-growing suppliers often start concentrated.",
+      "When you read a company, find out who pays it. Look in the annual report's revenue note and risk factors for major customers, compare the size of its backlog to what those customers actually earn and can raise, and ask whose spending sits behind your company's customers. A supplier whose backlog is many times its customer's revenue is carrying that customer's ambition on its own balance sheet. For your own business, track what share of sales your largest client brings in and keep a pipeline that could replace it. Concentration is not a reason to avoid a company, but it is a reason to judge it by its customers' health, not just its own.",
+      [
+        "Who are this company's largest customers, and what share of revenue or backlog do they represent?",
+        "How does each big customer pay for what it has promised to buy: from its own profits, or from money it still has to raise?",
+        "If the largest customer cut orders by a third, what would happen to this company's margins and cash?",
+        "Is concentration falling as the company grows, or is it rising?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "TipRanks, OpenAI's stalled $50 billion revenue pace sends U.S. chip and cloud stocks sliding again, Dec 4, 2026",
+        "url": "https://www.tipranks.com/news/openais-stalled-50-billion-revenue-pace-sends-u-s-chip-and-cloud-stocks-sliding-again"
+      },
+      {
+        "name": "Business Standard (Bloomberg), OpenAI misses revenue target, triggering global AI stock selloff, Dec 4, 2026",
+        "url": "https://www.business-standard.com/amp/world-news/openai-misses-revenue-target-triggering-global-ai-stock-selloff-report-126120400952_1.html"
+      },
+      {
+        "name": "FourWeekMBA, SK hynix's top buyer seen as Nvidia paid 35 trillion won, Nov 17, 2026",
+        "url": "https://fourweekmba.com/ai-sk-hynixs-top-buyer-seen-as-nvidia-paid-35-trillion-won/"
+      },
+      {
+        "name": "STL.News, Stock market closing report, Dec 4, 2026",
+        "url": "https://stl.news/stock-market-closing-report-december-4-2026"
+      }
+    ]
   }
 ]

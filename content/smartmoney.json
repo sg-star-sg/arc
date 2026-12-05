@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -430,6 +430,76 @@
   ],
   "insiders": [
     {
+      "company": "CG Oncology",
+      "ticker": "CGON",
+      "who": "Arthur Kuan, CEO",
+      "what": "Bought 20,000 shares at $85.32, about $1.71 million",
+      "date": "2026-12-03",
+      "detail": "After the purchase he holds 248,916 shares directly in the bladder-cancer drug developer.",
+      "sources": [
+        {
+          "name": "Insider Monkey via Yahoo Finance, 5 stocks that insiders are buying right now, Dec 4, 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-insiders-buying-now-192027504.html"
+        }
+      ]
+    },
+    {
+      "company": "Atlassian",
+      "ticker": "TEAM",
+      "who": "Mike Cannon-Brookes, CEO and co-founder",
+      "what": "Bought 40,200 shares over Nov 30-Dec 2, about $5.88 million",
+      "date": "2026-12-02",
+      "detail": "He bought 13,400 shares on each of three days through a trust under a 10b5-1 plan adopted Aug 9, and had bought the same amount every trading day from Nov 11 to Nov 27. A pre-set plan means the timing was chosen months in advance, which says less about his view of the current price than a one-off purchase would.",
+      "sources": [
+        {
+          "name": "Insider Monkey via Yahoo Finance, 5 stocks that insiders are buying right now, Dec 4, 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-insiders-buying-now-192027504.html"
+        }
+      ]
+    },
+    {
+      "company": "American Bitcoin",
+      "ticker": "ABTC",
+      "who": "Justin Mateen, director",
+      "what": "Bought 675,000 shares at $5.98, about $4.0 million",
+      "date": "2026-12-02",
+      "detail": "After the purchase he owns 1,167,297 shares, more than double his earlier stake. American Bitcoin mines bitcoin and holds it on its balance sheet, and the buy came with bitcoin down about 27% in a month.",
+      "sources": [
+        {
+          "name": "GuruFocus, Director Justin Mateen buys 675,000 shares of American Bitcoin Corp (ABTC), Dec 3, 2026",
+          "url": "https://www.gurufocus.com/news/9237666/director-justin-mateen-buys-675000-shares-of-american-bitcoin-corp-abtc"
+        }
+      ]
+    },
+    {
+      "company": "Brookdale Senior Living",
+      "ticker": "BKD",
+      "who": "Mark Fioravanti, director, and Nick Stengle, CEO",
+      "what": "Bought 60,500 shares at $9.10-$9.22, about $556,000",
+      "date": "2026-12-01",
+      "detail": "Fioravanti bought 50,000 shares at $9.22 and Stengle 10,500 shares at $9.10 in the operator of senior living communities.",
+      "sources": [
+        {
+          "name": "GazeWire, Insider buying jumps to 18-month high amid market pullback, Dec 5, 2026",
+          "url": "https://gazewire.com/economy/capital-markets/insider-buying-surges-to-18-month-high-as-executives-step-in-during-market-pullback"
+        }
+      ]
+    },
+    {
+      "company": "Matador Resources",
+      "ticker": "MTDR",
+      "who": "Joseph Wm. Foran, Chairman and CEO",
+      "what": "Bought 2,270 shares at $50.69, about $115,000",
+      "date": "2026-12-01",
+      "detail": "The oil and gas producer's founder added to purchases of 15,000 shares earlier in November.",
+      "sources": [
+        {
+          "name": "GazeWire, Insider buying jumps to 18-month high amid market pullback, Dec 5, 2026",
+          "url": "https://gazewire.com/economy/capital-markets/insider-buying-surges-to-18-month-high-as-executives-step-in-during-market-pullback"
+        }
+      ]
+    },
+    {
       "company": "Natuzzi",
       "ticker": "NTZ",
       "who": "Pasquale Natuzzi, director and founder",
@@ -466,20 +536,6 @@
       ]
     },
     {
-      "company": "American Bitcoin",
-      "ticker": "ABTC",
-      "who": "Justin Mateen, director",
-      "what": "Bought 675,000 shares at $5.98, about $4.0 million",
-      "date": "2026-12-02",
-      "detail": "After the purchase he owns 1,167,297 shares, more than double his earlier stake. American Bitcoin mines bitcoin and holds it on its balance sheet, and the buy came with bitcoin down about 27% in a month.",
-      "sources": [
-        {
-          "name": "GuruFocus, Director Justin Mateen buys 675,000 shares of American Bitcoin Corp (ABTC), Dec 3, 2026",
-          "url": "https://www.gurufocus.com/news/9237666/director-justin-mateen-buys-675000-shares-of-american-bitcoin-corp-abtc"
-        }
-      ]
-    },
-    {
       "company": "Unusual Machines",
       "ticker": "UMAC",
       "who": "Allan Thomas Evans, CEO and director",
@@ -490,62 +546,6 @@
         {
           "name": "Investing.com, Unusual Machines CEO buys nearly $1 million in company shares, Dec 2, 2026",
           "url": "https://www.investing.com/news/insider-trading-news/unusual-machines-ceo-buys-nearly-1-million-in-company-shares-93CH-5061039"
-        }
-      ]
-    },
-    {
-      "company": "Galaxy Digital",
-      "ticker": "GLXY",
-      "who": "Michael Novogratz, CEO",
-      "what": "Bought 501,913 shares at an average of $11.61, about $5.8 million",
-      "date": "2026-11-20",
-      "detail": "The purchase, filed Nov 25, raised his direct holding 66% to 1,261,913 shares, during a month when bitcoin ETFs had record outflows. Insiders across the market sold $39 for every $1 they bought in the week to Nov 27.",
-      "sources": [
-        {
-          "name": "Unusual Whales, Insider buying: Galaxy Digital and Kodiak CEOs buy shares, Nov 27, 2026",
-          "url": "https://unusualwhales.com/news/insider-buying-ceos-galaxy-digital-kodiak-hornbeck-week-2026-11-27"
-        }
-      ]
-    },
-    {
-      "company": "Hornbeck Offshore Services",
-      "ticker": "HOS",
-      "who": "Todd Hornbeck, President and CEO",
-      "what": "Bought 202,300 shares at an average of $5.02, about $1.0 million",
-      "date": "2026-11-20",
-      "detail": "Hornbeck runs offshore supply vessels for the oil and gas industry.",
-      "sources": [
-        {
-          "name": "Unusual Whales, Insider buying: Galaxy Digital and Kodiak CEOs buy shares, Nov 27, 2026",
-          "url": "https://unusualwhales.com/news/insider-buying-ceos-galaxy-digital-kodiak-hornbeck-week-2026-11-27"
-        }
-      ]
-    },
-    {
-      "company": "Energy Transfer",
-      "ticker": "ET",
-      "who": "Kelcy L. Warren, director and co-founder",
-      "what": "Bought 1,000,000 units at $18.50-$19.03, about $18.8 million",
-      "date": "2026-11-27",
-      "detail": "He bought 400,000 units on Nov 25 and 600,000 on Nov 27 through Kelcy Warren Partners III, which now holds 134.1 million units; he holds another 15.0 million directly. Energy Transfer runs pipelines and pays most of its cash out to unitholders.",
-      "sources": [
-        {
-          "name": "The Filing Fool, Form 4 accession 0001193125-26-482256, filed Nov 30, 2026",
-          "url": "https://www.thefilingfool.com/filing/0001193125-26-482256"
-        }
-      ]
-    },
-    {
-      "company": "Robinhood Markets",
-      "ticker": "HOOD",
-      "who": "Meyer Malka, director (through Bullfrog Capital)",
-      "what": "Bought 240,500 shares at $61.86-$62.91, about $15.0 million",
-      "date": "2026-11-25",
-      "detail": "The fund he controls now holds 4,164,927 shares. The purchase came in a month when bitcoin fell 23%, which hits Robinhood's crypto trading revenue.",
-      "sources": [
-        {
-          "name": "SEC Form 4, Robinhood Markets, Meyer Malka, signed Nov 30, 2026",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001783879/000110465926132872/tm2630846-1_4seq1.xml"
         }
       ]
     },
@@ -564,6 +564,20 @@
       ]
     },
     {
+      "company": "Energy Transfer",
+      "ticker": "ET",
+      "who": "Kelcy L. Warren, director and co-founder",
+      "what": "Bought 1,000,000 units at $18.50-$19.03, about $18.8 million",
+      "date": "2026-11-27",
+      "detail": "He bought 400,000 units on Nov 25 and 600,000 on Nov 27 through Kelcy Warren Partners III, which now holds 134.1 million units; he holds another 15.0 million directly. Energy Transfer runs pipelines and pays most of its cash out to unitholders.",
+      "sources": [
+        {
+          "name": "The Filing Fool, Form 4 accession 0001193125-26-482256, filed Nov 30, 2026",
+          "url": "https://www.thefilingfool.com/filing/0001193125-26-482256"
+        }
+      ]
+    },
+    {
       "company": "Five9",
       "ticker": "FIVN",
       "who": "Amit Mathradas, CEO",
@@ -574,6 +588,20 @@
         {
           "name": "6ix, Five9 Form 4 (Mathradas), filed Nov 30, 2026",
           "url": "https://6ix.com/filings/five9-form-4-mathradas-amit-2026-11-30/f-6840d98b186d"
+        }
+      ]
+    },
+    {
+      "company": "Robinhood Markets",
+      "ticker": "HOOD",
+      "who": "Meyer Malka, director (through Bullfrog Capital)",
+      "what": "Bought 240,500 shares at $61.86-$62.91, about $15.0 million",
+      "date": "2026-11-25",
+      "detail": "The fund he controls now holds 4,164,927 shares. The purchase came in a month when bitcoin fell 23%, which hits Robinhood's crypto trading revenue.",
+      "sources": [
+        {
+          "name": "SEC Form 4, Robinhood Markets, Meyer Malka, signed Nov 30, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001783879/000110465926132872/tm2630846-1_4seq1.xml"
         }
       ]
     },
@@ -602,6 +630,34 @@
         {
           "name": "Insider Flow, week of November 21-28, 2026 (Amber Voss, Substack)",
           "url": "https://amberallocates.substack.com/p/insider-flow-week-of-november-2128"
+        }
+      ]
+    },
+    {
+      "company": "Galaxy Digital",
+      "ticker": "GLXY",
+      "who": "Michael Novogratz, CEO",
+      "what": "Bought 501,913 shares at an average of $11.61, about $5.8 million",
+      "date": "2026-11-20",
+      "detail": "The purchase, filed Nov 25, raised his direct holding 66% to 1,261,913 shares, during a month when bitcoin ETFs had record outflows. Insiders across the market sold $39 for every $1 they bought in the week to Nov 27.",
+      "sources": [
+        {
+          "name": "Unusual Whales, Insider buying: Galaxy Digital and Kodiak CEOs buy shares, Nov 27, 2026",
+          "url": "https://unusualwhales.com/news/insider-buying-ceos-galaxy-digital-kodiak-hornbeck-week-2026-11-27"
+        }
+      ]
+    },
+    {
+      "company": "Hornbeck Offshore Services",
+      "ticker": "HOS",
+      "who": "Todd Hornbeck, President and CEO",
+      "what": "Bought 202,300 shares at an average of $5.02, about $1.0 million",
+      "date": "2026-11-20",
+      "detail": "Hornbeck runs offshore supply vessels for the oil and gas industry.",
+      "sources": [
+        {
+          "name": "Unusual Whales, Insider buying: Galaxy Digital and Kodiak CEOs buy shares, Nov 27, 2026",
+          "url": "https://unusualwhales.com/news/insider-buying-ceos-galaxy-digital-kodiak-hornbeck-week-2026-11-27"
         }
       ]
     },
@@ -648,20 +704,6 @@
       ]
     },
     {
-      "company": "Kura Oncology",
-      "ticker": "KURA",
-      "who": "Troy Edward Wilson, President and CEO",
-      "what": "Bought 200,000 shares at $7.42-$7.63, about $1.5 million",
-      "date": "2026-11",
-      "detail": "The purchases were made on two dates in November 2026 and reported on an SEC Form 4. A single insider buy says the CEO sees value at this price; it does not say the drug programs will succeed.",
-      "sources": [
-        {
-          "name": "Investing.com, Top insider buys and sells disclosed for Monday, Nov 17, 2026",
-          "url": "https://za.investing.com/news/stock-market-news/top-insider-buys-and-sells-disclosed-for-monday-93CH-4581087"
-        }
-      ]
-    },
-    {
       "company": "BrightSpire Capital",
       "ticker": "BRSP",
       "who": "Michael Mazzei, CEO",
@@ -676,16 +718,20 @@
       ]
     },
     {
-      "company": "Intel",
-      "ticker": "INTC",
-      "who": "Lip-Bu Tan, CEO (through his family trust)",
-      "what": "Bought 150,000 shares at a weighted average of $64.73, about $9.71 million",
-      "date": "2026-11-02",
-      "detail": "The stock fell 28.6% on Oct 30 after a weaker-than-expected fourth-quarter outlook, and was down about 51% over a month by Nov 4. Tan also bought about $10 million of stock at $95 in August.",
+      "company": "HubSpot",
+      "ticker": "HUBS",
+      "who": "Brian Halligan, co-founder, who returned as CEO on Nov 12, 2026",
+      "what": "Bought 22,985 shares at an average of $217.44, just under $5 million",
+      "date": "2026-11-13",
+      "detail": "He bought the day after returning as CEO, which he called a refounding. The stock closed at $216.30 on Nov 17, 47% below its 52-week high, after the company guided to slower growth.",
       "sources": [
         {
-          "name": "Quiver Quantitative, Intel CEO Lip-Bu Tan Buys $9.7 Million in Stock Amid Extended Selloff, Nov 4, 2026",
-          "url": "https://www.quiverquant.com/news/Intel+CEO+Lip-Bu+Tan+Buys+%249.7+Million+in+Stock+Amid+Extended+Selloff"
+          "name": "TIKR, HubSpot Is 47% Below Its High. Its Co-Founder Is Back for a Refounding and Bought $5 Million, Nov 18, 2026",
+          "url": "https://www.tikr.com/blog/hubspot-is-47-below-its-high-its-co-founder-is-back-for-a-refounding-and-bought-5-million"
+        },
+        {
+          "name": "Quiver Quantitative, Insider Stock Purchases: November 16, 2026",
+          "url": "https://www.quiverquant.com/news/Insider+Stock+Purchases%3A+November+16%2C+2026"
         }
       ]
     },
@@ -708,20 +754,30 @@
       ]
     },
     {
-      "company": "HubSpot",
-      "ticker": "HUBS",
-      "who": "Brian Halligan, co-founder, who returned as CEO on Nov 12, 2026",
-      "what": "Bought 22,985 shares at an average of $217.44, just under $5 million",
-      "date": "2026-11-13",
-      "detail": "He bought the day after returning as CEO, which he called a refounding. The stock closed at $216.30 on Nov 17, 47% below its 52-week high, after the company guided to slower growth.",
+      "company": "Intel",
+      "ticker": "INTC",
+      "who": "Lip-Bu Tan, CEO (through his family trust)",
+      "what": "Bought 150,000 shares at a weighted average of $64.73, about $9.71 million",
+      "date": "2026-11-02",
+      "detail": "The stock fell 28.6% on Oct 30 after a weaker-than-expected fourth-quarter outlook, and was down about 51% over a month by Nov 4. Tan also bought about $10 million of stock at $95 in August.",
       "sources": [
         {
-          "name": "TIKR, HubSpot Is 47% Below Its High. Its Co-Founder Is Back for a Refounding and Bought $5 Million, Nov 18, 2026",
-          "url": "https://www.tikr.com/blog/hubspot-is-47-below-its-high-its-co-founder-is-back-for-a-refounding-and-bought-5-million"
-        },
+          "name": "Quiver Quantitative, Intel CEO Lip-Bu Tan Buys $9.7 Million in Stock Amid Extended Selloff, Nov 4, 2026",
+          "url": "https://www.quiverquant.com/news/Intel+CEO+Lip-Bu+Tan+Buys+%249.7+Million+in+Stock+Amid+Extended+Selloff"
+        }
+      ]
+    },
+    {
+      "company": "Kura Oncology",
+      "ticker": "KURA",
+      "who": "Troy Edward Wilson, President and CEO",
+      "what": "Bought 200,000 shares at $7.42-$7.63, about $1.5 million",
+      "date": "2026-11",
+      "detail": "The purchases were made on two dates in November 2026 and reported on an SEC Form 4. A single insider buy says the CEO sees value at this price; it does not say the drug programs will succeed.",
+      "sources": [
         {
-          "name": "Quiver Quantitative, Insider Stock Purchases: November 16, 2026",
-          "url": "https://www.quiverquant.com/news/Insider+Stock+Purchases%3A+November+16%2C+2026"
+          "name": "Investing.com, Top insider buys and sells disclosed for Monday, Nov 17, 2026",
+          "url": "https://za.investing.com/news/stock-market-news/top-insider-buys-and-sells-disclosed-for-monday-93CH-4581087"
         }
       ]
     }
