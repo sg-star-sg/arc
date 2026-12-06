@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-06-jobs-fall-unemployment-falls",
+    "date": "2026-12-06",
+    "kind": "Signal",
+    "m": "economy",
+    "title": "US employers cut 6,000 jobs, yet unemployment falls to 4.0%",
+    "stat": "-6,000",
+    "statLabel": "Change in US nonfarm payrolls, November 2026 (BLS, released Dec 4, 2026)",
+    "body": "The Bureau of Labor Statistics said payrolls were essentially unchanged in November at -6,000, against forecasts of about +90,000, and revised September and October down by a combined 78,000. Yet the unemployment rate fell to 4.0% from 4.1%, because the number of unemployed dropped by 200,000 while the labor force shrank by 178,000 and participation slipped to 61.8%. Health care added 17,000 jobs and manufacturing 13,000, while transportation and warehousing lost 13,000 and government 12,000; average hourly pay rose 0.2% in the month and 3.0% over the year. Treasury yields fell on the news, but futures still pointed to a quarter-point Fed rate hike on Dec 9.",
+    "why": "A jobs number only means something against how many jobs the economy needs just to stand still, and with immigration turning negative, Fed and Brookings researchers now put that breakeven near zero to 30,000 a month. That is why weak hiring and low unemployment can appear together, and why the Fed can still be raising rates into a month of job losses. For your own planning, a falling labor force means fewer workers chasing jobs and steadier pay, but also slower growth in spending, which matters for any business that sells to consumers.",
+    "lessons": [
+      "breakevenjobs",
+      "jobsreport",
+      "realrates"
+    ],
+    "sources": [
+      {
+        "name": "US Bureau of Labor Statistics, The Employment Situation, November 2026, Dec 4, 2026",
+        "url": "https://www.bls.gov/news.release/empsit.htm"
+      },
+      {
+        "name": "Fox Business, US economy unexpectedly shed 6,000 jobs in November, Dec 4, 2026",
+        "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+      },
+      {
+        "name": "Fortune, Jobs report: the new zero for breakeven payrolls, Dec 4, 2026",
+        "url": "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-05-openai-revenue-stalls",
     "date": "2026-12-05",
     "kind": "Signal",

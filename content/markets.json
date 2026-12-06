@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "assets": [
     {
       "id": "gold",
@@ -59,13 +59,17 @@
         "code": "XPT"
       },
       "context": {
-        "value": "about $1,340/oz",
-        "label": "Platinum futures, Dec 1, 2026",
-        "detail": "Platinum is down about 36% this year as investors pull money from platinum ETFs and a firmer dollar and higher yields weigh on precious metals. The World Platinum Investment Council now expects a 468,000-ounce market surplus in 2026, up from the 265,000 ounces it forecast in September, and ETF holdings to fall by 490,000 ounces.",
+        "value": "$1,353.27",
+        "label": "Spot platinum, Dec 4, 2026 (5 p.m. New York close)",
+        "detail": "Platinum rose 1.1% on Dec 4 after a range of $1,281 to $1,373. The weak November jobs report pulled down Treasury yields and the dollar, which lifted precious metals, with gold climbing toward $3,800.",
         "sources": [
           {
-            "name": "FXEmpire, Brent oil slips as supply builds, EUR/USD and metals weaken on strong dollar, Dec 1, 2026",
-            "url": "https://www.fxempire.com/forecasts/article/brent-oil-slips-as-supply-builds-eur-usd-and-metals-weaken-on-strong-dollar-1648814"
+            "name": "MetalCharts, Market report, Dec 4, 2026",
+            "url": "https://metalcharts.org/market-report/2026-12-04"
+          },
+          {
+            "name": "Kitco, Gold climbs toward $3,800, silver gains as weak US jobs data lifts metals, Dec 4, 2026",
+            "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
           }
         ]
       }
@@ -78,13 +82,13 @@
       "unit": "US$ per pound (futures)",
       "what": "The metal of wiring, grids, motors and data centers. Its price is read as a gauge of global industrial demand, especially China's.",
       "context": {
-        "value": "$12,378.50/t",
-        "label": "LME three-month copper, Dec 2, 2026 (1700 GMT)",
-        "detail": "Copper rose 0.9% on Dec 2, rebounding from an 11-month low last week that left it 22% below September's record of $14,875. Chinese import premiums have nearly tripled in six weeks, but rate-hike worries, weaker AI stocks and a strong dollar keep speculators wary.",
+        "value": "$12,367.50/t",
+        "label": "LME three-month copper, Dec 4, 2026 (1700 GMT)",
+        "detail": "Copper fell 0.5% on Dec 4 after touching a one-week low of $12,015, as the slide in AI stocks outweighed a softer dollar, but still gained about 1% for the week, its best week since early October. Fading expectations of a US copper import tariff are leaving more metal available outside the US.",
         "sources": [
           {
-            "name": "Reuters via Kitco, Copper price extends rebound, investors remain wary, Dec 2, 2026",
-            "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/copper-price-extends-rebound-investors-remain-wary"
+            "name": "Kitco (Reuters), Copper pares losses after US jobs data, set for weekly gain, Dec 4, 2026",
+            "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/copper-price-pares-losses-after-us-jobs-data-set-weekly-gain"
           }
         ]
       }
@@ -181,21 +185,13 @@
       "unit": "Index vs six major currencies",
       "what": "Measures the dollar against the euro, yen, pound and others. A stronger dollar makes imports cheaper for Americans and dollar debts heavier for other countries.",
       "context": {
-        "value": "104.78",
-        "label": "US dollar index, Dec 2, 2026 (8:49 a.m. ET)",
-        "detail": "The dollar index edged up as markets priced a Fed rate rise at the Dec 9 meeting; higher US yields make dollar assets pay more than those in other currencies. The yen stayed weak near 159.6 per dollar on Nov 30.",
+        "value": "104.86",
+        "label": "US dollar index, Dec 4, 2026 (5:15 p.m. ET)",
+        "detail": "The dollar fell 0.22% after the surprise drop in November payrolls ended a six-session winning streak, but it was still on track for a sixth straight weekly gain ahead of the Fed decision on Dec 9.",
         "sources": [
           {
-            "name": "Charles Schwab, Tech falls on Huang testimony, Marvell outlook, Dec 2, 2026",
-            "url": "https://www.schwab.com/learn/story/stock-market-update-open"
-          },
-          {
-            "name": "Bloomberg via Swissinfo, Stocks get tech lift as AI rally picks up steam: markets wrap, Nov 30, 2026",
-            "url": "https://swissinfo.ch/eng/asian-stocks%2C-nasdaq-futures-rise-as-ai-rebounds%3A-markets-wrap/92458630"
-          },
-          {
-            "name": "Eurasia Business News, Stock market today, December 2, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
+            "name": "Kitco (Reuters), Dollar drops after jobs report but still set for weekly gain, Dec 4, 2026",
+            "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week"
           }
         ]
       }
@@ -292,17 +288,13 @@
       "unit": "Index points",
       "what": "Europe's best-known index of 40 large German companies, many of them exporters and industrial firms.",
       "context": {
-        "value": "25,558.80",
-        "label": "Germany's DAX close, Dec 1, 2026",
-        "detail": "The DAX rose about 0.7% on Dec 1, bouncing back after a decline the session before, as euro-area inflation cooled to 3.7% in November's flash estimate from 4.0% in October, below the 3.9% expected, with core inflation at 2.4%.",
+        "value": "25,917.05",
+        "label": "Germany's DAX close, Dec 4, 2026",
+        "detail": "The DAX rose 0.40% as unexpected US job losses eased worries about higher interest rates, while doubts about AI profits after the OpenAI revenue report held back technology shares.",
         "sources": [
           {
-            "name": "MarketScreener (MT Newswires), German DAX index bounces back as eurozone inflation cools, Dec 1, 2026",
-            "url": "https://www.marketscreener.com/news/german-dax-index-bounces-back-as-eurozone-inflation-cools-ce7851dfd189f42d"
-          },
-          {
-            "name": "Kitco, Gold rises, silver rallies as dollar eases ahead of key U.S. jobs data, Dec 1, 2026",
-            "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am"
+            "name": "ad-hoc-news.de, DAX closes 0.40% higher at 25,917.05 as rates ease, Dec 4, 2026",
+            "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-closes-0-40-higher-at-25-917-05-as-rates-ease/70642040"
           }
         ]
       }
@@ -334,21 +326,13 @@
       "unit": "Index points",
       "what": "30 large companies on the Bombay Stock Exchange, a gauge of India's fast-growing economy.",
       "context": {
-        "value": "84,483.08",
-        "label": "BSE Sensex close, Dec 1, 2026 (Nifty 50: 25,893.25)",
-        "detail": "The Sensex jumped 2.02% to 85,021 on Nov 30, an 11-month high led by banks, capping its best month since April 2020. After GDP data showed 7.9% growth that evening, it slipped 0.63% on Dec 1 on profit-taking ahead of the RBI's Dec 2-4 meeting, where a rate hike is expected; the rupee closed at 92.50 per dollar.",
+        "value": "83,796.94",
+        "label": "BSE Sensex close, Dec 4, 2026 (Nifty 50: 25,698.90)",
+        "detail": "The Sensex rose 0.52%, ending a three-day losing streak, after the Reserve Bank of India raised its repo rate by half a point to 6%, its second hike in a row. Banks and IT stocks led, while property and auto shares fell.",
         "sources": [
           {
-            "name": "Marketcalls, Post-market report 30 November 2026",
-            "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
-          },
-          {
-            "name": "The Week, Indian shares open lower on profit-taking, Dec 1, 2026",
-            "url": "https://www.theweek.in/news/biz-tech/2026/12/01/dec-indian-shares-open-lower-on-profit-taking.html"
-          },
-          {
-            "name": "Moneycontrol via TradingView, Taking Stock: Nifty slips below 25,900, Sensex sheds 538 points, Dec 1, 2026",
-            "url": "https://www.tradingview.com/news/moneycontrol:44b9fb323094b:0-taking-stock-nifty-slips-below-25-900-sensex-sheds-538-points-auto-stocks-drag-smallcaps-shine/"
+            "name": "Upstox, Market wrap Dec 4: Sensex rises 430 pts, Nifty 50 near 25,700 as bank stocks rally, Dec 4, 2026",
+            "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"
           }
         ]
       }
@@ -361,17 +345,17 @@
       "unit": "Index points",
       "what": "Korea's main index, dominated by chipmakers such as Samsung and SK Hynix, so it swings with the AI chip cycle.",
       "context": {
-        "value": "5,348.86",
-        "label": "KOSPI close, Dec 2, 2026",
-        "detail": "Korea's Kospi rose 64.28 points, or 1.22%, on Dec 2, extending its rebound from 5,221 on Nov 30, after US chipmakers extended gains following November's AI-led sell-off.",
+        "value": "5,241.55",
+        "label": "KOSPI close, Dec 4, 2026",
+        "detail": "The Kospi fell 5.01% on Dec 4, ending a six-session winning streak, after a report that OpenAI missed its revenue target revived doubts about AI data-center spending. Samsung fell 6.07% and SK hynix 6.28%, and foreign investors sold a net 957.9 billion won, though the index still rose 6.6% for the week.",
         "sources": [
           {
-            "name": "Seoul Economic Daily, KOSPI closes at 5,348.86, up 64.28 points or 1.22%, Dec 2, 2026",
-            "url": "https://en.sedaily.com/market/2026/12/02/kospi-closes-at-534886-up-6428-points-or-122-percent"
+            "name": "Korea JoongAng Daily, Kospi tumbles 5% to end six-day winning streak, Dec 4, 2026",
+            "url": "https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200"
           },
           {
-            "name": "Bloomberg via Swissinfo, Stocks get tech lift as AI rally picks up steam: markets wrap, Nov 30, 2026",
-            "url": "https://swissinfo.ch/eng/asian-stocks%2C-nasdaq-futures-rise-as-ai-rebounds%3A-markets-wrap/92458630"
+            "name": "The Edge Malaysia (Reuters), Asian markets, Dec 4, 2026",
+            "url": "https://theedgemalaysia.com/node/828482"
           }
         ]
       }

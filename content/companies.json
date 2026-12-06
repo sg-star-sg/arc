@@ -2608,5 +2608,90 @@
         "url": "https://www.sec.gov/Archives/edgar/data/0001807794/000162828026039474/credoq42026ex-991.htm"
       }
     ]
+  },
+  {
+    "ticker": "SAABF",
+    "yahoo": "SAAB-B.ST",
+    "name": "Saab",
+    "country": "Sweden",
+    "sector": "Industrials",
+    "theme": "Europe's rearmament: fighters, radar planes, submarines and air defense",
+    "what": "Saab, based in Sweden, builds Gripen fighter jets, GlobalEye airborne early-warning aircraft, submarines and naval combat systems, and missiles and ground-based air defense.",
+    "past": {
+      "label": "Sales, full year 2025",
+      "value": "SEK 79.1 B",
+      "detail": "Sales rose 24.1% to SEK 79,146 million from SEK 63,751 million in 2024 (25.6% organic). Order bookings rose 74% to SEK 168.5 billion, and operating profit (EBIT) was SEK 8,066 million, a 10.2% margin, up from 8.9%."
+    },
+    "current": {
+      "label": "Sales, Q3 2026 (July-Sept)",
+      "value": "SEK 20.6 B",
+      "growth": 29.5,
+      "detail": "Sales rose 29.5% to SEK 20,553 million (30.6% organic), and EBIT rose 42% to SEK 1,945 million, lifting the margin to 9.5% from 8.7%. Orders more than tripled to SEK 65.8 billion, a book-to-bill of 3.2, and operating cash flow jumped to SEK 6,785 million from SEK 142 million."
+    },
+    "future": {
+      "label": "Order backlog, Sept 30, 2026",
+      "value": "SEK 364.2 B",
+      "detail": "The backlog is up 80% from SEK 202.4 billion a year earlier, about 4.6 times 2025 sales. Saab expects SEK 102.1 billion of it to turn into sales in 2027 and SEK 89.2 billion in 2028. Its medium-term target, raised in February 2026, is about 22% average organic sales growth a year over 2023-2027, with EBIT growing faster than sales."
+    },
+    "drivers": [
+      "European rearmament and the war in Ukraine, including a SEK 24.6 billion order for 16 Gripen E fighters for Ukraine",
+      "Export demand for GlobalEye radar aircraft, including a SEK 10.1 billion order from a Middle Eastern customer",
+      "Naval work such as combat systems for four German frigates and A26 submarines for Poland",
+      "Ground-based air defense orders, such as Finland's RBS 70 NG"
+    ],
+    "risks": [
+      "Orders are lumpy: the Ukraine Gripen contract alone was about 37% of Q3 bookings",
+      "Canada's GlobalEye term sheet for six aircraft is not yet a binding contract",
+      "Margins are uneven: the Dynamics division's margin fell to 14.3% from 19.3% on higher R&D, and the T-7 trainer program weighs on Aeronautics",
+      "Delivering a backlog this large needs new capacity and capital spending, which adds execution risk",
+      "Defense budgets depend on politics and could change if the war in Ukraine ends"
+    ],
+    "watch": [
+      "Whether Canada's GlobalEye term sheet becomes a firm order",
+      "Full-year 2026 results on Feb 5, 2027, against the roughly 20% growth the targets imply",
+      "New medium-term targets at the Capital Markets Day on May 12, 2027"
+    ],
+    "why": "European governments are buying more defense equipment, and Saab sells several of the systems they want most, from fighters to radar planes to air defense. Sales grew about 30% organically in the third quarter while EBIT rose 42%, so profit is growing faster than revenue, and cash flow surged as customers paid advances on big new orders.",
+    "expect": {
+      "company": [
+        "No outlook for 2026 itself (Feb 5, 2026)",
+        "About 22% average organic sales growth a year over 2023-2027, with EBIT growing faster than sales and cumulative cash conversion above 60% (Feb 5, 2026)"
+      ],
+      "analysts": [
+        "Q3 2026 sales of SEK 19,972 million expected (FactSet consensus, per Börsvärlden, Oct 23, 2026); actual SEK 20,553 million"
+      ]
+    },
+    "scenarios": {
+      "bull": "Large export deals such as Canada's GlobalEye turn into firm contracts, capacity expansion keeps pace, and margins widen as the backlog is delivered.",
+      "base": "Sales keep growing with the backlog, roughly in line with Saab's targets, while some divisions' margins stay under pressure from R&D and older programs.",
+      "bear": "A ceasefire or budget squeeze slows new orders, a big contract slips, or production bottlenecks delay deliveries and squeeze margins."
+    },
+    "updated": "2026-12-06",
+    "radar": {
+      "added": "2026-12-06",
+      "why": "Saab's orders more than tripled to SEK 65.8 billion in Q3 2026, led by Gripen fighters for Ukraine, GlobalEye radar planes and German frigates, lifting its backlog 80% in a year to SEK 364 billion."
+    },
+    "sources": [
+      {
+        "name": "Saab, Q3 results 2026: positioned to capture growing demand (via Placera), Oct 23, 2026",
+        "url": "https://www.placera.se/pressmeddelanden/saab-saab-q3-results-2026-positioned-to-capture-growing-demand-20261023"
+      },
+      {
+        "name": "Saab, Year-end report 2025: record order bookings, building for growth, Feb 5, 2026",
+        "url": "https://www.saab.com/newsroom/press-releases/2026/saab-year-end-report-2025record-order-bookings---building-for-growth"
+      },
+      {
+        "name": "AirData News, Saab backlog jumps 80% after surge in new orders, Oct 23, 2026",
+        "url": "https://www.airdatanews.com/saab-backlog-jumps-80-after-surge-in-new-orders/"
+      },
+      {
+        "name": "Janes, Aircraft and naval systems orders boost Saab's Q3 bookings, Oct 2026",
+        "url": "https://www.janes.com/defence-intelligence-insights/defence-news/industry/aircraft-and-naval-systems-orders-boost-saabs-q3-bookings"
+      },
+      {
+        "name": "Börsvärlden, Saab slår förväntningarna, orderingången mer än tredubblades, Oct 23, 2026",
+        "url": "https://borsvarlden.com/artiklar/saab-slar-forvantningarna-orderingangen-mer-an-tredubblades"
+      }
+    ]
   }
 ]

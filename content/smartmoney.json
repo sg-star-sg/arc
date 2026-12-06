@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -288,6 +288,22 @@
   ],
   "flows": [
     {
+      "title": "Bitcoin ETFs lost $1.8 billion in five trading days",
+      "stat": "-$536M",
+      "statLabel": "Net flows from US spot bitcoin ETFs, Dec 4, 2026 (SoSoValue data)",
+      "detail": "US spot bitcoin ETFs lost about $536 million on Dec 4, almost all from BlackRock's IBIT ($528 million), after $716 million left the day before. Outflows for Nov 30 to Dec 4 totaled about $1.8 billion, and the funds now hold $56.0 billion, about 5.7% of bitcoin's market value.",
+      "sources": [
+        {
+          "name": "KuCoin News (Odaily), Bitcoin spot ETFs see $536M net outflow on Dec 4, Dec 5, 2026",
+          "url": "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-see-536m-net-outflow-on-dec-4-blackrock-s-ibit-leads-with-528m-outflow"
+        },
+        {
+          "name": "Crypto Briefing via TradingView, Bitcoin ETFs bleed $535M in a day as five-day outflows hit $1.8B, Dec 5, 2026",
+          "url": "https://www.tradingview.com/news/cryptobriefing:0667b4f70094b:0-bitcoin-etfs-bleed-535m-in-a-day-as-five-day-outflows-hit-1-8b/"
+        }
+      ]
+    },
+    {
       "title": "Stock funds swung back to inflows, led by Europe",
       "stat": "+$17.1B",
       "statLabel": "Net flows into global equity funds, week to Dec 2, 2026 (LSEG Lipper)",
@@ -336,14 +352,18 @@
       ]
     },
     {
-      "title": "Foreign investors bought Indian stocks for 19 sessions in a row",
-      "stat": "₹17,630 cr",
-      "statLabel": "Net purchases of Indian shares by foreign institutional investors, week to Nov 27, 2026",
-      "detail": "Foreign institutions bought a net ₹17,629.73 crore of Indian shares in the holiday-shortened week, extending a 19-session buying streak after ₹32,647 crore the week before, even as the Nifty 50 fell 0.75% and the rupee firmed to about 92.99 per dollar. Local institutions bought a net ₹6,332.90 crore. Investors are positioning ahead of the RBI's Dec 4 decision, where most economists expect a rate hike after inflation crossed 6%.",
+      "title": "Foreign investors ended a buying streak in India, after a record November",
+      "stat": "₹1.56 lakh cr",
+      "statLabel": "Net foreign portfolio purchases of Indian shares, November 2026 (Business Today)",
+      "detail": "Foreign portfolio investors put a record ₹1.56 lakh crore into Indian stocks in November, then turned net sellers of ₹1,096 crore on Dec 3, ending a 16-session buying streak. They were back to net buying of ₹447 crore on Dec 4, the day the Reserve Bank of India raised rates.",
       "sources": [
         {
-          "name": "Marketcalls, Weekly roundup 28 November 2026: TCS jumps, Nifty run ends, Nov 28, 2026",
-          "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-28-november-2026.html"
+          "name": "Business Today, FPIs turn net sellers after 16 sessions, offload equities worth Rs 1,096 crore, Dec 4, 2026",
+          "url": "https://www.businesstoday.in/markets/stocks/story/fpis-turn-net-sellers-after-16-sessions-offload-equities-worth-rs-1096-crore-571177-2026-12-04"
+        },
+        {
+          "name": "Investment Guru India, FIIs net buyers in equities as per Dec 4 NSDL data, Dec 2026",
+          "url": "https://investmentguruindia.com/newsdetail/fiis-stood-as-net-buyers-in-equities-as-per-december-04-data-nsdl769196"
         }
       ]
     },
@@ -429,6 +449,56 @@
     }
   ],
   "insiders": [
+    {
+      "company": "Six Flags Entertainment",
+      "ticker": "FUN",
+      "who": "Rehan Jaffer, director",
+      "what": "Bought 500,000 shares at $11.78-$12.05 over Dec 1-4, about $5.9 million",
+      "date": "2026-12-04",
+      "detail": "He bought on four straight days and now holds 8.6 million shares, after buying 375,000 more in late November. The amusement-park operator's third-quarter revenue fell 11% as attendance dropped 13.8%.",
+      "sources": [
+        {
+          "name": "Earnings Whispers, Six Flags insider transactions, Dec 2026",
+          "url": "https://www.earningswhispers.com/whales/FUN/insiders?days=180"
+        },
+        {
+          "name": "Stocktwits, Six Flags director buys shares despite weak park attendance, Dec 3, 2026",
+          "url": "https://stocktwits.com/news-articles/markets/equity/fun-stock-six-flags-entertainment-dirctor-insider-buy-weak-park-attendance/cN54LYjR9AM"
+        }
+      ]
+    },
+    {
+      "company": "Chiron Real Estate",
+      "ticker": "XRN",
+      "who": "Charles Fitzgerald, director",
+      "what": "Bought 40,125 shares at $31.64-$32.84 on Dec 2-3, about $1.3 million",
+      "date": "2026-12-03",
+      "detail": "He bought through his IRA and through Maewyn Value Partners, which now holds 148,018 shares. The company is a REIT that owns health-care-related real estate.",
+      "sources": [
+        {
+          "name": "SEC EDGAR, Form 4 filed by Charles Fitzgerald, Dec 4, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001533615/000162828026077486/wk-form4_1796420422.xml"
+        }
+      ]
+    },
+    {
+      "company": "Henry Schein",
+      "ticker": "HSIC",
+      "who": "William K. Daniel, director",
+      "what": "Bought 10,000 shares at $83.31, about $833,000",
+      "date": "2026-12-03",
+      "detail": "It was his third 10,000-share purchase of 2026 in the medical and dental supplies distributor, reported on Dec 4.",
+      "sources": [
+        {
+          "name": "secform4.com, Henry Schein insider trading, Dec 4, 2026",
+          "url": "https://www.secform4.com/insider-trading/1190297.htm"
+        },
+        {
+          "name": "Earnings Whispers, Henry Schein insider transactions, Dec 2026",
+          "url": "https://www.earningswhispers.com/whales/HSIC/insiders?days=365"
+        }
+      ]
+    },
     {
       "company": "CG Oncology",
       "ticker": "CGON",

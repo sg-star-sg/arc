@@ -1999,5 +1999,54 @@
         "url": "https://stl.news/stock-market-closing-report-december-4-2026"
       }
     ]
+  },
+  {
+    "id": "breakevenjobs",
+    "m": "economy",
+    "mod": "Cycles and crises",
+    "title": "Breakeven job growth: how many new jobs an economy needs to stand still",
+    "added": "2026-12-06",
+    "layers": [
+      "Breakeven job growth is the number of jobs an economy must add each month just to keep the unemployment rate from changing, as the St. Louis Fed defines it. Every month some young people reach working age, some workers retire or die, and some immigrants arrive or leave. If the labor force grows by 100,000 people and employers add only 50,000 jobs, unemployment creeps up; if the labor force shrinks, unemployment can fall even when employers cut jobs. That is exactly what happened in November 2026: payrolls fell by 6,000, but the labor force shrank by 178,000 and the unemployment rate dropped to 4.0% from 4.1%.",
+      "Economists build the number from three parts. First, growth in the population aged 16 and over, which is predictable from births and deaths but not from immigration. Second, the participation rate, the share of that population working or looking for work, which falls as the population ages; the US median age rose from 32.9 in 1990 to 39.1 in 2024, per the Kansas City Fed. Third, the unemployment rate you want to hold steady. A Federal Reserve Board note in April 2026 put it as the monthly change in the potential labor force times one minus the target unemployment rate. Immigration has been the swing factor: foreign-born workers are about 19% of the US labor force but supplied about half of its growth. The Census Bureau estimated net international migration fell to about 1.3 million in the year to June 2025 from about 2.7 million the year before, and Brookings now estimates net migration was negative in 2025 and will be more negative in 2026.",
+      "Because the inputs moved so fast, the estimates collapsed. Fed Board economists put breakeven at about 155,000 jobs a month in 2023-24 and about 85,000 in 2025, and said 2026 could fall to nearly zero. The St. Louis Fed gave a 2026 range of 15,000 to 87,000 depending on which immigration forecast you use, the Dallas Fed estimated about 30,000 at the end of 2025 holding participation constant, and Brookings' Dec 1, 2026 update puts 2026 at roughly 10,000 to 30,000 a month. This changes how to read every jobs report. In the 2010s a month of 50,000 jobs signaled a weakening economy; today it may be enough to push unemployment down. It also explains why Fed Chair Powell asked in January 2026 whether zero job growth could still be full employment, and why the Fed can keep worrying about wages and inflation while payroll numbers look anemic. The catch is that slower labor force growth also means slower potential economic growth, because output is roughly workers times output per worker.",
+      "Judge job growth against breakeven, not against old habits. When you see a weak payroll number, check three things together: the unemployment rate, the participation rate and the size of the labor force. Falling payrolls with rising unemployment is a real slowdown; falling payrolls with falling unemployment and a shrinking labor force is mostly a supply story. For a business, a shrinking labor pool means hiring stays hard and wages sticky even in a soft economy, so productivity, automation and retention matter more. For an investor, it means fewer new consumers and slower trend growth, which favors companies that grow by raising output per worker rather than by adding headcount.",
+      [
+        "How fast is the labor force growing, and what is driving it: population, participation or immigration?",
+        "Did unemployment move because jobs changed or because the labor force changed?",
+        "Which breakeven estimate is the commentator using, and which immigration assumption is behind it?",
+        "If the economy cannot add workers, where will growth come from in the business I care about?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Federal Reserve Bank of St. Louis, Breakeven employment growth: estimate range widens in 2026, Mar 24, 2026",
+        "url": "https://www.stlouisfed.org/on-the-economy/2026/mar/breakeven-employment-growth-estimate-range-widens-2026"
+      },
+      {
+        "name": "Federal Reserve Board, FEDS Notes: Labor force growth, breakeven employment, and potential GDP growth, Apr 2, 2026",
+        "url": "https://www.federalreserve.gov/econres/notes/feds-notes/labor-force-growth-breakeven-employment-and-potential-gdp-growth-20260402.html"
+      },
+      {
+        "name": "Federal Reserve Bank of Kansas City, Declining immigration and an aging population are reducing breakeven employment growth, Oct 15, 2025",
+        "url": "https://www.kansascityfed.org/research/economic-bulletin/declining-immigration-and-an-aging-population-are-reducing-breakeven-employment-growth/"
+      },
+      {
+        "name": "Federal Reserve Bank of Dallas, Break-even employment declines as unauthorized immigration outflows continue, Mar 31, 2026",
+        "url": "https://www.dallasfed.org/research/economics/2026/0331"
+      },
+      {
+        "name": "Brookings, Macroeconomic implications of immigration flows 2025-2028, December 2026 update, Dec 1, 2026",
+        "url": "https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/"
+      },
+      {
+        "name": "US Census Bureau, Population growth slows (Vintage 2025 estimates), Jan 27, 2026",
+        "url": "https://www.census.gov/newsroom/press-releases/2026/population-growth-slows.html"
+      },
+      {
+        "name": "Federal Reserve, FOMC press conference transcript, Jan 28, 2026",
+        "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20260128.pdf"
+      }
+    ]
   }
 ]
