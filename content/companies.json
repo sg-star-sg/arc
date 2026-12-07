@@ -2693,5 +2693,98 @@
         "url": "https://borsvarlden.com/artiklar/saab-slar-forvantningarna-orderingangen-mer-an-tredubblades"
       }
     ]
+  },
+  {
+    "ticker": "285A",
+    "yahoo": "285A.T",
+    "name": "Kioxia Holdings",
+    "country": "Japan",
+    "sector": "Technology",
+    "theme": "NAND flash memory and SSDs for AI data centers",
+    "what": "Kioxia, the former memory business of Toshiba listed in Tokyo, makes NAND flash chips and solid-state drives (SSDs) that store data in AI data centers, phones and PCs.",
+    "past": {
+      "label": "Revenue, Q2 FY2025 (July-September 2025)",
+      "value": "¥448 B",
+      "detail": "A year earlier, Kioxia's July-September revenue was 448.35 billion yen, with operating profit of 85.9 billion yen and net profit of 40.66 billion yen."
+    },
+    "current": {
+      "label": "Revenue, Q2 FY2026 (July-September 2026)",
+      "value": "¥2.48 T",
+      "growth": 453,
+      "detail": "Revenue rose 453% from a year earlier and 40% from the prior quarter to 2.48 trillion yen, and operating profit reached 1.99 trillion yen, an 80% operating margin. Net profit was 1.36 trillion yen. The company said the jump came mainly from much higher average selling prices plus more bits shipped. SSDs and storage brought in 1.62 trillion yen and chips for smart devices 789 billion yen."
+    },
+    "future": {
+      "label": "Guidance for Q3 FY2026 (October-December 2026)",
+      "value": "¥2.5 T revenue",
+      "detail": "Kioxia guided revenue of about 2.5 trillion yen and operating profit of about 2.0 trillion yen, broadly flat with Q2, against analyst expectations near 2.35 trillion yen of operating profit. It says capacity for 2027 is sold out, long-term agreements cover more than half of its 2028 output, and Kitakami Fab 3 is under construction for 2029. On Dec 4 it announced a buyback of up to 2.2 trillion yen (about $13.7 billion) from Dec 21, 2026 to Mar 31, 2027, and filed a draft registration to list ADRs in the US."
+    },
+    "drivers": [
+      "AI data centers buying high-capacity SSDs",
+      "Flash memory prices rising sharply",
+      "Long-term supply agreements reaching into 2028",
+      "Large buybacks and a planned US listing that could widen its investor base"
+    ],
+    "risks": [
+      "Q3 guidance came in below analyst expectations, and the shares fell 15.8% on Nov 2",
+      "The stock is down more than 70% from its June 2026 record",
+      "Memory prices swing hard, and the company calls the industry highly volatile over short periods",
+      "A stronger yen cuts the yen value of its dollar sales",
+      "Demand for PC and low-end smartphone flash is weakening"
+    ],
+    "watch": [
+      "Whether Q3 results match the roughly flat guidance",
+      "How much of the 2.2 trillion yen buyback is used by March",
+      "Timing and exchange of the US ADR listing",
+      "Flash price trends and new long-term contracts for 2029-30"
+    ],
+    "why": "Kioxia sells the flash storage that AI data centers fill with training data and model outputs, and shortages lifted its prices so far that quarterly operating margin reached 80%. Customers have signed long-term deals into 2028, and the company is now returning cash through a buyback of up to 25% of its shares. The counterweights are guidance that disappointed analysts, a share price already down more than 70% from its peak, and memory's long history of booms followed by gluts.",
+    "expect": {
+      "company": [
+        "Q3 FY2026 revenue of about 2.5 trillion yen and operating profit of about 2.0 trillion yen, broadly in line with Q2 (Oct 30, 2026)",
+        "Data-center demand expected to remain strong, with growth possibly accelerating in Q4 (Oct 30, 2026)",
+        "Kitakami Fab 3 to start operating in 2029 (Nov 2, 2026)",
+        "Buyback of up to 2.2 trillion yen between Dec 21, 2026 and Mar 31, 2027 (Dec 4, 2026)"
+      ],
+      "analysts": [
+        "Consensus had expected Q3 operating profit near 2.35 trillion yen, above the company's guide (Oct 30, 2026)",
+        "Kioxia shares rose 7.4% intraday on Dec 7 to 10,460 yen after the buyback and US listing news (Dec 7, 2026)"
+      ]
+    },
+    "scenarios": {
+      "bull": "AI storage demand keeps flash short through 2028 as long-term deals suggest, prices hold, and the buyback and US listing bring in new investors.",
+      "base": "Revenue stays near current levels for a few quarters as prices plateau, with high margins funding buybacks and the new Kitakami fab.",
+      "bear": "AI spending slows, new capacity across the industry floods the market, flash prices fall and margins shrink as in past memory downturns."
+    },
+    "updated": "2026-12-07",
+    "radar": {
+      "added": "2026-12-07",
+      "why": "Kioxia's July-September revenue rose 453% from a year earlier to 2.48 trillion yen at an 80% operating margin, and on Dec 4 it announced a buyback of up to 2.2 trillion yen and filed to list its shares in the US."
+    },
+    "sources": [
+      {
+        "name": "Blocks & Files, Kioxia's SSD revenues explode, Nov 2, 2026",
+        "url": "https://www.blocksandfiles.com/flash/2026/11/02/kioxias-ssd-revenues-explode/5306907"
+      },
+      {
+        "name": "Newsquawk, Kioxia Holdings Q2 net profit and revenue, Oct 30, 2026",
+        "url": "https://www.newsquawk.com/headlines/kioxia-holdings-285a-jt-q2-2026-jpy-net-profit-1356tln-prev-4066bln-yy-revenue-2480tln-prev-44835bln-yy"
+      },
+      {
+        "name": "Phemex News, Kioxia Q2 operating profit hits 1.995 trillion yen on AI storage demand, Q3 guidance misses, Oct 30, 2026",
+        "url": "https://phemex.com/news/article/kioxia-q2-operating-profit-hits-1995-trillion-on-ai-storage-demand-q3-guidance-misses-expectations-101867"
+      },
+      {
+        "name": "FourWeekMBA, Kioxia hits SK hynix's 80% margin but guides revenue flat, Oct 30, 2026",
+        "url": "https://fourweekmba.com/ai-kioxia-hits-sk-hynixs-80-margin-but-guides-revenue-flat/"
+      },
+      {
+        "name": "Investing.com via Yahoo Finance, Kioxia shares surge on $13.7 bln buyback, U.S. listing plans, Dec 6, 2026",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/kioxia-shares-surge-13-7-035243314.html"
+      },
+      {
+        "name": "The Library, Japan Markets closing report, Dec 7, 2026",
+        "url": "https://thelibraryestate.com/japan-markets-closing-report-ai-linked-materials-sell-off-as-kioxia-announces-%C2%A52-2-trillion-buyback-dec-7-2026/"
+      }
+    ]
   }
 ]

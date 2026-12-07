@@ -2048,5 +2048,38 @@
         "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20260128.pdf"
       }
     ]
+  },
+  {
+    "id": "materialweakness",
+    "m": "wealth",
+    "mod": "Stocks",
+    "title": "Internal controls and late filings: what a material weakness tells you",
+    "added": "2026-12-07",
+    "layers": [
+      "Every public company has a set of internal controls: the approvals, reconciliations, sign-offs and reporting lines that stop errors and fraud from reaching the numbers it publishes. Since the Sarbanes-Oxley Act of 2002, which followed the Enron and WorldCom collapses, management of a US-listed company must assess those controls every year, and for larger companies an outside auditor must give its own opinion on them. A material weakness is a gap serious enough that there is a reasonable possibility a material error in the financial statements would not be prevented or caught in time. It is a finding about the system, not proof that any number is wrong. Nvidia's December 2026 notice is a clear case: it said its controls failed, including a failure of \"tone at the top,\" while saying past results had not been misstated.",
+      "Controls fail in two broad ways. Process weaknesses are mechanical: revenue booked before it is earned, inventory not counted properly, a finance team too small to close the books. Control-environment weaknesses are about people at the top: executives who override rules, conflicts of interest that are never reported, whistleblower complaints that never reach the board. The second kind is harder to fix because the people responsible for the controls are part of the problem. When a company cannot finish its quarterly report (10-Q) or annual report (10-K) on time, SEC Rule 12b-25 lets it file a notice (Form NT 10-Q or NT 10-K) within one business day of the deadline, which buys five more calendar days for a 10-Q or fifteen for a 10-K. Miss that too and the report counts as late from the original due date. On Nasdaq, the exchange then sends a deficiency notice; the company usually gets 60 calendar days to submit a plan, staff can allow up to 180 days from the due date, and a hearings panel can stretch that to 360 days before delisting. The company also loses use of the short-form S-3 registration for at least 12 months, which makes raising money slower and costlier, and insiders cannot sell shares under the usual Rule 144 route until the report is filed.",
+      "Markets react hard because trust in reported numbers is what every valuation rests on. A price-to-earnings multiple assumes the earnings are real; when the controls behind them are in doubt, investors demand a discount until the doubt clears. The sequence matters: a late-filing notice is a warning, a material weakness is a confirmed flaw in the system, and a statement that earlier financials can no longer be relied on (an 8-K under Item 4.02) or a restatement means the numbers themselves changed. The worst cases add an auditor resigning or a delisting notice. Most companies that disclose a material weakness fix it within a year or two and carry on; the ones that do not usually show other signs first, such as cash flow that lags reported profit, frequent changes of finance chiefs or auditors, and unusual related-party deals.",
+      "Treat a late filing or a material weakness as a reason to ask questions, not as a verdict. Read exactly what failed: a process gap in one subsidiary is very different from executives hiding conflicts from the board. Check whether the company says past numbers stand, whether the auditor still stands behind the financial statements, and whether there is a dated plan to fix the problem. Then watch the next filing deadline: companies that file on the extended date and fix the weakness tend to recover trust, while repeated delays, an auditor change or a restatement usually mean the problem is bigger than first disclosed. If you run a business, the same logic applies to you: separate duties, reconcile accounts monthly and make sure complaints reach someone independent, because lenders and buyers will price your numbers by how much they can trust them.",
+      [
+        "Is the weakness about a process, or about the people at the top who are supposed to enforce the controls?",
+        "Has the company said its past financial statements still stand, and does the auditor still back them?",
+        "Did the company file within the extension, and is there a dated plan to fix the weakness?",
+        "Has cash flow kept pace with reported profit, and have the finance chief or auditor changed recently?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Winston & Strawn, Late SEC Filings Guide, 2025",
+        "url": "https://www.winston.com/a/web/x55mNMUYKfkJCrpH8t8PqU/9AfjYd/late-sec-filings-guide-2024.pdf"
+      },
+      {
+        "name": "StockTitan, Nvidia misses 10-Q deadline, discloses material weaknesses, Dec 4, 2026",
+        "url": "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026"
+      },
+      {
+        "name": "Axios, Nvidia acknowledges material weaknesses in its internal control over financial reporting, Dec 4, 2026",
+        "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+      }
+    ]
   }
 ]

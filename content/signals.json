@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-07-nvidia-late-filing-weak-controls",
+    "date": "2026-12-07",
+    "kind": "Signal",
+    "m": "wealth",
+    "title": "Nvidia files late and admits its financial controls failed",
+    "stat": "-7.81%",
+    "statLabel": "Nvidia's share price move on Dec 4, 2026, to a $138.81 close",
+    "body": "At 4:45 p.m. ET on Dec 4, Nvidia filed a notice of late filing (Form NT 10-Q), its first since 2006, saying it could not file its report for the quarter ended Oct 25 on time and would use the five-day extension to Dec 9. It disclosed material weaknesses in its internal control over financial reporting: senior management \"failed to set an appropriate tone at the top,\" executives did not report personal relationships as company policy required, and hotline reports about a former executive were never escalated. Nvidia also said its earlier conclusion that these controls worked as of Jan 25, 2026, and auditor PwC's report on them, should no longer be relied on, though it has not restated any revenue or profit. The shares fell 7.81% that day to $138.81, 42% below their Oct 6 record close.",
+    "why": "A material weakness does not mean the numbers are wrong; it means the system meant to catch wrong numbers cannot be trusted, and investors pay less for earnings they are less sure of. The next markers are whether the 10-Q arrives by Dec 9, whether any restatement or auditor action follows, and how the board's investigation ends. Nvidia is one of the largest weights in US index funds, so this touches most retirement accounts, not only people who chose the stock.",
+    "lessons": [
+      "materialweakness",
+      "keyperson",
+      "shortselling"
+    ],
+    "sources": [
+      {
+        "name": "StockTitan, Nvidia misses 10-Q deadline, discloses material weaknesses, Dec 4, 2026",
+        "url": "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026"
+      },
+      {
+        "name": "Axios, Nvidia acknowledges material weaknesses in its internal control over financial reporting, Dec 4, 2026",
+        "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+      },
+      {
+        "name": "AP via Atlanta Journal-Constitution, Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs, Dec 5, 2026",
+        "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-06-jobs-fall-unemployment-falls",
     "date": "2026-12-06",
     "kind": "Signal",

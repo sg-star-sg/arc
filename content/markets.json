@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "assets": [
     {
       "id": "gold",
@@ -13,13 +13,13 @@
         "code": "XAU"
       },
       "context": {
-        "value": "about $3,719/oz",
-        "label": "Spot gold, Dec 4, 2026 (Kitco, intraday)",
-        "detail": "Gold slipped 0.43% to near $3,718.94 and briefly dipped below $3,700 on Dec 4, even as Treasury yields fell, while silver dropped 1.2% to about $45.36. Traders still expect the Fed to raise rates on Dec 9, which raises the cost of holding a metal that pays no interest.",
+        "value": "about $3,770/oz",
+        "label": "Spot gold, Dec 7, 2026 (early European trading)",
+        "detail": "Gold slipped 0.7% to near $3,770 on Dec 7 after touching $3,823 in Asian trading. Speculators' net long position is near a one-year low ahead of an expected Fed rate hike on Dec 9.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market today, Dec 4, 2026: OpenAI slowdown hits tech as jobs report lowers yields, Dec 4, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
+            "name": "Saxo Bank, Market Quick Take: Markets begin week on the defensive, Dec 7, 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
           }
         ]
       }
@@ -101,17 +101,17 @@
       "unit": "US$ per barrel (futures)",
       "what": "The global oil benchmark. Moves with supply decisions by OPEC+, conflict in the Gulf, and demand from China and the US.",
       "context": {
-        "value": "$90.96/bbl",
-        "label": "Brent crude futures, Dec 4, 2026 (intraday, per CNBC)",
-        "detail": "Brent fell about 2.1% on Dec 4 from Thursday's settlement of $92.94, and US crude fell 1.9% to about $82.74, on a day when stocks slid and the US reported job losses. Earlier in the week Brent had jumped above $95 after attacks on tankers leaving the Strait of Hormuz.",
+        "value": "about $93/bbl",
+        "label": "Brent crude, Dec 7, 2026 (early European trading)",
+        "detail": "Brent rose 1.4% to about $93 on Dec 7 on Middle East hostilities, after falling 1.4% to $91.6 on Dec 4 as US oil inventories rose. London gasoil has fallen 30% over six weeks.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market today, Dec 4, 2026: OpenAI slowdown hits tech as jobs report lowers yields, Dec 4, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
+            "name": "Saxo Bank, Market Quick Take: Markets begin week on the defensive, Dec 7, 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
           },
           {
-            "name": "Reuters via Business Recorder, Oil extends rally as mounting attacks on Gulf shipping raise supply concerns, Dec 2, 2026",
-            "url": "https://www.brecorder.com/news/40451697/oil-prices-rise-about-1-on-shipping-attacks-in-strait-of-hormuz"
+            "name": "CaixaBank Research, Financial Markets Daily Report, Dec 7, 2026",
+            "url": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/07-december-2026"
           }
         ]
       }
@@ -143,17 +143,17 @@
       "unit": "Yield, %",
       "what": "The interest rate the US government pays to borrow for ten years. It sets the tone for mortgage rates and for how much investors pay for stocks.",
       "context": {
-        "value": "5.04%",
-        "label": "US 10-year Treasury yield, Dec 4, 2026 (intraday)",
-        "detail": "The 10-year yield fell about 10 basis points after the November jobs report showed a loss of 6,000 jobs against forecasts of a gain, with September and October revised down by 78,000. Derivatives traders still expect a quarter-point Fed hike on Dec 9.",
+        "value": "just above 5.00%",
+        "label": "US 10-year Treasury yield, Dec 4, 2026 close",
+        "detail": "The 10-year yield fell about 8 basis points on Dec 4 after the US reported 6,000 job losses, and the 2-year fell to just under 4.80%. Markets still fully price a quarter-point Fed hike on Dec 9 and up to 75 basis points of hikes by June 2027.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market today, Dec 4, 2026: OpenAI slowdown hits tech as jobs report lowers yields, Dec 4, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
+            "name": "Saxo Bank, Market Quick Take: Markets begin week on the defensive, Dec 7, 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
           },
           {
-            "name": "StockAnalysis, US economy unexpectedly loses 6,000 jobs in November as unemployment rate falls to 4.0%, Dec 4, 2026",
-            "url": "https://stockanalysis.com/news/us-jobs-report-november-2026"
+            "name": "CaixaBank Research, Financial Markets Daily Report, Dec 7, 2026",
+            "url": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/07-december-2026"
           }
         ]
       }
@@ -307,13 +307,13 @@
       "unit": "Index points",
       "what": "225 large Japanese companies. Moves with the yen, exports and chip stocks.",
       "context": {
-        "value": "61,583",
-        "label": "Nikkei 225 close, Dec 3, 2026",
-        "detail": "The Nikkei rose 1.57% on Dec 3, its sixth straight gain, on a weaker yen and a rally in tech and AI stocks led by SoftBank Group, Kioxia and Advantest.",
+        "value": "59,646",
+        "label": "Nikkei 225 close, Dec 7, 2026",
+        "detail": "The Nikkei fell 0.5% to 59,645.76 on Dec 7 after a 6.4% drop in the US chip index on Friday, with AI-linked materials and cable makers such as Resonac, Sumitomo Electric and Fujikura down 5% to 6%. Kioxia rose about 4% on its buyback and US listing plan.",
         "sources": [
           {
-            "name": "Trading Economics, Japan stock market news, Dec 3, 2026",
-            "url": "https://tradingeconomics.com/japan/stock-market/news/594914"
+            "name": "The Library, Japan Markets closing report, Dec 7, 2026",
+            "url": "https://thelibraryestate.com/japan-markets-closing-report-ai-linked-materials-sell-off-as-kioxia-announces-%C2%A52-2-trillion-buyback-dec-7-2026/"
           }
         ]
       }
