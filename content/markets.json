@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "assets": [
     {
       "id": "gold",
@@ -13,13 +13,13 @@
         "code": "XAU"
       },
       "context": {
-        "value": "about $3,770/oz",
-        "label": "Spot gold, Dec 7, 2026 (early European trading)",
-        "detail": "Gold slipped 0.7% to near $3,770 on Dec 7 after touching $3,823 in Asian trading. Speculators' net long position is near a one-year low ahead of an expected Fed rate hike on Dec 9.",
+        "value": "$3,803.70/oz",
+        "label": "Gold futures close, Dec 7, 2026",
+        "detail": "Gold rose 0.54% on Dec 7 as stocks fell and fear rose, even with a Fed rate hike fully priced for Dec 9.",
         "sources": [
           {
-            "name": "Saxo Bank, Market Quick Take: Markets begin week on the defensive, Dec 7, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
+            "name": "Vista Partners, Daily market summary for Monday, Dec 7, 2026",
+            "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
           }
         ]
       }
@@ -143,17 +143,17 @@
       "unit": "Yield, %",
       "what": "The interest rate the US government pays to borrow for ten years. It sets the tone for mortgage rates and for how much investors pay for stocks.",
       "context": {
-        "value": "just above 5.00%",
-        "label": "US 10-year Treasury yield, Dec 4, 2026 close",
-        "detail": "The 10-year yield fell about 8 basis points on Dec 4 after the US reported 6,000 job losses, and the 2-year fell to just under 4.80%. Markets still fully price a quarter-point Fed hike on Dec 9 and up to 75 basis points of hikes by June 2027.",
+        "value": "5.00%",
+        "label": "US 10-year Treasury yield, Dec 7, 2026",
+        "detail": "The 10-year yield held at 5.00% on Dec 7 as markets fully priced a quarter-point Fed hike on Dec 9 that would take the policy range to 4.00-4.25%; November CPI follows on Dec 10.",
         "sources": [
           {
-            "name": "Saxo Bank, Market Quick Take: Markets begin week on the defensive, Dec 7, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
+            "name": "Vista Partners, Daily market summary for Monday, Dec 7, 2026",
+            "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
           },
           {
-            "name": "CaixaBank Research, Financial Markets Daily Report, Dec 7, 2026",
-            "url": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/07-december-2026"
+            "name": "Trading Economics, Week ahead, Dec 4, 2026",
+            "url": "https://tradingeconomics.com/articles/12042026175734.htm"
           }
         ]
       }
@@ -242,17 +242,13 @@
       "unit": "Index points",
       "what": "500 large US companies weighted by size. The benchmark most US investors measure themselves against.",
       "context": {
-        "value": "7,297.07",
-        "label": "S&P 500 close, Dec 4, 2026",
-        "detail": "The index fell 1.47% on Dec 4, ending the week about flat, after the Wall Street Journal reported OpenAI's revenue had stalled at about $50 billion a year, hitting chip and cloud stocks, and the US reported 6,000 fewer jobs in November. Traders still expect a quarter-point Fed rate increase on Dec 9.",
+        "value": "7,222.54",
+        "label": "S&P 500 close, Dec 7, 2026",
+        "detail": "The index fell 1.02% on Dec 7, the first day of 23-hour exchange trading, as markets fully priced a quarter-point Fed rate hike on Dec 9 and the VIX fear gauge rose about 7.5% to 23.29. Tesla fell more than 10% after it ended merger talks with SpaceX.",
         "sources": [
           {
-            "name": "STL.News, Stock market closing report, Dec 4, 2026",
-            "url": "https://stl.news/stock-market-closing-report-december-4-2026"
-          },
-          {
-            "name": "Eurasia Business News, Stock market today, Dec 4, 2026: OpenAI slowdown hits tech as jobs report lowers yields, Dec 4, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
+            "name": "Vista Partners, Daily market summary for Monday, Dec 7, 2026",
+            "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
           }
         ]
       }
@@ -265,17 +261,13 @@
       "unit": "Index points",
       "what": "Heavy in technology and AI companies, so it moves more than the S&P 500.",
       "context": {
-        "value": "24,186.78",
-        "label": "Nasdaq Composite close, Dec 4, 2026",
-        "detail": "The Nasdaq fell 2.37% on Dec 4 as Nvidia closed down 7.8% and other AI suppliers slid on the report that OpenAI's annualized revenue was flat since late September and nearly 20% below its own goal. It still ended the week up 0.24%.",
+        "value": "23,826.04",
+        "label": "Nasdaq Composite close, Dec 7, 2026",
+        "detail": "The Nasdaq fell 1.49% on Dec 7, after a 2.4% drop on Dec 4, as tech stocks kept sliding ahead of the Fed's Dec 9 decision and Nvidia's delayed quarterly report, which it expects to file by Dec 9.",
         "sources": [
           {
-            "name": "STL.News, Stock market closing report, Dec 4, 2026",
-            "url": "https://stl.news/stock-market-closing-report-december-4-2026"
-          },
-          {
-            "name": "TipRanks, OpenAI's stalled $50 billion revenue pace sends U.S. chip and cloud stocks sliding again, Dec 4, 2026",
-            "url": "https://www.tipranks.com/news/openais-stalled-50-billion-revenue-pace-sends-u-s-chip-and-cloud-stocks-sliding-again"
+            "name": "Vista Partners, Daily market summary for Monday, Dec 7, 2026",
+            "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
           }
         ]
       }
@@ -372,21 +364,17 @@
         "code": "bitcoin"
       },
       "context": {
-        "value": "about $51,000",
-        "label": "Bitcoin, Dec 3-4, 2026",
-        "detail": "Bitcoin fell to about $51,000 on Dec 3, its lowest since August 2024, after the NSA urged a fast move to quantum-resistant encryption and big tech companies backed the call, then slipped below $51,000 again on Dec 4 with an intraday low of $50,078. It is down about 42% this year, and US spot bitcoin ETFs lost $715.6 million on Dec 3 alone.",
+        "value": "about $47,600",
+        "label": "Bitcoin, Dec 7, 2026 (late US trading)",
+        "detail": "Bitcoin was up 2.44% at about $47,626 late on Dec 7, after falling below $51,000 the week before on encryption fears. US spot bitcoin ETFs lost about $1.4 billion over Dec 1-4.",
         "sources": [
           {
-            "name": "Fortune, Bitcoin tumbles after tech giants back NSA call on quantum-proof encryption, Dec 3, 2026",
-            "url": "https://fortune.com/2026/12/03/bitcoin-tumbles-anthropic-tech-giants-nsa-call-quantum-computing/"
+            "name": "Vista Partners, Daily market summary for Monday, Dec 7, 2026",
+            "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
           },
           {
-            "name": "CoinTurk, Bitcoin falls below $51,000 as US spot ETFs record $715.6 million net outflow, Dec 4, 2026",
-            "url": "https://en.coin-turk.com/bitcoin-falls-below-51000-as-us-spot-etfs-record-715-6-million-net-outflow/"
-          },
-          {
-            "name": "CoinDesk, Bitcoin slid on a cryptography warning that never said which systems were at risk, Dec 3, 2026",
-            "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+            "name": "TFTC, Bitcoin ETF flows, December 2026 (data through Dec 4)",
+            "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
           }
         ]
       }

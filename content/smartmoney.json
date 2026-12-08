@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -449,6 +449,20 @@
     }
   ],
   "insiders": [
+    {
+      "company": "Customers Bancorp",
+      "ticker": "CUBI",
+      "who": "Samvir S. Sidhu, CEO",
+      "what": "Bought 5,000 shares, about $360,000 (about $72 a share)",
+      "date": "2026-12-07",
+      "detail": "It is the CEO's only open-market purchase in the past six months, while other Customers Bancorp insiders made eight sales over the same period.",
+      "sources": [
+        {
+          "name": "Quiver Quantitative, Insider stock purchases: December 07, 2026",
+          "url": "https://www.quiverquant.com/news/Insider+Stock+Purchases:+December+07,+2026"
+        }
+      ]
+    },
     {
       "company": "Six Flags Entertainment",
       "ticker": "FUN",

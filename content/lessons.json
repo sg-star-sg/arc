@@ -2081,5 +2081,42 @@
         "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
       }
     ]
+  },
+  {
+    "id": "extendedhours",
+    "m": "wealth",
+    "mod": "Stocks",
+    "title": "Trading hours, spreads and limit orders: what it costs to trade when the market is thin",
+    "added": "2026-12-08",
+    "layers": [
+      "A stock price on your screen is not one price but two: the bid, the highest price someone is willing to pay right now, and the ask (or offer), the lowest price someone will sell for. The gap between them is the bid-ask spread, and it is a cost you pay every time you trade, usually without seeing it on a statement. In a heavily traded stock during regular hours (9:30 a.m. to 4 p.m. ET) the spread is often a cent or two, because thousands of buyers, sellers and market makers compete. Outside those hours there are fewer of them, so the spread widens and prices jump more. From Dec 6, 2026, Nasdaq and NYSE Arca run exchange sessions from 9 p.m. Sunday to 8 p.m. Friday ET, so the question is no longer when you can trade but what it costs.",
+      "Two order types decide how you meet that spread. A market order says 'fill me now at whatever price is available': it buys at the ask and sells at the bid, and if the order book is thin it can walk through several price levels and fill far from the last trade. A limit order says 'fill me only at this price or better': you might not get filled, but you cannot be surprised by the price. That is why the new night sessions accept only limit orders, and why Nasdaq rejects night limit orders priced more than 10% or 50 cents (whichever is greater) away from the best quotes. Venues also enforce overnight price bands: each evening the listing exchange sets a reference from the official close and the last round-lot trade as of 7:30 p.m., and trades more than 20% above or below are blocked until 4 a.m. Who provides the liquidity matters too. Market makers post bids and asks and earn the spread for taking the risk of holding stock; at night, with less information and fewer offsetting orders, they demand more for that risk, so they quote wider or smaller. An SEC staff memo found that 8 p.m. to 4 a.m. was only 0.9% of share volume in exchange-listed stocks in August 2026, and the ten busiest stocks made up 43.4% of overnight volume against 10.3% in regular hours. Most stocks barely trade at night at all.",
+      "Why does this matter for wealth? Trading costs compound just like returns. A spread of 0.5% paid every time you buy and sell takes a full percent off each round trip, which can be a large share of a year's expected return on a stock fund. Thin markets also produce misleading prices: an overnight print far from the close may reflect one small order, not new information, and the official closing price is still set in the 4 p.m. closing auction, where the day's deepest liquidity meets. Extended hours do serve real needs: investors in Asia and Europe can trade US shares in their daytime, and US investors can respond to news that lands after the close. But the same event that tempts you to trade at night, a surprise earnings report or a geopolitical shock, is the moment when spreads are widest and prices most likely to overshoot. The 2026 rules also add plumbing details that can surprise people: a trade at 10 p.m. Monday counts as Tuesday's trade and settles Wednesday, and stocks going through splits or mergers are halted overnight.",
+      "The lesson: the price you see is not the price you pay. Before any trade, look at the bid and the ask, not just the last price, and treat a wide spread as a fee. Use limit orders by default, and set them at a price you would be content with, not a hopeful one. Trade in regular hours unless you have a specific reason not to, and if you do trade at night, expect partial fills, gaps and prices that may not hold at the morning open. For long-term investing through index funds, longer trading hours change almost nothing: the edge comes from time in the market and low costs, not from being able to act at 2 a.m.",
+      [
+        "What is the bid-ask spread on this stock or fund right now, and how does it compare with regular hours?",
+        "Is a limit order the right choice here, and what price am I truly willing to pay or accept?",
+        "Is the news I am reacting to likely to still matter at the 9:30 a.m. open, when liquidity is deeper?",
+        "What does my broker's extended-hours disclosure say about which venues and order types it uses?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "StockTitan, When Nasdaq's 23-hour trading starts and how the night session works, Dec 6, 2026",
+        "url": "https://www.stocktitan.net/articles/nasdaq-23-hour-trading-night-session-december-2026"
+      },
+      {
+        "name": "Morgan Lewis, NYSE Arca and Nasdaq to launch 23-hour trading sessions, Dec 4, 2026",
+        "url": "https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions"
+      },
+      {
+        "name": "FINCHANNEL, 23-hour stock trading begins as Nasdaq opens its overnight session, Dec 7, 2026",
+        "url": "https://finchannel.com/23-hour-stock-trading-begins-as-nasdaq-opens-its-overnight-session/144330/american-business-trends/stock-prices/2026/12/"
+      },
+      {
+        "name": "Womble Bond Dickinson, Markets that never sleep, Part 1: the new 23/5 trading schedule, Dec 2, 2026",
+        "url": "https://www.womblebonddickinson.com/us/insights/insights/102ocy9/markets-that-never-sleep-part-1-the-new-23-5-trading-schedule-and-the-rules-beh"
+      }
+    ]
   }
 ]

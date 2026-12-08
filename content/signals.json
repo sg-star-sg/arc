@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-08-us-stocks-trade-23-hours",
+    "date": "2026-12-08",
+    "kind": "Signal",
+    "m": "wealth",
+    "title": "US stocks can now trade on exchanges 23 hours a day",
+    "stat": "0.9%",
+    "statLabel": "Share of US exchange-listed stock volume traded 8 p.m.-4 a.m. ET, August 2026 (SEC staff memo)",
+    "body": "At 9 p.m. ET on Sunday, Dec 6, Nasdaq and NYSE Arca opened overnight sessions, so listed stocks and ETFs can now trade from Sunday night to Friday at 8 p.m. ET, with only an 8-9 p.m. pause on weekday evenings. The night session runs 9 p.m. to 4 a.m., accepts only limit orders, and rejects orders more than 20% away from reference prices set each evening; trades made before midnight count toward the next day's trade date. The official closing price is still set at 4 p.m., and the NYSE's own 9:30 a.m. opening and 4 p.m. closing auctions are unchanged. Overnight trading is still small: an SEC staff memo found 8 p.m. to 4 a.m. was 0.9% of share volume in August 2026, though that was up 359% from a year earlier, and ten stocks made up 43.4% of it.",
+    "why": "Longer hours let you react to news from Asia or late-night earnings, but thin trading means wider gaps between buying and selling prices and sharper swings, which FINRA warns can leave orders unfilled or filled at poor prices. Brokers must give written risk warnings before you trade outside regular hours, and many still route overnight orders through their own venues. For a long-term investor, being able to trade at 2 a.m. rarely helps; if you do, use a limit order and know where the price band sits.",
+    "lessons": [
+      "extendedhours",
+      "circuitbreakers",
+      "bestdays"
+    ],
+    "sources": [
+      {
+        "name": "StockTitan, When Nasdaq's 23-hour trading starts and how the night session works, Dec 6, 2026",
+        "url": "https://www.stocktitan.net/articles/nasdaq-23-hour-trading-night-session-december-2026"
+      },
+      {
+        "name": "Morgan Lewis, NYSE Arca and Nasdaq to launch 23-hour trading sessions, Dec 4, 2026",
+        "url": "https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions"
+      },
+      {
+        "name": "FINCHANNEL, 23-hour stock trading begins as Nasdaq opens its overnight session, Dec 7, 2026",
+        "url": "https://finchannel.com/23-hour-stock-trading-begins-as-nasdaq-opens-its-overnight-session/144330/american-business-trends/stock-prices/2026/12/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-nvidia-late-filing-weak-controls",
     "date": "2026-12-07",
     "kind": "Signal",
