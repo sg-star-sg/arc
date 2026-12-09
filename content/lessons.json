@@ -2118,5 +2118,38 @@
         "url": "https://www.womblebonddickinson.com/us/insights/insights/102ocy9/markets-that-never-sleep-part-1-the-new-23-5-trading-schedule-and-the-rules-beh"
       }
     ]
+  },
+  {
+    "id": "productivity",
+    "m": "economy",
+    "mod": "Reading the economy",
+    "title": "Productivity and unit labor costs: how output per hour decides pay, prices and profits",
+    "added": "2026-12-09",
+    "layers": [
+      "Labor productivity is output per hour worked: the value of goods and services an economy (or a company) produces, divided by the hours people put in. The US Bureau of Labor Statistics publishes it every quarter for the nonfarm business sector, which covers most of the private economy and leaves out government, farms, nonprofits and owner-occupied housing, where output is hard to measure. It appears with a twin, unit labor costs: what employers pay in wages and benefits to produce one unit of output. The two are linked by simple arithmetic. Unit labor costs grow at roughly the rate of hourly compensation minus the rate of productivity. In the third quarter of 2026, hourly compensation rose at a 2.8% annual rate and productivity at 4.9%, so unit labor costs fell at a 2.0% rate.",
+      "Where does productivity come from? Economists split it into three sources. Capital deepening: workers get more and better equipment, software and computing power to work with. Labor composition: the workforce becomes more skilled or experienced. And everything else, called total factor productivity, which captures better ideas, processes and organization: the assembly line, containerized shipping, the internet, and possibly AI. Measured productivity also moves with the business cycle. When demand jumps, companies squeeze more out of existing staff before they hire, so productivity spikes; in a downturn, the least productive jobs go first, so average output per hour can rise even as the economy hurts. That is why one quarter means little. The BLS reports quarterly figures at annual rates, revises them as GDP and hours data improve (Q3 2026 went from 3.6% to 4.9% in a month), and also publishes year-over-year growth (2.4%) and the average over the whole business cycle (2.3% a year since late 2019, against 1.5% in the previous cycle). Small differences in the trend matter enormously: the gap between 1.5% and 2.3% a year means output per hour doubles in about 30 years instead of about 46.",
+      "Why does this matter so much? Over the long run, productivity is the only source of rising living standards: an economy can pay people more in real terms only if each hour of work produces more. If pay rises faster than productivity, unit labor costs climb and companies either raise prices (inflation) or accept thinner margins. If productivity rises faster than pay, the gap goes to profits, lower prices or both. That is why the Fed watches unit labor costs closely: a 1.8% yearly rise in labor cost per unit tells it that wages are not the main source of today's inflation. It also explains a puzzle of 2026: the economy grew fast while hiring stalled, because output rose without more hours. Who captures the gain is a separate question. In Q3 2026 the labor share, the slice of output paid to workers, fell to 52.7%, the lowest since 1947, while real hourly pay rose only 0.7% in a year and unit profits at nonfinancial companies rose 18.7%. For investors, sustained productivity growth supports higher profits and stock values without forcing interest rates up. For a business owner, revenue per employee and output per hour are the internal versions of this number: the firms that raise them can pay better and still hold prices.",
+      "Read productivity as a trend, not a headline. One strong quarter, especially one that comes with flat hours, can be a cyclical burst rather than a new era; look at the four-quarter and business-cycle averages and wait for several quarters before concluding that AI or anything else has changed the trend. Always pair productivity with unit labor costs and the labor share: fast productivity with falling labor costs is good news for inflation and profits, but if workers' share keeps shrinking, consumer spending and politics may push back. In your own work or business, the same logic holds: a raise that outpaces what you produce per hour is fragile, and one backed by higher output per hour is durable.",
+      [
+        "Is this productivity jump confirmed by the four-quarter and business-cycle averages, or is it one strong quarter?",
+        "Are unit labor costs rising faster or slower than prices, and what does that say about where inflation is coming from?",
+        "Who is capturing the gains: workers through real pay, customers through lower prices, or shareholders through profits?",
+        "In my own business, what is revenue or output per hour, and is it rising faster than what I pay per hour?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "US Bureau of Labor Statistics, Productivity and Costs, Third Quarter 2026, Revised, Dec 8, 2026",
+        "url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm"
+      },
+      {
+        "name": "Reuters via KELO, US third-quarter worker productivity revised sharply higher, Dec 8, 2026",
+        "url": "https://kelo.com/2026/12/08/us-third-quarter-worker-productivity-revised-sharply-higher/"
+      },
+      {
+        "name": "US Bureau of Labor Statistics, Productivity home page",
+        "url": "https://www.bls.gov/productivity/"
+      }
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "assets": [
     {
       "id": "gold",
@@ -36,12 +36,16 @@
         "code": "XAG"
       },
       "context": {
-        "value": "near $46/oz",
-        "label": "Silver, Dec 3, 2026",
-        "detail": "Silver rose toward $46 on Dec 3 after a 12% drop in November, helped by weak private hiring, while markets priced about a 91% chance of a Fed rate rise in December and a strong dollar capped gains.",
+        "value": "$45.14/oz",
+        "label": "Silver, Dec 7, 2026 (8:15 a.m. ET)",
+        "detail": "Silver fell $1.57, or 3.4%, in a day to $45.14 and was down about 13% in a month and 22% from a year earlier, as expectations of higher interest rates from the Fed and other central banks raise the cost of holding a metal that pays no income.",
         "sources": [
           {
-            "name": "Trading Economics, Silver news, Dec 3, 2026",
+            "name": "Fortune, Current price of silver, Dec 7, 2026",
+            "url": "https://fortune.com/article/current-price-of-silver-12-7-2026/"
+          },
+          {
+            "name": "Trading Economics, Silver near September 2025 lows, Dec 1, 2026",
             "url": "https://tradingeconomics.com/commodity/silver/news/606034"
           }
         ]
@@ -242,13 +246,17 @@
       "unit": "Index points",
       "what": "500 large US companies weighted by size. The benchmark most US investors measure themselves against.",
       "context": {
-        "value": "7,222.54",
-        "label": "S&P 500 close, Dec 7, 2026",
-        "detail": "The index fell 1.02% on Dec 7, the first day of 23-hour exchange trading, as markets fully priced a quarter-point Fed rate hike on Dec 9 and the VIX fear gauge rose about 7.5% to 23.29. Tesla fell more than 10% after it ended merger talks with SpaceX.",
+        "value": "7,257.08",
+        "label": "S&P 500 close, Dec 8, 2026",
+        "detail": "The S&P 500 rose 0.48% as technology shares rebounded, while futures priced roughly a 95% chance that the Fed raises rates a quarter point to 4.00-4.25% on Dec 9 and the 10-year Treasury yield held near 5%.",
         "sources": [
           {
-            "name": "Vista Partners, Daily market summary for Monday, Dec 7, 2026",
-            "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+            "name": "Vista Partners, Daily market summary for Tuesday, Dec 8, 2026",
+            "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+          },
+          {
+            "name": "The Motley Fool, Stock market today, Dec 8, 2026",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
           }
         ]
       }
@@ -261,13 +269,17 @@
       "unit": "Index points",
       "what": "Heavy in technology and AI companies, so it moves more than the S&P 500.",
       "context": {
-        "value": "23,826.04",
-        "label": "Nasdaq Composite close, Dec 7, 2026",
-        "detail": "The Nasdaq fell 1.49% on Dec 7, after a 2.4% drop on Dec 4, as tech stocks kept sliding ahead of the Fed's Dec 9 decision and Nvidia's delayed quarterly report, which it expects to file by Dec 9.",
+        "value": "24,026.11",
+        "label": "Nasdaq Composite close, Dec 8, 2026",
+        "detail": "The Nasdaq rose 0.84% as Microsoft gained about 4% and cybersecurity stocks rallied, with investors waiting for the Fed's expected rate rise on Dec 9.",
         "sources": [
           {
-            "name": "Vista Partners, Daily market summary for Monday, Dec 7, 2026",
-            "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+            "name": "Vista Partners, Daily market summary for Tuesday, Dec 8, 2026",
+            "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+          },
+          {
+            "name": "The Motley Fool, Stock market today, Dec 8, 2026",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
           }
         ]
       }
@@ -280,13 +292,13 @@
       "unit": "Index points",
       "what": "Europe's best-known index of 40 large German companies, many of them exporters and industrial firms.",
       "context": {
-        "value": "25,917.05",
-        "label": "Germany's DAX close, Dec 4, 2026",
-        "detail": "The DAX rose 0.40% as unexpected US job losses eased worries about higher interest rates, while doubts about AI profits after the OpenAI revenue report held back technology shares.",
+        "value": "25,799.36",
+        "label": "Germany's DAX close, Dec 7, 2026",
+        "detail": "The DAX fell 0.45% after failing to break 26,000 the previous Friday, as worries about the AI boom and uncertainty around Nvidia weighed on investors ahead of the Fed's Dec 9 rate decision.",
         "sources": [
           {
-            "name": "ad-hoc-news.de, DAX closes 0.40% higher at 25,917.05 as rates ease, Dec 4, 2026",
-            "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-closes-0-40-higher-at-25-917-05-as-rates-ease/70642040"
+            "name": "Deutsche Börse / dpa-AFX, Aktien Frankfurt Schluss: Dax kann starken Lauf nicht fortsetzen, Dec 7, 2026",
+            "url": "https://live.deutsche-boerse.com/nachrichten/Aktien-Frankfurt-Schluss-Dax-kann-starken-Lauf-nicht-fortsetzen-7a0c5ad4-9081-44e2-8467-1021af8a4707"
           }
         ]
       }
@@ -318,13 +330,13 @@
       "unit": "Index points",
       "what": "30 large companies on the Bombay Stock Exchange, a gauge of India's fast-growing economy.",
       "context": {
-        "value": "83,796.94",
-        "label": "BSE Sensex close, Dec 4, 2026 (Nifty 50: 25,698.90)",
-        "detail": "The Sensex rose 0.52%, ending a three-day losing streak, after the Reserve Bank of India raised its repo rate by half a point to 6%, its second hike in a row. Banks and IT stocks led, while property and auto shares fell.",
+        "value": "84,478",
+        "label": "BSE Sensex close, Dec 7, 2026 (Nifty 50: 25,921)",
+        "detail": "The Sensex rose 681 points, nearly 1%, led by IT stocks such as Tech Mahindra, HCLTech, TCS and Infosys as investors rotated away from Asia's AI chip trade, and the rupee strengthened to 92.72 per dollar after softer US data.",
         "sources": [
           {
-            "name": "Upstox, Market wrap Dec 4: Sensex rises 430 pts, Nifty 50 near 25,700 as bank stocks rally, Dec 4, 2026",
-            "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"
+            "name": "Business Today, Closing bell: Sensex rises 681 pts, Nifty closes above 25,900, Dec 7, 2026",
+            "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07"
           }
         ]
       }
@@ -337,17 +349,17 @@
       "unit": "Index points",
       "what": "Korea's main index, dominated by chipmakers such as Samsung and SK Hynix, so it swings with the AI chip cycle.",
       "context": {
-        "value": "5,241.55",
-        "label": "KOSPI close, Dec 4, 2026",
-        "detail": "The Kospi fell 5.01% on Dec 4, ending a six-session winning streak, after a report that OpenAI missed its revenue target revived doubts about AI data-center spending. Samsung fell 6.07% and SK hynix 6.28%, and foreign investors sold a net 957.9 billion won, though the index still rose 6.6% for the week.",
+        "value": "5,223.94",
+        "label": "KOSPI close, Dec 7, 2026",
+        "detail": "The Kospi opened 1.9% higher but closed down 0.34% as uncertainty around Nvidia pulled Samsung Electronics down 1.75% and SK hynix 1.52%, and foreign investors sold a net 589.1 billion won ahead of the Fed decision.",
         "sources": [
           {
-            "name": "Korea JoongAng Daily, Kospi tumbles 5% to end six-day winning streak, Dec 4, 2026",
-            "url": "https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200"
+            "name": "Herald Business, KOSPI closes at 5,223.94, Dec 7, 2026",
+            "url": "https://mbiz.heraldcorp.com/article/10961620"
           },
           {
-            "name": "The Edge Malaysia (Reuters), Asian markets, Dec 4, 2026",
-            "url": "https://theedgemalaysia.com/node/828482"
+            "name": "Korea Times (Yonhap), Seoul stocks trim earlier gains, Dec 7, 2026",
+            "url": "https://www.koreatimes.co.kr/economy/20261207/seoul-stocks-trim-earlier-gains-late-monday-morning"
           }
         ]
       }

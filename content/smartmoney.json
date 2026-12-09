@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -449,6 +449,20 @@
     }
   ],
   "insiders": [
+    {
+      "company": "Maui Land & Pineapple",
+      "ticker": "MLP",
+      "who": "Stephen M. Case, director and 10% owner",
+      "what": "Bought 4,000 shares at about $14.34-$14.40 on Dec 4 and Dec 7, about $57,000",
+      "date": "2026-12-07",
+      "detail": "He bought 2,000 shares on each day through his revocable trust, which now holds 12,004,334 shares, and he holds 72,487 more directly.",
+      "sources": [
+        {
+          "name": "SEC Form 4, Maui Land & Pineapple, Stephen M. Case, filed Dec 8, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000063330/000109458126000014/form4-12082026_041202.xml"
+        }
+      ]
+    },
     {
       "company": "Customers Bancorp",
       "ticker": "CUBI",

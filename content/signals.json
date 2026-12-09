@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-09-productivity-jumps-4-9-percent",
+    "date": "2026-12-09",
+    "kind": "Signal",
+    "m": "economy",
+    "title": "US workers produce 4.9% more per hour, the fastest since 2020",
+    "stat": "4.9%",
+    "statLabel": "US nonfarm business labor productivity, Q3 2026, annualized rate (revised; BLS, Dec 8, 2026)",
+    "body": "The Bureau of Labor Statistics revised third-quarter productivity growth up to a 4.9% annual rate from 3.6%, the fastest since 2020. Output grew 4.9% while hours worked did not grow at all, which is how an economy can expand quickly while hiring barely moves: payrolls averaged 63,000 a month in the quarter and fell by 6,000 in November. Unit labor costs, what businesses pay in wages and benefits for each unit they produce, fell at a 2.0% rate and rose only 1.8% over the year. Workers' share of the income produced fell to 52.7%, the lowest since records began in 1947, while unit profits at nonfinancial companies rose 18.7% from a year earlier.",
+    "why": "Productivity is the only lasting way for pay to rise faster than prices, and lower labor costs per unit mean wages are not what is pushing inflation, which is still well above 2% and has the Fed expected to raise rates again on Dec 9. So far the gains are flowing mostly to company profits rather than paychecks: real hourly pay rose just 0.7% in a year. If you run a business, output per hour is the number to track, because it decides whether you can pay more without raising prices.",
+    "lessons": [
+      "productivity",
+      "breakevenjobs",
+      "realrates"
+    ],
+    "sources": [
+      {
+        "name": "US Bureau of Labor Statistics, Productivity and Costs, Third Quarter 2026, Revised, Dec 8, 2026",
+        "url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm"
+      },
+      {
+        "name": "Reuters via KELO, US third-quarter worker productivity revised sharply higher, Dec 8, 2026",
+        "url": "https://kelo.com/2026/12/08/us-third-quarter-worker-productivity-revised-sharply-higher/"
+      },
+      {
+        "name": "IndexBox, US labor productivity jumps 4.9% in Q3 2026, strongest since 2020, Dec 2026",
+        "url": "https://www.indexbox.io/blog/us-labor-productivity-surges-49-in-q3-2026-highest-since-2020/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-08-us-stocks-trade-23-hours",
     "date": "2026-12-08",
     "kind": "Signal",

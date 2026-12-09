@@ -2866,5 +2866,87 @@
         "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/embraer-embj-q3-2026-earnings-call-transcript/"
       }
     ]
+  },
+  {
+    "ticker": "AVAV",
+    "name": "AeroVironment",
+    "country": "United States",
+    "sector": "Industrials",
+    "theme": "Military drones, loitering munitions, laser counter-drone systems and space technology",
+    "what": "AeroVironment, based in Arlington, Virginia, makes small military drones and Switchblade loitering munitions and, since buying BlueHalo, also sells LOCUST laser counter-drone weapons, space systems and cyber tools, mostly to the US government and allies.",
+    "past": {
+      "label": "Revenue, fiscal Q2 2026 (Aug-Oct 2025)",
+      "value": "$472.5 M",
+      "detail": "In the quarter ended Nov 1, 2025, AeroVironment had revenue of $472.5 million and a GAAP net loss of $17.1 million ($0.34 a share), with adjusted EBITDA of $45.0 million."
+    },
+    "current": {
+      "label": "Revenue, fiscal Q2 2027 (Aug-Oct 2026)",
+      "value": "$549.5 M",
+      "growth": 16,
+      "detail": "Revenue rose 16% to a second-quarter record $549.5 million. Autonomous Systems grew about 31% to $395.2 million, while Space, Cyber and Directed Energy fell to $154.2 million but returned to positive adjusted EBITDA. Gross margin widened to 27% of revenue from 22%, GAAP net income was $12.8 million ($0.25 a share) against a loss a year earlier, adjusted EBITDA rose to $80.4 million from $45.0 million, and non-GAAP EPS doubled to $0.89. Bookings were $1.2 billion, a book-to-bill of 2.2."
+    },
+    "future": {
+      "label": "Funded backlog and fiscal 2027 guidance",
+      "value": "$2.0 B funded backlog",
+      "detail": "Funded backlog reached a record $2.0 billion on Oct 31, 2026, up 80% from a year earlier and from $1.2 billion in April. On Dec 8 the company raised fiscal 2027 (year to April 30, 2027) guidance to revenue of $2.175-2.275 billion (from $2.125-2.225 billion), adjusted EBITDA of $315-335 million (from $305-325 million), GAAP EPS of $0.75-1.07 (from $0.21-0.53) and non-GAAP EPS of $3.50-3.82 (from $3.02-3.34)."
+    },
+    "drivers": [
+      "Military demand for drones, loitering munitions and counter-drone defenses",
+      "LOCUST laser systems, including a $405 million international order in November 2026",
+      "Space and directed-energy contracts from the US Air Force",
+      "Higher margins as Autonomous Systems scales"
+    ],
+    "risks": [
+      "Relies on US government budgets, with continuing resolutions and a possible shutdown able to delay orders",
+      "Large amortization from the BlueHalo deal still cuts GAAP earnings by about $0.67 a share a quarter",
+      "Cash fell to $220.3 million from $377.3 million in six months, and it carries about $734 million of debt",
+      "Must expand factories and supply chains fast enough to deliver the backlog",
+      "Pending class actions and export-control limits on foreign sales"
+    ],
+    "watch": [
+      "Whether second-half revenue lands within the raised guidance",
+      "Funded backlog and book-to-bill in the next quarter",
+      "LOCUST production ramp and further international orders",
+      "Cash flow and debt as it builds capacity"
+    ],
+    "why": "AeroVironment's orders are arriving far faster than it can ship: bookings of $1.2 billion in one quarter were more than twice revenue, and funded backlog rose 80% to $2.0 billion. Drone and munitions sales grew about 31%, the BlueHalo space and laser unit turned profitable on an adjusted basis, and the company swung to a GAAP profit and raised guidance on every measure. The risks are heavy reliance on US government budgets, falling cash, and the need to build capacity quickly.",
+    "expect": {
+      "company": [
+        "Fiscal 2027 revenue of $2.175-2.275 billion, raised from $2.125-2.225 billion (Dec 8, 2026)",
+        "Fiscal 2027 adjusted EBITDA of $315-335 million and non-GAAP EPS of $3.50-3.82, both raised (Dec 8, 2026)",
+        "Fiscal 2027 net income of $38-54 million, up from $10-27 million (Dec 8, 2026)"
+      ],
+      "analysts": [
+        "Non-GAAP EPS of $0.89 beat analyst estimates by $0.47, and shares rose about 16% before the open on Dec 9 (MyAllies, Dec 9, 2026)"
+      ]
+    },
+    "scenarios": {
+      "bull": "Defense budgets keep favoring drones and counter-drone lasers, LOCUST wins more allied orders, capacity grows on time and the backlog turns into profitable revenue.",
+      "base": "Revenue lands within the raised guidance, the backlog converts over several years, and margins improve gradually as amortization falls.",
+      "bear": "A shutdown or budget fight delays awards, production bottlenecks slow deliveries, and cash keeps falling while the company carries its acquisition debt."
+    },
+    "updated": "2026-12-09",
+    "radar": {
+      "added": "2026-12-09",
+      "why": "AeroVironment booked $1.2 billion of orders in the quarter to Oct 31, 2026, 2.2 times its revenue, lifting funded backlog 80% to a record $2.0 billion, and on Dec 8 it raised its fiscal 2027 revenue, EBITDA and EPS guidance."
+    },
+    "sources": [
+      {
+        "name": "AeroVironment, Fiscal 2027 second-quarter results (Exhibit 99.1, Form 8-K, SEC), Dec 8, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-ex99d1.htm"
+      },
+      {
+        "name": "StockTitan, AeroVironment fiscal 2027 second-quarter results, Dec 8, 2026",
+        "url": "https://www.stocktitan.net/news/AVAV/aero-vironment-announces-fiscal-2027-second-quarter-kknp7motwgxs.html"
+      },
+      {
+        "name": "AeroVironment, Fiscal 2027 first-quarter results (Business Wire via Morningstar), Sept 9, 2026",
+        "url": "https://www.morningstar.com/news/business-wire/20260910537472/aerovironment-announces-fiscal-2027-first-quarter-results"
+      },
+      {
+        "name": "MyAllies News, AeroVironment shares surge after strong Q2 earnings and record backlog, Dec 9, 2026",
+        "url": "https://news.apps.myallies.com/article/646229/aerovironment-shares-surge-following-strong-q2-earnings-and-record-backlog"
+      }
+    ]
   }
 ]
