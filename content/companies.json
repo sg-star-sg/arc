@@ -2948,5 +2948,81 @@
         "url": "https://news.apps.myallies.com/article/646229/aerovironment-shares-surge-following-strong-q2-earnings-and-record-backlog"
       }
     ]
+  },
+  {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "country": "United States",
+    "sector": "Technology",
+    "theme": "Custom AI chips, data center networking and infrastructure software",
+    "what": "Broadcom, based in Palo Alto, California, designs custom AI accelerator chips and networking chips for the largest cloud and AI companies and sells infrastructure software, including VMware.",
+    "past": {
+      "label": "Revenue, fiscal Q4 2025 (Aug-Oct 2025)",
+      "value": "$18.0 B",
+      "detail": "In the quarter ended Nov 2, 2025, Broadcom had revenue of $18.0 billion, with $11.1 billion from semiconductor solutions and $6.9 billion from infrastructure software, and GAAP net income of $8.5 billion. Fiscal 2025 revenue was $63.9 billion."
+    },
+    "current": {
+      "label": "Revenue, fiscal Q4 2026 (Aug-Oct 2026)",
+      "value": "$35.4 B",
+      "growth": 97,
+      "detail": "Revenue rose 97% to $35.4 billion. AI semiconductor revenue was $22.3 billion, up 245% from a year earlier, lifting semiconductor solutions 140% to $26.5 billion, while infrastructure software grew 28% to $8.9 billion. GAAP net income rose 85% to $15.7 billion and free cash flow was $13.3 billion, 38% of revenue. For fiscal 2026, revenue rose 67% to $106.5 billion and free cash flow 68% to $45.3 billion."
+    },
+    "future": {
+      "label": "Guidance for fiscal Q1 2027 (quarter to Jan 31, 2027)",
+      "value": "$38.7 B revenue",
+      "detail": "Broadcom expects revenue of about $38.7 billion, up 100% from a year earlier, including AI semiconductor revenue of $26.0 billion, with non-GAAP operating income of about 66% of revenue. It raised the quarterly dividend 11% to $0.72 a share and authorized up to $20 billion of share buybacks through Dec 31, 2027."
+    },
+    "drivers": [
+      "Custom AI accelerators (XPUs) designed for a few hyperscale customers",
+      "Ethernet networking chips that link AI clusters",
+      "VMware subscriptions lifting software revenue",
+      "Very high margins turning revenue into cash"
+    ],
+    "risks": [
+      "AI revenue depends on a small number of very large customers whose spending plans can change",
+      "AI demand is under scrutiny after reports of stalled AI company sales and paused data center projects",
+      "Export controls and US-China tensions",
+      "About $57 billion of long-term debt, mostly from the VMware deal",
+      "Customers pushing VMware price increases back or moving away"
+    ],
+    "watch": [
+      "Whether Q1 fiscal 2027 AI revenue reaches $26.0 billion",
+      "Concentration: how many customers drive AI revenue",
+      "Software growth as VMware price increases mature",
+      "Debt reduction and the pace of buybacks"
+    ],
+    "why": "Broadcom's AI chip sales more than tripled in a year to $22.3 billion a quarter, and the company expects them to reach $26.0 billion next quarter, with total revenue doubling. Because it designs chips rather than building factories, almost all of that growth turns into cash: $45.3 billion of free cash flow in fiscal 2026. The main risk is that the growth rests on a handful of AI customers at a time when investors are questioning how much they can keep spending.",
+    "expect": {
+      "company": [
+        "Fiscal Q1 2027 revenue of about $38.7 billion, up 100% year over year (Dec 9, 2026)",
+        "Fiscal Q1 2027 AI semiconductor revenue of $26.0 billion (Dec 9, 2026)",
+        "Non-GAAP operating income of about 66% of revenue in fiscal Q1 2027 (Dec 9, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "Cloud and AI customers keep expanding custom-chip programs, new customers ramp, networking sales grow with cluster sizes and software keeps growing, so revenue keeps doubling while cash pays down debt.",
+      "base": "AI revenue keeps growing but more slowly as comparisons get harder, software grows at a steady pace, and Broadcom returns cash through dividends and buybacks.",
+      "bear": "One or two large customers cut or delay AI spending, or bring chip design in-house, and export rules tighten, leaving revenue growth to stall against high expectations."
+    },
+    "updated": "2026-12-10",
+    "radar": {
+      "added": "2026-12-10",
+      "why": "Broadcom reported on Dec 9, 2026 that AI semiconductor revenue rose 245% in a year to $22.3 billion in its fiscal fourth quarter, and it guided to $26.0 billion of AI revenue and 100% total revenue growth next quarter."
+    },
+    "sources": [
+      {
+        "name": "Broadcom, Fourth quarter and fiscal year 2026 results (Exhibit 99.1, Form 8-K, SEC), Dec 9, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+      },
+      {
+        "name": "Saxo Bank, Market Quick Take: FOMC makes few waves, US CPI on tap, Dec 10, 2026",
+        "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
+      },
+      {
+        "name": "Tickmill, Daily market outlook, Dec 10, 2026",
+        "url": "https://www.tickmill.com/blog/daily-market-outlook-december-10-2026"
+      }
+    ]
   }
 ]

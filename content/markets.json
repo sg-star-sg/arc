@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "assets": [
     {
       "id": "gold",
@@ -13,13 +13,17 @@
         "code": "XAU"
       },
       "context": {
-        "value": "$3,803.70/oz",
-        "label": "Gold futures close, Dec 7, 2026",
-        "detail": "Gold rose 0.54% on Dec 7 as stocks fell and fear rose, even with a Fed rate hike fully priced for Dec 9.",
+        "value": "about $3,775/oz",
+        "label": "Gold, Dec 10, 2026 (European morning)",
+        "detail": "Gold fell nearly $100 to $3,720 after the Fed's hawkish hike, rebounded to $3,850, then traded 1.5% lower at about $3,775 on Dec 10, as higher expected interest rates raise the cost of holding a metal that pays no income.",
         "sources": [
           {
-            "name": "Vista Partners, Daily market summary for Monday, Dec 7, 2026",
-            "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+            "name": "Saxo Bank, Market Quick Take: FOMC makes few waves, US CPI on tap, Dec 10, 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
+          },
+          {
+            "name": "Tickmill, Daily market outlook, Dec 10, 2026",
+            "url": "https://www.tickmill.com/blog/daily-market-outlook-december-10-2026"
           }
         ]
       }
@@ -105,17 +109,21 @@
       "unit": "US$ per barrel (futures)",
       "what": "The global oil benchmark. Moves with supply decisions by OPEC+, conflict in the Gulf, and demand from China and the US.",
       "context": {
-        "value": "about $93/bbl",
-        "label": "Brent crude, Dec 7, 2026 (early European trading)",
-        "detail": "Brent rose 1.4% to about $93 on Dec 7 on Middle East hostilities, after falling 1.4% to $91.6 on Dec 4 as US oil inventories rose. London gasoil has fallen 30% over six weeks.",
+        "value": "about $89.50/bbl",
+        "label": "Brent crude, Dec 10, 2026 (European morning)",
+        "detail": "Brent held near $90 for a fourth day as larger-than-expected US crude and fuel inventory builds offset tanker attacks and disruption around the Strait of Hormuz.",
         "sources": [
           {
-            "name": "Saxo Bank, Market Quick Take: Markets begin week on the defensive, Dec 7, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
+            "name": "Saxo Bank, Market Quick Take: FOMC makes few waves, US CPI on tap, Dec 10, 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
           },
           {
-            "name": "CaixaBank Research, Financial Markets Daily Report, Dec 7, 2026",
-            "url": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/07-december-2026"
+            "name": "Tickmill, Daily market outlook, Dec 10, 2026",
+            "url": "https://www.tickmill.com/blog/daily-market-outlook-december-10-2026"
+          },
+          {
+            "name": "CaixaBank Research, Financial Markets Daily Report, Dec 10, 2026",
+            "url": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/10-december-2026"
           }
         ]
       }
@@ -147,17 +155,17 @@
       "unit": "Yield, %",
       "what": "The interest rate the US government pays to borrow for ten years. It sets the tone for mortgage rates and for how much investors pay for stocks.",
       "context": {
-        "value": "5.00%",
-        "label": "US 10-year Treasury yield, Dec 7, 2026",
-        "detail": "The 10-year yield held at 5.00% on Dec 7 as markets fully priced a quarter-point Fed hike on Dec 9 that would take the policy range to 4.00-4.25%; November CPI follows on Dec 10.",
+        "value": "about 4.94%",
+        "label": "US 10-year Treasury yield, Dec 10, 2026 (early trading)",
+        "detail": "The 10-year yield eased about 4 basis points after the Fed raised rates to 4.00-4.25%, while the 2-year sat just below 4.79%, leaving the gap between them at 16 basis points, the narrowest since late 2024. November CPI was due at 8:30 a.m. ET on Dec 10.",
         "sources": [
           {
-            "name": "Vista Partners, Daily market summary for Monday, Dec 7, 2026",
-            "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+            "name": "Saxo Bank, Market Quick Take: FOMC makes few waves, US CPI on tap, Dec 10, 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
           },
           {
-            "name": "Trading Economics, Week ahead, Dec 4, 2026",
-            "url": "https://tradingeconomics.com/articles/12042026175734.htm"
+            "name": "Tickmill, Daily market outlook, Dec 10, 2026",
+            "url": "https://www.tickmill.com/blog/daily-market-outlook-december-10-2026"
           }
         ]
       }
@@ -246,17 +254,17 @@
       "unit": "Index points",
       "what": "500 large US companies weighted by size. The benchmark most US investors measure themselves against.",
       "context": {
-        "value": "7,257.08",
-        "label": "S&P 500 close, Dec 8, 2026",
-        "detail": "The S&P 500 rose 0.48% as technology shares rebounded, while futures priced roughly a 95% chance that the Fed raises rates a quarter point to 4.00-4.25% on Dec 9 and the 10-year Treasury yield held near 5%.",
+        "value": "about 7,258",
+        "label": "S&P 500 close, Dec 9, 2026",
+        "detail": "The S&P 500 finished essentially flat after the Fed's unanimous quarter-point hike and a median projection of about two more hikes in 2027; futures fell about 0.5% overnight as Adobe dropped on weak guidance.",
         "sources": [
           {
-            "name": "Vista Partners, Daily market summary for Tuesday, Dec 8, 2026",
-            "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+            "name": "Tickmill, Daily market outlook, Dec 10, 2026",
+            "url": "https://www.tickmill.com/blog/daily-market-outlook-december-10-2026"
           },
           {
-            "name": "The Motley Fool, Stock market today, Dec 8, 2026",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
+            "name": "Saxo Bank, Market Quick Take: FOMC makes few waves, US CPI on tap, Dec 10, 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
           }
         ]
       }
@@ -376,17 +384,13 @@
         "code": "bitcoin"
       },
       "context": {
-        "value": "about $47,600",
-        "label": "Bitcoin, Dec 7, 2026 (late US trading)",
-        "detail": "Bitcoin was up 2.44% at about $47,626 late on Dec 7, after falling below $51,000 the week before on encryption fears. US spot bitcoin ETFs lost about $1.4 billion over Dec 1-4.",
+        "value": "about $48,900",
+        "label": "Bitcoin, Dec 10, 2026 (about 05:00 CET)",
+        "detail": "Bitcoin briefly passed $50,000 on a short squeeze as quantum-computing fears eased, then slid about 3% after the Fed's hawkish hike; sentiment gauges remain at 'extreme fear'.",
         "sources": [
           {
-            "name": "Vista Partners, Daily market summary for Monday, Dec 7, 2026",
-            "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
-          },
-          {
-            "name": "TFTC, Bitcoin ETF flows, December 2026 (data through Dec 4)",
-            "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+            "name": "Saxo Bank, Market Quick Take: FOMC makes few waves, US CPI on tap, Dec 10, 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
           }
         ]
       }

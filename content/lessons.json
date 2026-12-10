@@ -2151,5 +2151,42 @@
         "url": "https://www.bls.gov/productivity/"
       }
     ]
+  },
+  {
+    "id": "primerate",
+    "m": "wealth",
+    "mod": "Credit",
+    "title": "The prime rate: how a Fed decision reaches your credit card, home equity line and business loan",
+    "added": "2026-12-10",
+    "layers": [
+      "The Fed does not lend to you. It sets a target range for the federal funds rate, the overnight rate at which banks lend reserves to each other, now 4.00-4.25% after the Dec 9, 2026 hike. The bridge from that rate to your own borrowing is the prime rate: the rate banks publish as the base for many consumer and business loans. By long convention, US banks set prime 3 percentage points above the top of the Fed's range. With the top at 4.25%, prime is 7.25%, and big banks moved to it effective Dec 10, the day after the decision. The Fed publishes the prevailing prime rate in its H.15 release. Prime rose from 6.75% to 7.00% after the September 2026 hike and now sits at 7.25%.",
+      "Most debt that 'floats' is written as prime plus a margin. A credit card might charge prime + 15 points: 22.00% when prime was 7.00%, 22.25% now. A home equity line of credit (HELOC) might be prime + 0.5 or prime + 1. Many small-business lines of credit are also quoted as prime plus a spread. The margin is set by your credit profile when you open the account and normally stays fixed; the index moves with the Fed. That is why rate changes reach these products so fast: the card agreement says the rate follows the index, so an index-linked increase does not need the 45 days' notice issuers must give for most other rate changes. Fixed-rate debt behaves differently. An existing fixed mortgage or car loan does not change at all, while new 30-year mortgages follow the 10-year Treasury yield, which reflects where investors think rates and inflation are headed over many years, not the Fed's overnight rate directly. That is how mortgage rates rose above 7% this autumn before the Fed's December move.",
+      "Why does the structure matter so much? Because the cost of a hike is small at the margin but the level is what hurts. Each quarter-point adds only about $15 a year on a $6,000 card balance. But the average card rate at commercial banks was 22.36% in August 2026, so that same balance costs more than $1,300 a year in interest. A $50,000 fully drawn HELOC costs about $125 more a year for each quarter-point. For a business, floating-rate debt means interest expense rises exactly when the Fed is trying to slow demand, squeezing margins from both sides. This is the transmission mechanism of monetary policy in practice: the Fed raises the cost of carrying a balance, households and firms borrow and spend less, and demand cools. It also explains why savers benefit at the same moment: money market funds and high-yield savings accounts reprice upward along with prime.",
+      "The lesson: know which of your debts float and what they float on. List each balance with its rate and index (prime, SOFR, fixed) and its margin. Variable debt at prime plus a large margin is the most expensive money most people ever borrow, and paying it down is a guaranteed, tax-free return equal to its rate, which no investment reliably matches. If you carry a HELOC or business line, ask your lender whether it can be converted to a fixed rate or refinanced, and stress-test the payment if prime rose another half point, which is what the Fed's own projections imply for 2027. And remember the asymmetry: when the Fed cuts, prime falls the next day, but your margin, set by your credit score, is what you control.",
+      [
+        "Which of my debts are variable, what index are they tied to, and what is my margin over it?",
+        "What would my monthly payments be if prime rose another 0.50 point?",
+        "Is paying down my highest-rate balance a better use of cash than investing it right now?",
+        "Could I move variable debt to a fixed rate or a lower-rate balance transfer, and what would it cost?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "PrimeRates.com, Prime rate heads to 7.25% as markets price a December 9 Fed hike, Dec 4, 2026",
+        "url": "https://primerates.com/prime-rate-7-25-percent-december-9-fed-hike-priced/"
+      },
+      {
+        "name": "Money Talks News, What another Fed hike would do to your card balance, Nov 10, 2026",
+        "url": "https://www.moneytalksnews.com/fed-chair-kevin-warsh-says-the-fed-will-deliver-price-stability-heres-what-another-hike-would-do-to-your-card-balance/"
+      },
+      {
+        "name": "StockTitan, Fed rate decision raises rates to 4% to 4.25% as payroll growth stalls, Dec 9, 2026",
+        "url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026"
+      },
+      {
+        "name": "Federal Reserve Bank of St. Louis (FRED), Bank prime loan rate changes, H.15",
+        "url": "https://fred.stlouisfed.org/series/PRIME"
+      }
+    ]
   }
 ]

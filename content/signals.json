@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026-12-10-fed-hikes-to-4-25",
+    "date": "2026-12-10",
+    "kind": "Signal",
+    "m": "economy",
+    "title": "The Fed raises rates again, and signals more hikes in 2027",
+    "stat": "4.00-4.25%",
+    "statLabel": "Federal funds target range after the Fed's Dec 9, 2026 decision (up from 3.75-4.00%)",
+    "body": "The Federal Reserve raised its benchmark rate a quarter point to 4.00-4.25% on Dec 9 in a unanimous 12-0 vote, its second hike this year after September's, which was the first increase since July 2023. The reason is inflation that will not come down: the Fed's preferred gauge, PCE inflation, was 3.8% in the year to October and 3.3% excluding food and energy, even as employers cut 6,000 jobs in November. Officials' median projection now puts the rate at 4.6% at the end of 2027, up from 4.1% in September, which implies about two more hikes. Banks raised the prime rate, the base for most credit cards and home equity lines, to 7.25% effective Dec 10, while the average 30-year mortgage rate was already 7.21%.",
+    "why": "A Fed hike reaches you fastest through variable-rate debt: credit cards and home equity lines tied to prime reprice within a billing cycle, with no advance notice required. On a $6,000 card balance each quarter-point adds about $15 a year, but at today's average card rate above 22% the same balance already costs more than $1,300 a year in interest, so paying it down beats almost any investment return. For savers, the same move keeps money market and high-yield savings rates high.",
+    "lessons": [
+      "primerate",
+      "fomcvote",
+      "realrates"
+    ],
+    "sources": [
+      {
+        "name": "Fox Business, December FOMC: Fed hikes interest rates amid stubborn inflation, Dec 9, 2026",
+        "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+      },
+      {
+        "name": "StockTitan, Fed rate decision raises rates to 4% to 4.25% as payroll growth stalls, Dec 9, 2026",
+        "url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026"
+      },
+      {
+        "name": "Yahoo Finance, Fed meeting live updates: Fed raises rates by 25 basis points for the second time this year, Dec 9, 2026",
+        "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html"
+      },
+      {
+        "name": "Money Talks News, What another Fed hike would do to your card balance, Nov 10, 2026",
+        "url": "https://www.moneytalksnews.com/fed-chair-kevin-warsh-says-the-fed-will-deliver-price-stability-heres-what-another-hike-would-do-to-your-card-balance/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-productivity-jumps-4-9-percent",
     "date": "2026-12-09",
     "kind": "Signal",
