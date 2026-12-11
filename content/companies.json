@@ -283,20 +283,20 @@
     "theme": "Steady compounders",
     "what": "Membership warehouse retailer that earns much of its profit from membership fees.",
     "past": {
-      "label": "Fiscal 2025 net sales",
-      "value": "$269.9B",
-      "detail": "Year to Aug 2025."
-    },
-    "current": {
       "label": "Fiscal 2026 net sales (year to Aug 2026)",
       "value": "$297.2B",
-      "growth": 10.1,
-      "detail": "Q4 comparable sales up 9.4%. 84.1 million paid members, 92.3% renewal in the US and Canada."
+      "detail": "Up 10.1% from $269.9B in fiscal 2025, with Q4 comparable sales up 9.4%."
+    },
+    "current": {
+      "label": "Net sales, Q1 fiscal 2027 (12 weeks to Nov 22, 2026)",
+      "value": "$74.4B",
+      "growth": 12.7,
+      "detail": "Net sales rose 12.7% to $74.36 billion. Comparable sales rose 11.0%, or 7.7% excluding gasoline prices and currency (US 8.3%). Digital sales grew 19.6%. Membership fees rose to $1.41 billion from $1.33 billion. Net income was $2.51 billion, or $5.66 a share, which included $0.47 of tax benefits and $0.26 from tariff refunds; excluding these in both years, EPS rose 13.6%."
     },
     "future": {
-      "label": "Membership fees, latest quarter",
-      "value": "$1.85B",
-      "detail": "Up 7.3%. Recurring, high-margin income that funds low prices."
+      "label": "Warehouse plan, fiscal 2027",
+      "value": "33 openings",
+      "detail": "Costco plans 33 openings in fiscal 2027, including 5 relocations, after opening 12 (3 relocations) in the first quarter to reach 951 warehouses, and targets 1,000 warehouses by the end of fiscal 2028. It expects capital spending of about $7.5 billion this year."
     },
     "drivers": [
       "Very loyal members",
@@ -306,15 +306,33 @@
     "risks": [
       "Stock usually trades at a high valuation",
       "Thin margins on goods",
-      "Consumer spending slowdowns"
+      "Consumer spending slowdowns",
+      "One-time tax and tariff-refund gains will not repeat, and the special dividend lowers interest income"
     ],
     "watch": [
-      "Renewal rate",
-      "Comparable sales growth",
-      "New warehouse openings"
+      "Comparable sales excluding gas and currency",
+      "Renewal rate and Executive member growth",
+      "Underlying earnings once tax benefits and tariff refunds fade",
+      "Pace of new warehouse openings toward 1,000"
     ],
-    "updated": "2026-11-12",
+    "updated": "2026-12-11",
     "sources": [
+      {
+        "name": "Costco press release via StockTitan, Q1 fiscal 2027 operating results, Dec 10, 2026",
+        "url": "https://www.stocktitan.net/news/COST/costco-wholesale-corporation-reports-first-quarter-fiscal-year-2027-4f3ih522jjab.html"
+      },
+      {
+        "name": "MarketBeat via Yahoo Finance, What Costco said on its Q1 earnings call, Dec 10, 2026",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-cost-said-q1-011246264.html"
+      },
+      {
+        "name": "Traders Agency, Costco Q1 FY2027: net income rises to $2.51 billion, Dec 11, 2026",
+        "url": "https://tradersagency.com/blog/costco-q1-fy2027-net-income-rises-to-dollar251-billion-as-tax-benefits-and-tariff-refunds-lift-eps-to-dollar566"
+      },
+      {
+        "name": "Saxo Bank, Asia Market Quick Take, Dec 11, 2026",
+        "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+      },
       {
         "name": "The Shelby Report, Oct 4, 2026",
         "url": "https://theshelbyreport.com/2026/10/04/costco-q4-comp-sales-up-9-4-fy26-net-sales-hit-297-2b/"
@@ -324,14 +342,16 @@
         "url": "https://www.trefis.com/articles/617929/what-are-costco-investors-betting-on/2026-10-08"
       }
     ],
-    "why": "Costco earns loyalty through low prices and makes much of its profit from membership fees, which 92% of US and Canadian members renew. Sales grew 10.1% in fiscal 2026, and its 3.0% net margin was the highest in ten years. Higher gas prices added about 3% to sales, a boost that may not last.",
+    "why": "Costco keeps winning shoppers: comparable sales excluding gas and currency rose 7.7% last quarter, digital sales grew almost 20%, and 92.4% of US and Canadian members renewed. Paid members reached 84.6 million, and the higher-fee Executive tier grew 9.6% to 43.5 million. Headline profit growth of 26% was flattered by one-time tax benefits and tariff refunds; underlying EPS growth was about 13.6%.",
     "expect": {
       "company": [
-        "Plans to open 33 warehouses in fiscal 2027, up from 28 in fiscal 2026"
+        "33 warehouse openings in fiscal 2027, including 5 relocations (Dec 10, 2026)",
+        "About 1,000 warehouses by the end of fiscal 2028 (Dec 10, 2026)",
+        "The $13.3 billion special dividend lowers interest income, cutting EPS by $0.18-$0.20 in Q2 and $0.31-$0.34 in Q4 (Dec 10, 2026)",
+        "Q2 expected to be the last quarter affected by tariff refunds, with a net negative effect (Dec 10, 2026)"
       ],
       "analysts": [
-        "Consensus expects sales growth of about 7.5% and profit growth of about 9.6% across fiscal 2027–2028",
-        "The stock trades at about 45 times last year's earnings, a high price for steady growth"
+        "Q1 EPS of $5.66 compared with consensus of about $4.96 (Saxo Bank, Dec 11, 2026)"
       ]
     },
     "scenarios": {
@@ -3022,6 +3042,87 @@
       {
         "name": "Tickmill, Daily market outlook, Dec 10, 2026",
         "url": "https://www.tickmill.com/blog/daily-market-outlook-december-10-2026"
+      }
+    ]
+  },
+  {
+    "ticker": "267260",
+    "yahoo": "267260.KS",
+    "name": "HD Hyundai Electric",
+    "country": "South Korea",
+    "sector": "Industrials",
+    "theme": "Power transformers and grid equipment for data centers and utilities",
+    "what": "HD Hyundai Electric, listed in Seoul, builds high-voltage power transformers, switchgear and distribution equipment, selling about three quarters of its output abroad, much of it to North American utilities.",
+    "past": {
+      "label": "Revenue, Q3 2025 (July-September)",
+      "value": "₩995.4 B",
+      "detail": "In the third quarter of 2025 revenue rose 26.2% to 995.4 billion won and operating profit rose 50.9% to 247.1 billion won, a 24.8% margin. Order backlog was $6.98 billion."
+    },
+    "current": {
+      "label": "Revenue, Q3 2026 (July-September)",
+      "value": "₩1.18 T",
+      "growth": 18.5,
+      "detail": "Revenue rose 18.5% to 1.18 trillion won and operating profit rose 15.1% to 284.5 billion won, a 24.1% margin. Net income slipped to 184.2 billion won from 191.1 billion won. New orders fell 19.1% to $980 million, which the company attributed to full production slots rather than weak demand. Exports were 75% of revenue in the first nine months."
+    },
+    "future": {
+      "label": "Order backlog, Sept 30, 2026",
+      "value": "$8.84 B",
+      "detail": "The backlog rose 26.6% from a year earlier, about 11.67 trillion won, or roughly 2.5 years of current revenue. The company targeted 1.3-1.4 trillion won of new orders in Q4, expected supply agreements with large technology companies from Q4 2026, and is investing about 198 billion won over 26 months in a second phase of its distribution transformer campus, which it expects to add about 250 billion won of annual sales."
+    },
+    "drivers": [
+      "Transformer shortages as US utilities connect data centers and replace aging grids",
+      "Long backlog that lets it choose higher-priced orders",
+      "Expanding capacity in Korea and Alabama",
+      "Supply deals with large technology companies"
+    ],
+    "risks": [
+      "New orders fell 19.1% in Q3, and margins slipped slightly from the prior quarter",
+      "NextEra Energy alone was 14.2% of revenue in the first nine months",
+      "Dependence on US data center and grid spending, which could slow if AI financing tightens",
+      "US tariffs and trade policy on imported electrical equipment",
+      "Korean stocks have been very volatile, with the Kospi down about 4% early on Dec 11, 2026"
+    ],
+    "watch": [
+      "Whether Q4 orders reach the 1.3-1.4 trillion won target",
+      "Operating margin holding above 24%",
+      "Signing of the expected technology-company supply agreements",
+      "Progress of new capacity in Korea and the US"
+    ],
+    "why": "Power, not chips, is becoming the bottleneck for AI data centers, and large transformers take years to build. HD Hyundai Electric's backlog grew 26.6% in a year to $8.84 billion while it earned a 24% operating margin, unusually high for heavy equipment, and the company says its production slots are full. The risk is concentration in North American grid and data center spending at a time when financing for AI projects is tightening.",
+    "expect": {
+      "company": [
+        "Q4 2026 new orders of 1.3-1.4 trillion won (Oct 27, 2026)",
+        "Supply agreements with major technology companies expected from Q4 2026 (Oct 27, 2026)",
+        "Second-phase distribution campus investment of about 198 billion won, adding about 250 billion won in annual sales (Oct 27, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "Grid and data center demand keeps transformers scarce, new capacity comes online on time, and technology-company contracts add a second large customer group.",
+      "base": "The backlog keeps revenue growing steadily while margins ease slightly as competitors add capacity.",
+      "bear": "AI data center projects are delayed for lack of financing, US utilities slow orders or tariffs rise, and the backlog shrinks as new orders keep falling."
+    },
+    "updated": "2026-12-11",
+    "radar": {
+      "added": "2026-12-11",
+      "why": "HD Hyundai Electric's order backlog rose 26.6% in a year to $8.84 billion by Sept. 30, 2026, and it earned a 24.1% operating margin on third-quarter revenue up 18.5%, as utilities and data centers compete for scarce high-voltage transformers."
+    },
+    "sources": [
+      {
+        "name": "Herald Business, HD Hyundai Electric Q3 sales reach 1.18 trillion won, up 18.5%, Oct 27, 2026",
+        "url": "https://biz.heraldcorp.com/article/10916437"
+      },
+      {
+        "name": "Quartr, HD Hyundai Electric Q3 2026 earnings summary, Nov 16, 2026",
+        "url": "https://quartr.com/events/hd-hyundai-electric-co-ltd-267260-q3-2026_FTH0Tvk9"
+      },
+      {
+        "name": "Korea JoongAng Daily, Power equipment makers post big Q3 earnings on AI boom, Oct 23, 2025",
+        "url": "https://www.koreajoongangdaily.com/business/power-equipment-makers-post-big-q3-earnings-on-ai-boom/12059177"
+      },
+      {
+        "name": "IC Markets, Global markets slide as Wall Street suffers sharp losses, Dec 11, 2026",
+        "url": "https://www.ic.com/blog/global-markets-slide-as-wall-street-suffers-sharp-losses-11th-december-2026-ic/"
       }
     ]
   }

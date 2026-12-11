@@ -2188,5 +2188,42 @@
         "url": "https://fred.stlouisfed.org/series/PRIME"
       }
     ]
+  },
+  {
+    "id": "vendorfinance",
+    "m": "wealth",
+    "mod": "Stocks",
+    "title": "Vendor financing: when a supplier pays for its own sales",
+    "added": "2026-12-11",
+    "layers": [
+      "Vendor financing is any arrangement in which a seller helps its customer pay for what the customer buys from it. The simple form is a loan or line of credit: the supplier lends the buyer the money and books the sale. Modern versions are less obvious. A supplier can buy shares in a customer, which then spends the cash on the supplier's products; it can guarantee the customer's bank loans; or it can promise to rent back capacity the customer builds with its equipment, so the customer can show lenders a guaranteed tenant. In each case some of the supplier's revenue depends on its own balance sheet rather than on the customer's independent demand. Nvidia's Dec 9, 2026 quarterly filing is a live example: it said it had committed $32 billion under cloud service agreements with partners as of Oct 25, and warned that those partners had seen planned capital raises delayed or changed.",
+      "Follow the money in a circular deal. Suppose a chipmaker invests $10 billion in a young cloud company. The cloud company uses that equity, plus loans that banks will only make because the chipmaker has agreed to rent back some of the computing power, to buy $15 billion of chips. The chipmaker reports $15 billion of revenue and high margins. Its investment sits on the balance sheet as an asset, and its rental promise appears only in the notes as a commitment. Nothing is wrong yet. The risk appears when the cloud company cannot find enough outside customers or raise its next round of debt. Then the chipmaker may have to pay for capacity it does not need, write down its stake, and see orders stop, all at once. In September 2025 Nvidia announced it would invest up to $100 billion in OpenAI in stages tied to deployment, and OpenAI's CFO said most of the money would go back to Nvidia. In December 2026 Nscale paused a West Virginia campus of more than $69 billion that supports a $45 billion Anthropic contract because full financing was not yet secured.",
+      "Why do suppliers do it? Because it works in a boom: it locks in customers, keeps rivals out and turns a cash-rich balance sheet into faster growth. Why is it dangerous? Because it hides how much demand is truly independent, and because it concentrates risk exactly where the supplier is already exposed. The telecom bubble is the classic case. Lucent committed $5.7 billion of credit to customers in 2000 and extended $2 billion to Winstar alone; Nortel's customer credit commitments were $4.1 billion at the end of 2000. When cash-poor carriers such as Winstar went bankrupt in 2001, the suppliers lost twice: their orders vanished and their loans went bad. Lucent took bad-debt provisions of about $2.2 billion in 2001 and $1.3 billion in 2002. The supplier looked like it was selling equipment; in part it was lending money to customers who could not otherwise afford it.",
+      "To evaluate a company that may be financing its own demand, read the footnotes on investments in customers, guarantees, purchase and lease commitments, and financing receivables, and compare their growth with revenue growth. Watch accounts receivable and days sales outstanding: when customers take longer to pay, the seller is lending to them whether it calls it that or not. Ask how much revenue comes from customers that depend on raising outside money, and what happens if credit markets tighten. Vendor financing is normal in many industries (car makers, aircraft makers and equipment sellers all run finance arms), so its presence is not a verdict. The test is whether the customers could buy without it, and whether the supplier could absorb losses if several of them failed together.",
+      [
+        "How much of this company's revenue comes from customers it has invested in, lent to or guaranteed?",
+        "Are commitments to rent back capacity growing faster than revenue?",
+        "Could the main customers pay for these purchases without the supplier's money or the supplier's guarantee?",
+        "What happened to receivables and days sales outstanding over the last four quarters?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Longbridge (Zhitong), Nvidia warns of financing risks for new cloud partners, Dec 10, 2026",
+        "url": "https://longbridge.com/en/news/308313744"
+      },
+      {
+        "name": "Beinsure, Nscale halts Anthropic data center as AI debt crisis hits Nvidia stock, Dec 10, 2026",
+        "url": "https://beinsure.com/news/nscale-halts-anthropic-data-center-as-ai-debt-crisis-hits-nvidia-stock/"
+      },
+      {
+        "name": "Tomasz Tunguz, Circular financing: does Nvidia's bet echo the telecom bubble?, Oct 3, 2025",
+        "url": "https://tomtunguz.com/nvidia_nortel_vendor_financing_comparison/"
+      },
+      {
+        "name": "eWeek, Vendor financing backfires, Apr 23, 2001",
+        "url": "https://www.eweek.com/news/vendor-financing-backfires/"
+      }
+    ]
   }
 ]

@@ -1,5 +1,43 @@
 [
   {
+    "id": "2026-12-11-ai-financing-selloff",
+    "date": "2026-12-11",
+    "kind": "Signal",
+    "m": "wealth",
+    "title": "Nvidia warns its AI partners may struggle to raise money",
+    "stat": "474 of 503",
+    "statLabel": "S&P 500 stocks that fell on Dec 10, 2026, when the index lost 2.9%",
+    "body": "In a delayed quarterly filing on Dec 9, Nvidia warned for the first time that its new cloud partners have experienced delays or changes in planned capital raises and that market conditions may further limit their access to capital. Those partners buy Nvidia chips, and Nvidia had committed $32 billion under agreements to rent computing power back from some of them as of Oct 25, so it could end up paying for capacity they cannot sell. The same day, Nscale paused construction of a West Virginia campus of more than $69 billion that supports a $45 billion computing deal with Anthropic, saying it still needed to secure financing. On Dec 10 Nvidia fell about 5.5%, the S&P 500 dropped 2.9% to 7,046.57 with about 95% of its members down, and the KBW bank index fell into a bear market, more than 21% below its August peak.",
+    "why": "When a supplier helps fund the customers that buy its products, its sales depend partly on those customers' ability to borrow, and that risk reaches anyone holding an index fund heavy in AI stocks. A day when 95% of stocks fall together shows how little diversification within US large caps protects you in a panic; bonds, cash and other regions are what cushion a portfolio. If you run a business, the lesson is the same in small: revenue that only exists because you lent the buyer the money is not yet real revenue.",
+    "lessons": [
+      "vendorfinance",
+      "custconc",
+      "concentration"
+    ],
+    "sources": [
+      {
+        "name": "Longbridge (Zhitong), Nvidia warns of financing risks for new cloud partners, Dec 10, 2026",
+        "url": "https://longbridge.com/en/news/308313744"
+      },
+      {
+        "name": "Beinsure, Nscale halts Anthropic data center as AI debt crisis hits Nvidia stock, Dec 10, 2026",
+        "url": "https://beinsure.com/news/nscale-halts-anthropic-data-center-as-ai-debt-crisis-hits-nvidia-stock/"
+      },
+      {
+        "name": "Reuters via WTAQ, Wall St futures slip as Nvidia warning, hawkish Fed sap sentiment, Dec 10, 2026",
+        "url": "https://wtaq.com/2026/12/10/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment/"
+      },
+      {
+        "name": "Saxo Bank, Market Quick Take: Nosedive in global risk sentiment continues, Dec 11, 2026",
+        "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026"
+      },
+      {
+        "name": "Saxo Bank, Asia Market Quick Take, Dec 11, 2026",
+        "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+      }
+    ]
+  },
+  {
     "id": "2026-12-10-fed-hikes-to-4-25",
     "date": "2026-12-10",
     "kind": "Signal",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "assets": [
     {
       "id": "gold",
@@ -13,17 +13,21 @@
         "code": "XAU"
       },
       "context": {
-        "value": "about $3,775/oz",
-        "label": "Gold, Dec 10, 2026 (European morning)",
-        "detail": "Gold fell nearly $100 to $3,720 after the Fed's hawkish hike, rebounded to $3,850, then traded 1.5% lower at about $3,775 on Dec 10, as higher expected interest rates raise the cost of holding a metal that pays no income.",
+        "value": "about $3,671/oz",
+        "label": "Gold, morning of Dec 11, 2026",
+        "detail": "Gold fell about 4% on Dec 10 to about $3,684, its biggest one-day drop since September, as the dollar jumped to a cycle high on haven demand, breaking gold's November uptrend.",
         "sources": [
           {
-            "name": "Saxo Bank, Market Quick Take: FOMC makes few waves, US CPI on tap, Dec 10, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
+            "name": "Saxo Bank, Asia Market Quick Take, Dec 11, 2026",
+            "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
           },
           {
-            "name": "Tickmill, Daily market outlook, Dec 10, 2026",
-            "url": "https://www.tickmill.com/blog/daily-market-outlook-december-10-2026"
+            "name": "IC Markets, Global markets slide as Wall Street suffers sharp losses, Dec 11, 2026",
+            "url": "https://www.ic.com/blog/global-markets-slide-as-wall-street-suffers-sharp-losses-11th-december-2026-ic/"
+          },
+          {
+            "name": "Saxo Bank, Market Quick Take: Nosedive in global risk sentiment continues, Dec 11, 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026"
           }
         ]
       }
@@ -40,17 +44,17 @@
         "code": "XAG"
       },
       "context": {
-        "value": "$45.14/oz",
-        "label": "Silver, Dec 7, 2026 (8:15 a.m. ET)",
-        "detail": "Silver fell $1.57, or 3.4%, in a day to $45.14 and was down about 13% in a month and 22% from a year earlier, as expectations of higher interest rates from the Fed and other central banks raise the cost of holding a metal that pays no income.",
+        "value": "about $42.75/oz",
+        "label": "Silver, Dec 11, 2026",
+        "detail": "Silver fell another 3.6% and was down about 10% from peak to trough this week, hit by the stronger dollar and expectations of higher interest rates.",
         "sources": [
           {
-            "name": "Fortune, Current price of silver, Dec 7, 2026",
-            "url": "https://fortune.com/article/current-price-of-silver-12-7-2026/"
+            "name": "IC Markets, Global markets slide as Wall Street suffers sharp losses, Dec 11, 2026",
+            "url": "https://www.ic.com/blog/global-markets-slide-as-wall-street-suffers-sharp-losses-11th-december-2026-ic/"
           },
           {
-            "name": "Trading Economics, Silver near September 2025 lows, Dec 1, 2026",
-            "url": "https://tradingeconomics.com/commodity/silver/news/606034"
+            "name": "Saxo Bank, Market Quick Take: Nosedive in global risk sentiment continues, Dec 11, 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026"
           }
         ]
       }
@@ -254,17 +258,21 @@
       "unit": "Index points",
       "what": "500 large US companies weighted by size. The benchmark most US investors measure themselves against.",
       "context": {
-        "value": "about 7,258",
-        "label": "S&P 500 close, Dec 9, 2026",
-        "detail": "The S&P 500 finished essentially flat after the Fed's unanimous quarter-point hike and a median projection of about two more hikes in 2027; futures fell about 0.5% overnight as Adobe dropped on weak guidance.",
+        "value": "7,046.57",
+        "label": "S&P 500 close, Dec 10, 2026",
+        "detail": "The S&P 500 fell 2.9%, with 474 of its 503 members lower, its broadest selloff of 2026, after Nvidia warned that its cloud partners face financing delays and a day after the Fed's hike. It was down 3.4% for the week heading into Friday.",
         "sources": [
           {
-            "name": "Tickmill, Daily market outlook, Dec 10, 2026",
-            "url": "https://www.tickmill.com/blog/daily-market-outlook-december-10-2026"
+            "name": "Saxo Bank, Asia Market Quick Take, Dec 11, 2026",
+            "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
           },
           {
-            "name": "Saxo Bank, Market Quick Take: FOMC makes few waves, US CPI on tap, Dec 10, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
+            "name": "Saxo Bank, Market Quick Take: Nosedive in global risk sentiment continues, Dec 11, 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026"
+          },
+          {
+            "name": "IC Markets, Global markets slide as Wall Street suffers sharp losses, Dec 11, 2026",
+            "url": "https://www.ic.com/blog/global-markets-slide-as-wall-street-suffers-sharp-losses-11th-december-2026-ic/"
           }
         ]
       }
@@ -300,13 +308,17 @@
       "unit": "Index points",
       "what": "Europe's best-known index of 40 large German companies, many of them exporters and industrial firms.",
       "context": {
-        "value": "25,799.36",
-        "label": "Germany's DAX close, Dec 7, 2026",
-        "detail": "The DAX fell 0.45% after failing to break 26,000 the previous Friday, as worries about the AI boom and uncertainty around Nvidia weighed on investors ahead of the Fed's Dec 9 rate decision.",
+        "value": "25,605.05",
+        "label": "Germany's DAX close, Dec 10, 2026",
+        "detail": "The DAX fell 1.4% and the Stoxx 600 1.3%, its biggest drop since Nov 20, on expectations of more rate hikes, a weak software outlook from Adobe and worries about tighter US export controls on chip equipment.",
         "sources": [
           {
-            "name": "Deutsche Börse / dpa-AFX, Aktien Frankfurt Schluss: Dax kann starken Lauf nicht fortsetzen, Dec 7, 2026",
-            "url": "https://live.deutsche-boerse.com/nachrichten/Aktien-Frankfurt-Schluss-Dax-kann-starken-Lauf-nicht-fortsetzen-7a0c5ad4-9081-44e2-8467-1021af8a4707"
+            "name": "Saxo Bank, Asia Market Quick Take, Dec 11, 2026",
+            "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+          },
+          {
+            "name": "Saxo Bank, Market Quick Take: Nosedive in global risk sentiment continues, Dec 11, 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026"
           }
         ]
       }
@@ -319,13 +331,17 @@
       "unit": "Index points",
       "what": "225 large Japanese companies. Moves with the yen, exports and chip stocks.",
       "context": {
-        "value": "59,646",
-        "label": "Nikkei 225 close, Dec 7, 2026",
-        "detail": "The Nikkei fell 0.5% to 59,645.76 on Dec 7 after a 6.4% drop in the US chip index on Friday, with AI-linked materials and cable makers such as Resonac, Sumitomo Electric and Fujikura down 5% to 6%. Kioxia rose about 4% on its buyback and US listing plan.",
+        "value": "about 59,814",
+        "label": "Nikkei 225, early trading Dec 11, 2026",
+        "detail": "The Nikkei fell about 3% at the open on Friday as the US selloff spread to Asia, with technology and AI-linked stocks hit hardest.",
         "sources": [
           {
-            "name": "The Library, Japan Markets closing report, Dec 7, 2026",
-            "url": "https://thelibraryestate.com/japan-markets-closing-report-ai-linked-materials-sell-off-as-kioxia-announces-%C2%A52-2-trillion-buyback-dec-7-2026/"
+            "name": "Saxo Bank, Asia Market Quick Take, Dec 11, 2026",
+            "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+          },
+          {
+            "name": "IC Markets, Global markets slide as Wall Street suffers sharp losses, Dec 11, 2026",
+            "url": "https://www.ic.com/blog/global-markets-slide-as-wall-street-suffers-sharp-losses-11th-december-2026-ic/"
           }
         ]
       }
@@ -357,17 +373,21 @@
       "unit": "Index points",
       "what": "Korea's main index, dominated by chipmakers such as Samsung and SK Hynix, so it swings with the AI chip cycle.",
       "context": {
-        "value": "5,223.94",
-        "label": "KOSPI close, Dec 7, 2026",
-        "detail": "The Kospi opened 1.9% higher but closed down 0.34% as uncertainty around Nvidia pulled Samsung Electronics down 1.75% and SK hynix 1.52%, and foreign investors sold a net 589.1 billion won ahead of the Fed decision.",
+        "value": "about 5,129",
+        "label": "KOSPI, early trading Dec 11, 2026",
+        "detail": "The Kospi fell more than 4% in early trading, and as much as 5.2% during the session, as chipmakers led losses: SK hynix dropped as much as 8% and Samsung 5.6% after Nvidia's warning about its AI partners' financing.",
         "sources": [
           {
-            "name": "Herald Business, KOSPI closes at 5,223.94, Dec 7, 2026",
-            "url": "https://mbiz.heraldcorp.com/article/10961620"
+            "name": "Saxo Bank, Asia Market Quick Take, Dec 11, 2026",
+            "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
           },
           {
-            "name": "Korea Times (Yonhap), Seoul stocks trim earlier gains, Dec 7, 2026",
-            "url": "https://www.koreatimes.co.kr/economy/20261207/seoul-stocks-trim-earlier-gains-late-monday-morning"
+            "name": "Saxo Bank, Market Quick Take: Nosedive in global risk sentiment continues, Dec 11, 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026"
+          },
+          {
+            "name": "IC Markets, Global markets slide as Wall Street suffers sharp losses, Dec 11, 2026",
+            "url": "https://www.ic.com/blog/global-markets-slide-as-wall-street-suffers-sharp-losses-11th-december-2026-ic/"
           }
         ]
       }
@@ -384,13 +404,13 @@
         "code": "bitcoin"
       },
       "context": {
-        "value": "about $48,900",
-        "label": "Bitcoin, Dec 10, 2026 (about 05:00 CET)",
-        "detail": "Bitcoin briefly passed $50,000 on a short squeeze as quantum-computing fears eased, then slid about 3% after the Fed's hawkish hike; sentiment gauges remain at 'extreme fear'.",
+        "value": "about $46,550",
+        "label": "Bitcoin, Dec 11, 2026 (about 05:00 CET)",
+        "detail": "Bitcoin slipped below $47,000 as the AI-led selloff spread: BlackRock's bitcoin ETF fell 5.7% on Dec 10 and Strategy dropped 8%, while the FDIC issued a final stablecoin rule ahead of the GENIUS Act taking effect in January.",
         "sources": [
           {
-            "name": "Saxo Bank, Market Quick Take: FOMC makes few waves, US CPI on tap, Dec 10, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
+            "name": "Saxo Bank, Market Quick Take: Nosedive in global risk sentiment continues, Dec 11, 2026",
+            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026"
           }
         ]
       }
