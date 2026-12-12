@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-12",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -449,6 +449,20 @@
     }
   ],
   "insiders": [
+    {
+      "company": "Lee Enterprises",
+      "ticker": "LEE",
+      "who": "David Henry Hoffmann, director",
+      "what": "Bought 63,188 shares at about $6.99-$7.70 from Dec 1 to Dec 8, about $460,000",
+      "date": "2026-12-08",
+      "detail": "He bought on six straight trading days, between 10,029 and 11,536 shares a day, in open-market purchases reported on Form 4 filings dated Dec 3 and Dec 8, 2026.",
+      "sources": [
+        {
+          "name": "Finviz, insider trading: Hoffmann David Henry (LEE), Dec 2026",
+          "url": "https://finviz.com/insidertrading?oc=2111899&tc=7"
+        }
+      ]
+    },
     {
       "company": "Maui Land & Pineapple",
       "ticker": "MLP",

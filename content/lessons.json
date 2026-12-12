@@ -2225,5 +2225,38 @@
         "url": "https://www.eweek.com/news/vendor-financing-backfires/"
       }
     ]
+  },
+  {
+    "id": "riskpremium",
+    "m": "world",
+    "mod": "Commodities",
+    "title": "The geopolitical risk premium: how fear gets priced into oil, and how fast it leaves",
+    "added": "2026-12-12",
+    "layers": [
+      "A commodity price has two parts. One is what supply and demand justify today: how many barrels are being pumped, shipped and burned. The other is a risk premium, the extra that buyers pay for the chance that supply will suddenly be cut off by a war, a blockade, sanctions or an attack on a pipeline or tanker. Nobody publishes the premium; it is the gap between the market price and what the physical balance alone would support, and analysts estimate it by comparing prices with inventories, spare capacity and forecasts of surplus. On Dec 11, 2026 Brent crude fell 6% in one session to $84.77 a barrel, its lowest since August, after the US House backed a resolution to curb the war on Iran and Israel changed prime ministers. No new barrels appeared that day. What changed was the market's estimate of the odds that supply from the Gulf would be disrupted.",
+      "The premium is built and unwound by people who trade futures, not by people who use oil. When a threat appears near a choke point such as the Strait of Hormuz, refiners and airlines buy futures to lock in supply, hedge funds buy because prices are rising, and sellers who had planned to sell forward hold back. Futures prices jump, and because physical cargoes are priced off futures, the jump reaches the real economy within days. Insurance and freight move too: with attacks on tankers, Goldman Sachs estimated that crude freight averaged about $15 a barrel in November 2026, roughly five times the 2025 average, which raises the landed cost of oil even when the benchmark price falls. The premium unwinds the same way in reverse: once traders believe the worst case has become less likely, the hedges and speculative bets are sold at once, so the drop is often sharper than the rise. That is why analysts at Phillip Nova said on Dec 11 that markets were pricing in the possibility of peace, not peace itself, and why the oil market's long-run lesson is to buy the rumor and sell the news: the premium often peaks before the feared event, not after it.",
+      "Separating the premium from the fundamentals tells you how much of a price can vanish without anything physical changing. A useful test has three questions. First, is oil actually missing? Look at whether inventories are falling, whether exporters have spare capacity to make up a shortfall, and whether forecasters such as the IEA expect a surplus or a deficit. In December 2026 inventories were rising and China's crude imports were down 14% for the year, so the physical market was loose; much of the price above that level was fear. Second, where is the threat? A risk to a choke point carrying a large share of world supply justifies a bigger premium than a risk to a small producer. Third, is the curve steep? When near-term futures trade far above later ones, the market is paying up for oil now, a sign of real or feared shortage; when the curve flattens, the urgency is fading. A premium sitting on top of a surplus is fragile, which is exactly what the Dec 11 drop showed.",
+      "Risk premiums are paid by everyone and collected by few, and they rarely last. When fear lifts oil, it acts like a tax: fuel, airfares, shipping, plastics and food all cost more, inflation reports rise and central banks may hold rates higher. Energy companies, oil-exporting governments and their currencies gain, while airlines, chemical makers and oil-importing countries such as India, Japan and Korea lose. When the premium leaves, the flows reverse within days: on Dec 11 airline stocks such as United rose more than 10% while Chevron and Exxon fell more than 5%. For your own money, two things follow. Do not anchor budgets or business pricing to a price swollen by fear; plan around the level the fundamentals support and treat the rest as temporary. And treat investments that soared on a crisis with care, because the part of their gain that came from fear can disappear on a headline, while the risk itself has not gone away.",
+      [
+        "How much of today's price would remain if the threat disappeared tomorrow: are inventories rising or falling?",
+        "Does the threat touch a choke point that carries a large share of supply, or a small producer others can replace?",
+        "Is the futures curve steep or flat, and is it flattening as the fear fades?",
+        "Which of my costs or investments depend on the premium staying in the price?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Reuters via Euronext, Oil falls on US House vote to curb Iran war, Netanyahu departure, Dec 11, 2026",
+        "url": "https://live.euronext.com/en/financial-news/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure"
+      },
+      {
+        "name": "MLQ.ai, Oil settles at lowest since August as Brent drops 6% to $84.77, Dec 11, 2026",
+        "url": "https://mlq.ai/news/oil-drops-over-2-as-us-house-iran-vote-and-israels-new-government-ease-supply-fears/"
+      },
+      {
+        "name": "The Motley Fool, Stock market today, Dec 11: Broadcom jumps nearly 9% as Nasdaq bounces, Dec 11, 2026",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+      }
+    ]
   }
 ]

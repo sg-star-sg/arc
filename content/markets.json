@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "assets": [
     {
       "id": "gold",
@@ -13,21 +13,17 @@
         "code": "XAU"
       },
       "context": {
-        "value": "about $3,671/oz",
-        "label": "Gold, morning of Dec 11, 2026",
-        "detail": "Gold fell about 4% on Dec 10 to about $3,684, its biggest one-day drop since September, as the dollar jumped to a cycle high on haven demand, breaking gold's November uptrend.",
+        "value": "$3,727.10/oz",
+        "label": "Gold, Kitco PM spot, Dec 11, 2026",
+        "detail": "Gold rose about 1.2% on Friday after falling nearly 4% on Thursday's broad selloff, having touched $3,640.99, its lowest since Dec 4; a hawkish Fed and a strong dollar have weighed on it.",
         "sources": [
           {
-            "name": "Saxo Bank, Asia Market Quick Take, Dec 11, 2026",
-            "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+            "name": "Eurasia Business News, Stock market at close, December 11, 2026, Dec 12, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week"
           },
           {
-            "name": "IC Markets, Global markets slide as Wall Street suffers sharp losses, Dec 11, 2026",
-            "url": "https://www.ic.com/blog/global-markets-slide-as-wall-street-suffers-sharp-losses-11th-december-2026-ic/"
-          },
-          {
-            "name": "Saxo Bank, Market Quick Take: Nosedive in global risk sentiment continues, Dec 11, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026"
+            "name": "Rio Times, Global economy briefing, Dec 12, 2026",
+            "url": "https://www.riotimesonline.com/global-economy-briefing-december-12-2026"
           }
         ]
       }
@@ -94,13 +90,17 @@
       "unit": "US$ per pound (futures)",
       "what": "The metal of wiring, grids, motors and data centers. Its price is read as a gauge of global industrial demand, especially China's.",
       "context": {
-        "value": "$12,367.50/t",
-        "label": "LME three-month copper, Dec 4, 2026 (1700 GMT)",
-        "detail": "Copper fell 0.5% on Dec 4 after touching a one-week low of $12,015, as the slide in AI stocks outweighed a softer dollar, but still gained about 1% for the week, its best week since early October. Fading expectations of a US copper import tariff are leaving more metal available outside the US.",
+        "value": "$12,007/t",
+        "label": "LME official cash copper, Dec 11, 2026",
+        "detail": "Copper fell 2.1% from $12,270 the day before, in a week when a broad selloff hit industrial stocks such as Caterpillar after a large AI data center project was paused for lack of financing.",
         "sources": [
           {
-            "name": "Kitco (Reuters), Copper pares losses after US jobs data, set for weekly gain, Dec 4, 2026",
-            "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/copper-price-pares-losses-after-us-jobs-data-set-weekly-gain"
+            "name": "MeltValue, LME official prices, Dec 11, 2026",
+            "url": "https://meltvalue.com/lme-prices"
+          },
+          {
+            "name": "FinancialMarkets.com, Saturday Review, Dec 12, 2026",
+            "url": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-0194"
           }
         ]
       }
@@ -113,21 +113,21 @@
       "unit": "US$ per barrel (futures)",
       "what": "The global oil benchmark. Moves with supply decisions by OPEC+, conflict in the Gulf, and demand from China and the US.",
       "context": {
-        "value": "about $89.50/bbl",
-        "label": "Brent crude, Dec 10, 2026 (European morning)",
-        "detail": "Brent held near $90 for a fourth day as larger-than-expected US crude and fuel inventory builds offset tanker attacks and disruption around the Strait of Hormuz.",
+        "value": "$84.77/bbl",
+        "label": "Brent crude settle, Dec 11, 2026",
+        "detail": "Brent fell 6% in a day and 7.5% over the week to its lowest since August after the US House backed a resolution to curb the Iran war and Gadi Eisenkot replaced Netanyahu as Israel's prime minister, easing fears of supply disruption on top of rising inventories and weak Chinese imports.",
         "sources": [
           {
-            "name": "Saxo Bank, Market Quick Take: FOMC makes few waves, US CPI on tap, Dec 10, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
+            "name": "Reuters via Euronext, Oil falls on US House vote to curb Iran war, Netanyahu departure, Dec 11, 2026",
+            "url": "https://live.euronext.com/en/financial-news/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure"
           },
           {
-            "name": "Tickmill, Daily market outlook, Dec 10, 2026",
-            "url": "https://www.tickmill.com/blog/daily-market-outlook-december-10-2026"
+            "name": "MLQ.ai, Oil settles at lowest since August as Brent drops 6% to $84.77, Dec 11, 2026",
+            "url": "https://mlq.ai/news/oil-drops-over-2-as-us-house-iran-vote-and-israels-new-government-ease-supply-fears/"
           },
           {
-            "name": "CaixaBank Research, Financial Markets Daily Report, Dec 10, 2026",
-            "url": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/10-december-2026"
+            "name": "Eurasia Business News, Stock market at close, December 11, 2026, Dec 12, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week"
           }
         ]
       }
@@ -201,13 +201,17 @@
       "unit": "Index vs six major currencies",
       "what": "Measures the dollar against the euro, yen, pound and others. A stronger dollar makes imports cheaper for Americans and dollar debts heavier for other countries.",
       "context": {
-        "value": "104.86",
-        "label": "US dollar index, Dec 4, 2026 (5:15 p.m. ET)",
-        "detail": "The dollar fell 0.22% after the surprise drop in November payrolls ended a six-session winning streak, but it was still on track for a sixth straight weekly gain ahead of the Fed decision on Dec 9.",
+        "value": "105.49",
+        "label": "US dollar index, Dec 11, 2026",
+        "detail": "The dollar index slipped 0.17% on Friday but stays near its highs after the Fed raised rates to 4.00-4.25% and signaled more hikes in 2027, which keeps US yields above those abroad.",
         "sources": [
           {
-            "name": "Kitco (Reuters), Dollar drops after jobs report but still set for weekly gain, Dec 4, 2026",
-            "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week"
+            "name": "Rio Times, Global economy briefing, Dec 12, 2026",
+            "url": "https://www.riotimesonline.com/global-economy-briefing-december-12-2026"
+          },
+          {
+            "name": "FinancialMarkets.com, Saturday Review, Dec 12, 2026",
+            "url": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-0194"
           }
         ]
       }
@@ -258,21 +262,17 @@
       "unit": "Index points",
       "what": "500 large US companies weighted by size. The benchmark most US investors measure themselves against.",
       "context": {
-        "value": "7,046.57",
-        "label": "S&P 500 close, Dec 10, 2026",
-        "detail": "The S&P 500 fell 2.9%, with 474 of its 503 members lower, its broadest selloff of 2026, after Nvidia warned that its cloud partners face financing delays and a day after the Fed's hike. It was down 3.4% for the week heading into Friday.",
+        "value": "7,066.17",
+        "label": "S&P 500 close, Dec 11, 2026",
+        "detail": "The index rose 0.28% on Friday but lost 3.2% for the week after Thursday's 2.9% drop, driven by Nvidia's warning about its AI partners' financing, the Fed's rate hike and paused data center projects.",
         "sources": [
           {
-            "name": "Saxo Bank, Asia Market Quick Take, Dec 11, 2026",
-            "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+            "name": "Eurasia Business News, Stock market at close, December 11, 2026, Dec 12, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week"
           },
           {
-            "name": "Saxo Bank, Market Quick Take: Nosedive in global risk sentiment continues, Dec 11, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026"
-          },
-          {
-            "name": "IC Markets, Global markets slide as Wall Street suffers sharp losses, Dec 11, 2026",
-            "url": "https://www.ic.com/blog/global-markets-slide-as-wall-street-suffers-sharp-losses-11th-december-2026-ic/"
+            "name": "The Motley Fool, Stock market today, Dec 11: Broadcom jumps nearly 9% as Nasdaq bounces, Dec 11, 2026",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
           }
         ]
       }
@@ -285,17 +285,17 @@
       "unit": "Index points",
       "what": "Heavy in technology and AI companies, so it moves more than the S&P 500.",
       "context": {
-        "value": "24,026.11",
-        "label": "Nasdaq Composite close, Dec 8, 2026",
-        "detail": "The Nasdaq rose 0.84% as Microsoft gained about 4% and cybersecurity stocks rallied, with investors waiting for the Fed's expected rate rise on Dec 9.",
+        "value": "23,587.96",
+        "label": "Nasdaq Composite close, Dec 11, 2026",
+        "detail": "The Nasdaq rebounded 1.09% on Friday as chip stocks rose 4.2%, led by Broadcom's near 9% gain on a raised AI sales outlook, but it still fell 2.5% for the week.",
         "sources": [
           {
-            "name": "Vista Partners, Daily market summary for Tuesday, Dec 8, 2026",
-            "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+            "name": "Eurasia Business News, Stock market at close, December 11, 2026, Dec 12, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week"
           },
           {
-            "name": "The Motley Fool, Stock market today, Dec 8, 2026",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
+            "name": "The Motley Fool, Stock market today, Dec 11: Broadcom jumps nearly 9% as Nasdaq bounces, Dec 11, 2026",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
           }
         ]
       }
@@ -354,13 +354,13 @@
       "unit": "Index points",
       "what": "30 large companies on the Bombay Stock Exchange, a gauge of India's fast-growing economy.",
       "context": {
-        "value": "84,478",
-        "label": "BSE Sensex close, Dec 7, 2026 (Nifty 50: 25,921)",
-        "detail": "The Sensex rose 681 points, nearly 1%, led by IT stocks such as Tech Mahindra, HCLTech, TCS and Infosys as investors rotated away from Asia's AI chip trade, and the rupee strengthened to 92.72 per dollar after softer US data.",
+        "value": "83,839.77",
+        "label": "BSE Sensex close, Dec 10, 2026 (Nifty 50: 25,719.45)",
+        "detail": "The Sensex fell 0.8% and the Nifty 0.94% as IT and metal stocks slid on weak global cues after the US Fed's 25 basis point rate hike and hawkish comments from its chair.",
         "sources": [
           {
-            "name": "Business Today, Closing bell: Sensex rises 681 pts, Nifty closes above 25,900, Dec 7, 2026",
-            "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07"
+            "name": "Upstox, Market wrap Dec 10: Sensex declines 673 pts, Nifty 50 ends at 25,719, Dec 10, 2026",
+            "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/"
           }
         ]
       }

@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-12-oil-war-premium-fades",
+    "date": "2026-12-12",
+    "kind": "Signal",
+    "m": "world",
+    "title": "Oil drops 6% in a day as hopes for Iran peace grow",
+    "stat": "$84.77",
+    "statLabel": "Brent crude settle on Dec 11, 2026, down $5.41 (6%) to its lowest since August",
+    "body": "Brent crude fell $5.41, or 6%, to settle at $84.77 a barrel on Dec 11, and US crude (WTI) fell 5.75% to $77.20, both their lowest since August. Two political events drove it: the US House narrowly backed a resolution seeking to stop the US-Israeli war on Iran unless Congress authorizes it, and former army chief Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister at the head of a fragile minority government, a change analysts said could mean fewer calls to renew strikes on Iran. The fall landed on a market already leaning toward surplus, with rising inventories, a slowing US economy, a stronger dollar and China's crude imports down 14% in the first 11 months of 2026. Brent lost 7.5% over the week, energy stocks such as Chevron fell more than 5%, and the attacks on shipping in the Gulf have not stopped.",
+    "why": "Part of any oil price is a fear premium, the extra buyers pay for the risk that supply is cut off, and it can disappear in a single day on news alone. As one analyst put it, markets are pricing in the possibility of peace, not peace itself, so the premium can come back just as fast. Cheaper oil feeds through to fuel, shipping and airline costs and to inflation, which matters for a Fed that has just raised rates, while energy shares and the budgets of oil-exporting countries move the other way.",
+    "lessons": [
+      "riskpremium",
+      "oil",
+      "chain"
+    ],
+    "sources": [
+      {
+        "name": "Reuters via Euronext, Oil falls on US House vote to curb Iran war, Netanyahu departure, Dec 11, 2026",
+        "url": "https://live.euronext.com/en/financial-news/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure"
+      },
+      {
+        "name": "MLQ.ai, Oil settles at lowest since August as Brent drops 6% to $84.77, Dec 11, 2026",
+        "url": "https://mlq.ai/news/oil-drops-over-2-as-us-house-iran-vote-and-israels-new-government-ease-supply-fears/"
+      },
+      {
+        "name": "Eurasia Business News, Stock market at close, December 11, 2026, Dec 12, 2026",
+        "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week"
+      }
+    ]
+  },
+  {
     "id": "2026-12-11-ai-financing-selloff",
     "date": "2026-12-11",
     "kind": "Signal",

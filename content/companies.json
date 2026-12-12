@@ -3125,5 +3125,82 @@
         "url": "https://www.ic.com/blog/global-markets-slide-as-wall-street-suffers-sharp-losses-11th-december-2026-ic/"
       }
     ]
+  },
+  {
+    "ticker": "2308",
+    "yahoo": "2308.TW",
+    "name": "Delta Electronics",
+    "country": "Taiwan",
+    "sector": "Industrials",
+    "theme": "Power supplies, liquid cooling and power infrastructure for AI data centers",
+    "what": "Delta Electronics, based in Taipei, makes power supplies, cooling systems and power-distribution equipment for data centers, factories, buildings and electric vehicles, and is one of the main suppliers of power and liquid-cooling hardware for AI servers.",
+    "past": {
+      "label": "Earnings per share, Q3 2025",
+      "value": "NT$7.16",
+      "detail": "In the third quarter of 2025 Delta earned NT$7.16 a share with a gross margin of 34.87%. For January to November 2025 revenue was about NT$501.2 billion, up 31.1%, with power electronics and components 54% of sales and infrastructure 32% as of October 2025."
+    },
+    "current": {
+      "label": "Revenue, Q3 2026 (July-September)",
+      "value": "NT$197.1 B",
+      "growth": 31,
+      "detail": "Revenue rose 31% from a year earlier and 8% from the prior quarter to NT$197.1 billion, the strongest third quarter in the company's history. Operating profit rose 31% to NT$32.6 billion and net profit 26% to NT$23.5 billion, or NT$9.04 a share. Gross margin slipped to 34.1% from 34.9% because of component shortages and delays in customers' data center construction. Data center and AI-related products were about 50% of the NT$539.7 billion of revenue in the first nine months, which rose 37%, and liquid cooling alone was 13% of third-quarter revenue."
+    },
+    "future": {
+      "label": "Company outlook for Q4 2026",
+      "value": "Revenue up from Q3",
+      "detail": "Delta said fourth-quarter revenue would rise from the third quarter's NT$197.1 billion and gross margin would be no lower than 34.1%, with order momentum extending into 2027. It is considering price increases as material costs have risen about 2% this year, and approved a US$120 million capital injection to build a large production base in Malaysia, aiming to reach capacity comparable to its Thailand operations over about five years."
+    },
+    "drivers": [
+      "Power supplies and power shelves for AI server racks",
+      "Liquid cooling for high-heat AI chips",
+      "Data center power infrastructure as cloud capex rises",
+      "Price increases to offset material costs"
+    ],
+    "risks": [
+      "AI data center projects are being delayed or paused as financing tightens, which can shift orders",
+      "Component shortages and customer order changes led to inventory write-downs of about 1.7% of Q3 revenue",
+      "Gross margin has slipped two quarters in a row",
+      "Rising material costs and labor and power constraints",
+      "Competition from other Taiwanese, Chinese and US power suppliers"
+    ],
+    "watch": [
+      "Whether Q4 2026 revenue rises above Q3 as guided",
+      "Gross margin holding at or above 34.1%",
+      "Liquid cooling's share of revenue",
+      "Progress on the Malaysia production base"
+    ],
+    "why": "Every AI server rack needs far more power and cooling than an ordinary server, and Delta supplies both, so data center and AI products have grown to about half its sales. Revenue rose 37% in the first nine months of 2026 and profit grew faster, while liquid cooling became 13% of quarterly revenue. The catch is that the same AI build-out now faces financing delays, which is already showing up in order adjustments and a slightly lower margin.",
+    "expect": {
+      "company": [
+        "Q4 2026 revenue to rise from Q3's NT$197.1 billion (Oct 29, 2026)",
+        "Q4 2026 gross margin no lower than Q3's 34.1% (Oct 29, 2026)",
+        "Liquid cooling to stay around 13% of revenue for the rest of 2026 (Oct 29, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "Cloud providers keep raising data center spending, AI racks move to higher power and liquid cooling, and Delta passes on higher costs, so sales keep growing while margins recover.",
+      "base": "AI demand keeps growing but some projects slip, so revenue rises more unevenly and margins stay near current levels while Malaysia capacity is built.",
+      "bear": "Financing problems in the AI build-out cause cloud and neocloud customers to cancel or delay orders, leaving Delta with excess inventory and falling margins."
+    },
+    "updated": "2026-12-12",
+    "radar": {
+      "added": "2026-12-12",
+      "why": "Delta's revenue rose 37% in the first nine months of 2026 as data center and AI products grew to about half of sales, and liquid cooling for AI chips reached 13% of third-quarter revenue. It expects fourth-quarter revenue to rise again with orders extending into 2027."
+    },
+    "sources": [
+      {
+        "name": "Taipei Times, Delta says Q4 revenue to rise from last quarter, Oct 31, 2026",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2026/10/31/2003866890"
+      },
+      {
+        "name": "Quartr, Delta Electronics (2308) Q3 2026 earnings summary, Oct 29, 2026",
+        "url": "https://quartr.com/events/delta-electronics-inc-2308-q3-2026_F9NP0uAd"
+      },
+      {
+        "name": "Yahoo Finance Taiwan, Delta's Jan-Nov revenue tops NT$500 billion for the first time, Dec 10, 2025",
+        "url": "https://tw.stock.yahoo.com/news/%E7%B7%A0%E6%96%B0%E7%8C%B7%EF%BC%81%E5%8F%B0%E9%81%94%E9%9B%BB%E5%89%8D11%E6%9C%88%E7%87%9F%E6%94%B6%E9%A6%96%E7%A0%B45000%E5%84%84%E5%85%83%E5%A4%A7%E9%97%9C-%E5%B9%B4%E5%A2%9E%E7%8E%87%E9%80%BE31-065738272.html"
+      }
+    ]
   }
 ]
