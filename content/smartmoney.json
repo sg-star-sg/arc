@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -288,6 +288,30 @@
   ],
   "flows": [
     {
+      "title": "US stock funds lost $20.9 billion as Europe kept drawing money",
+      "stat": "-$7.3B",
+      "statLabel": "Net flows from global equity funds, week to Dec 9, 2026 (LSEG Lipper)",
+      "detail": "Global equity funds lost $7.31 billion as US funds shed $20.92 billion, while European funds took in $10.44 billion, their 23rd straight week of inflows. Money market funds drew $33.56 billion, gold and precious-metals funds $758 million, and bond funds lost $2.04 billion for a fifth week.",
+      "sources": [
+        {
+          "name": "Reuters via BNN Bloomberg, Global equity funds see renewed outflows on AI concerns, Fed rate hike bets, Dec 11, 2026",
+          "url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/"
+        }
+      ]
+    },
+    {
+      "title": "Money market funds keep climbing past $8 trillion",
+      "stat": "$8.09T",
+      "statLabel": "US money market fund assets, week ended Dec 9, 2026 (ICI)",
+      "detail": "Money market fund assets rose $15.18 billion to about $8.09 trillion in the week of the Fed's rate hike. Retail funds added $11.84 billion and institutional funds $3.34 billion, as higher short-term rates keep cash attractive.",
+      "sources": [
+        {
+          "name": "Investment Company Institute, Money Market Fund Assets, Dec 10, 2026",
+          "url": "https://www.ici.org/research/stats/mmf"
+        }
+      ]
+    },
+    {
       "title": "Bitcoin ETFs lost $1.8 billion in five trading days",
       "stat": "-$536M",
       "statLabel": "Net flows from US spot bitcoin ETFs, Dec 4, 2026 (SoSoValue data)",
@@ -324,18 +348,6 @@
         {
           "name": "CoinTurk, Bitcoin falls below $51,000 as US spot ETFs record $715.6 million net outflow, Dec 4, 2026",
           "url": "https://en.coin-turk.com/bitcoin-falls-below-51000-as-us-spot-etfs-record-715-6-million-net-outflow/"
-        }
-      ]
-    },
-    {
-      "title": "Money market funds passed $8 trillion",
-      "stat": "$8.08T",
-      "statLabel": "US money market fund assets, week ended Dec 2, 2026 (ICI)",
-      "detail": "Money market funds rose $96.74 billion to $8.08 trillion, almost all from institutions ($4.96 trillion, up $93.33 billion), while retail funds held $3.11 trillion. Cash keeps piling up while short-term rates stay high and markets expect the Fed to raise them.",
-      "sources": [
-        {
-          "name": "Investment Company Institute, Money market fund assets, Dec 3, 2026",
-          "url": "https://www.ici.org/research/stats/mmf"
         }
       ]
     },
@@ -449,6 +461,20 @@
     }
   ],
   "insiders": [
+    {
+      "company": "MercadoLibre",
+      "ticker": "MELI",
+      "who": "Richard A. Sanders, director",
+      "what": "Bought 3,500 shares at an average of about $1,436.53 on Dec 8, about $5.03 million",
+      "date": "2026-12-08",
+      "detail": "The open-market purchase, filed on Form 4 on Dec 10, raised his direct stake from 508 to 4,008 shares. 24/7 Wall St. called it the largest insider purchase at MercadoLibre since 2018.",
+      "sources": [
+        {
+          "name": "24/7 Wall St. via Yahoo Finance, MercadoLibre stock: a director just made the biggest insider buy on record, Dec 11, 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mercadolibre-stock-director-just-made-140740144.html"
+        }
+      ]
+    },
     {
       "company": "Lee Enterprises",
       "ticker": "LEE",

@@ -2258,5 +2258,38 @@
         "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
       }
     ]
+  },
+  {
+    "id": "realwages",
+    "m": "wealth",
+    "mod": "Foundations",
+    "title": "Real wages: how to tell whether your raise was really a raise",
+    "added": "2026-12-13",
+    "layers": [
+      "Your paycheck is measured in dollars, but your life is measured in what those dollars buy. Economists split pay into two versions. Nominal pay is the number on the paycheck. Real pay is that number adjusted for prices, so it shows purchasing power. The US Bureau of Labor Statistics publishes real earnings every month, on the same morning as the inflation report. For November 2026 it reported that average hourly earnings for all private workers were $38.10, up 3.0% from a year earlier, while consumer prices were up 3.7%. Subtract one from the other and the real change is roughly -0.7%: the average hour of work bought less than it did a year before, even though almost everyone's paycheck number went up.",
+      "The calculation is simple. Real pay equals nominal pay divided by a price index, so real growth is roughly nominal growth minus inflation (precisely, (1 + wage growth) / (1 + inflation) - 1). The BLS deflates pay for all employees with the CPI for all urban consumers, and pay for production and nonsupervisory workers with the CPI for wage earners, whose basket leans more toward gasoline, food and rent. It also reports weekly earnings, which multiply hourly pay by hours worked: if employers cut hours, weekly real pay can fall faster than hourly pay. In November 2026 real hourly pay for all employees was down 0.7% on the year and real weekly pay down 0.4%; for production and nonsupervisory workers real hourly pay was down 0.2%. Two traps matter. First, the average can rise for the wrong reason: if lower-paid workers lose their jobs, the average of those still working goes up with nobody getting a raise, so read real wages next to the jobs report. Second, one month can mislead: November's real hourly pay actually rose 0.3% from October because gasoline fell, while the year-over-year figure kept getting worse, from -0.3% in August to -0.5% in September to -0.7% in November.",
+      "Real wages decide whether an economy feels good to the people in it. When they rise, households can spend more without borrowing, which supports company sales; when they fall, people cut back, run down savings or borrow, which is why consumer businesses watch this number closely. Central banks watch it from the other side: pay rising much faster than prices and productivity can feed inflation, while pay falling behind prices tells them inflation is squeezing demand. For you, the headline average is only a starting point. Your personal inflation rate depends on your basket: in the year to November 2026 gasoline was up 22.2%, airline fares 29.7% and restaurant meals 3.9%, while used cars were down 4.9%. Someone who drives a lot and eats out felt far more than 3.7%. Your raise is also not the average raise; it depends on your role, your employer and whether you changed jobs.",
+      "Judge every raise, salary offer, rent increase, fee or savings rate in real terms. Before a pay review, know the latest 12-month inflation figure and the rise in pay for your role, and treat anything below inflation as a cut in purchasing power, not a reward; ask for at least inflation plus a share of the value you added, or negotiate other things such as title, flexibility or training if cash is capped. Do the same with your money: savings earning less than inflation are losing value in real terms. If you run a business, real wages explain two pressures at once: your employees need raises that keep up with prices, while your customers' spending power is shrinking, so test how much of your own cost increases you can pass on.",
+      [
+        "Did my last raise beat the 12-month inflation rate at the time, and by how much?",
+        "Which of my biggest costs (housing, fuel, food, childcare) are rising faster or slower than the headline 3.7%?",
+        "Is my pay rising with my market, or only with my employer's budget?",
+        "If I run a business, are my customers' real incomes rising or falling, and what does that mean for my prices?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "US Bureau of Labor Statistics, Real Earnings – November 2026, Dec 10, 2026",
+        "url": "https://www.bls.gov/news.release/archives/realer_12102026.htm"
+      },
+      {
+        "name": "US Bureau of Labor Statistics, Consumer Price Index – November 2026, Dec 10, 2026",
+        "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+      },
+      {
+        "name": "US Bureau of Labor Statistics, Real Earnings – October 2026, Nov 10, 2026",
+        "url": "https://www.bls.gov/news.release/archives/realer_11102026.htm"
+      }
+    ]
   }
 ]

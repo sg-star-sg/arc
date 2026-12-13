@@ -3202,5 +3202,86 @@
         "url": "https://tw.stock.yahoo.com/news/%E7%B7%A0%E6%96%B0%E7%8C%B7%EF%BC%81%E5%8F%B0%E9%81%94%E9%9B%BB%E5%89%8D11%E6%9C%88%E7%87%9F%E6%94%B6%E9%A6%96%E7%A0%B45000%E5%84%84%E5%85%83%E5%A4%A7%E9%97%9C-%E5%B9%B4%E5%A2%9E%E7%8E%87%E9%80%BE31-065738272.html"
       }
     ]
+  },
+  {
+    "ticker": "BEL",
+    "yahoo": "BEL.NS",
+    "name": "Bharat Electronics",
+    "country": "India",
+    "sector": "Industrials",
+    "theme": "Defense electronics: radars, missile systems, electronic warfare and naval systems",
+    "what": "Bharat Electronics, a Bangalore-based company majority-owned by the Indian government, makes radars, air-defense missile systems, electronic-warfare suites, communications and naval electronics, mainly for India's armed forces.",
+    "past": {
+      "label": "Revenue, Q2 FY26 (July-September 2025)",
+      "value": "Rs 5,764 Cr",
+      "detail": "A year earlier the company had revenue of Rs 5,764 crore and net profit of Rs 1,286 crore, with a calculated EBITDA margin of about 29.4%. Its order book stood at Rs 74,453 crore on Oct 1, 2025."
+    },
+    "current": {
+      "label": "Revenue, Q2 FY27 (July-September 2026)",
+      "value": "Rs 7,291 Cr",
+      "growth": 26.5,
+      "detail": "Revenue rose 26.5% to Rs 7,291 crore and net profit 19.8% to Rs 1,541 crore. Costs rose faster than sales, so the calculated EBITDA margin slipped to about 28% from about 29.4%. For the first half of FY27 revenue rose 26% to Rs 12,824 crore and profit 14.8% to Rs 2,589 crore, and operating cash flow turned positive at about Rs 1,490 crore after a negative first half a year earlier. The order book was Rs 68,717 crore on Oct 1, 2026, down for a fourth straight quarter."
+    },
+    "future": {
+      "label": "Company guidance for FY27 (to March 2027)",
+      "value": "15%+ revenue growth",
+      "detail": "Management reaffirmed revenue growth of at least 15% with an EBITDA margin around 28%, and order inflows of at least Rs 25,000 crore excluding the QRSAM air-defense program, or more than Rs 50,000 crore if QRSAM, worth about Rs 30,000 crore, is approved. It plans about Rs 1,200 crore of capex and more than Rs 2,200 crore of R&D, and has an internal goal of US$300 million of export orders."
+    },
+    "drivers": [
+      "India's push to buy defense equipment from domestic makers",
+      "Air-defense and counter-drone systems",
+      "Naval electronics for new corvettes and ships",
+      "Exports of radars and defense electronics"
+    ],
+    "risks": [
+      "The order book has fallen four quarters in a row, and the inflow target depends on a few large orders such as QRSAM, which still awaits government approval",
+      "Margins slipped as costs grew faster than revenue, and a wage revision from January 2027 is not yet provided for",
+      "Almost all sales go to one customer, the Indian government, so budget timing drives results",
+      "Large receivables and inventories tie up cash",
+      "Private competitors are entering Indian defense electronics"
+    ],
+    "watch": [
+      "Whether QRSAM and naval orders arrive before March 2027",
+      "Order book turning back up",
+      "EBITDA margin in the second half versus the 28% guide",
+      "Export order wins"
+    ],
+    "why": "Bharat Electronics grew revenue 26.5% in its latest quarter as it delivers radars, missile systems and electronic-warfare equipment to an Indian military that is buying more at home, and its operating cash flow turned positive. The open question is new orders: the backlog has shrunk for four quarters while large programs wait for approval.",
+    "expect": {
+      "company": [
+        "FY27 revenue growth of 15% or more (Q2 call, Oct 30, 2026)",
+        "EBITDA margin around 28% for FY27 (Q2 call, Oct 30, 2026)",
+        "Order inflows of at least Rs 25,000 crore excluding QRSAM in FY27 (Q2 call, Oct 30, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "QRSAM and naval orders are approved before March 2027, the order book rebuilds, exports grow and margins recover toward 28% as deliveries scale.",
+      "base": "Revenue grows around the guided pace from the existing backlog while large orders arrive later than hoped, keeping the order book flat to slightly lower.",
+      "bear": "Big programs slip further, the backlog keeps shrinking, wage and cost increases squeeze margins and growth slows into FY28."
+    },
+    "updated": "2026-12-13",
+    "radar": {
+      "added": "2026-12-13",
+      "why": "Revenue rose 26.5% in the quarter to September 2026 and operating cash flow turned positive as India buys more of its air-defense and electronic-warfare equipment from domestic makers. Management expects at least 15% growth this year and up to Rs 50,000 crore of new orders if a delayed air-defense program is approved."
+    },
+    "sources": [
+      {
+        "name": "PSU Connect, BEL Q2 FY27 revenue surges 26.5%, PAT rises to Rs 1,541 crore, Oct 30, 2026",
+        "url": "https://www.psuconnect.in/financial/bel-q2-fy27-revenue-surges-26-5-pat-rises-to-1-541-cr"
+      },
+      {
+        "name": "Finology Ticker, BEL Q2 FY27 results analysis, Oct 2026",
+        "url": "https://ticker.finology.in/discover/market-update/bel-q2-fy27-results-analysis"
+      },
+      {
+        "name": "Cofacto, BEL Q2 FY27 earnings call, Nov 4, 2026",
+        "url": "https://compoundingai.in/market-news/bel-q2-fy27-earnings-call"
+      },
+      {
+        "name": "Cofacto, BEL Q2 FY27 results analysis: revenue jumps 26.5%, order book slips again, Oct 2026",
+        "url": "https://compoundingai.in/market-news/bel-q2-fy27-results-analysis"
+      }
+    ]
   }
 ]

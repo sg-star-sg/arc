@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "assets": [
     {
       "id": "gold",
@@ -67,17 +67,13 @@
         "code": "XPT"
       },
       "context": {
-        "value": "$1,353.27",
-        "label": "Spot platinum, Dec 4, 2026 (5 p.m. New York close)",
-        "detail": "Platinum rose 1.1% on Dec 4 after a range of $1,281 to $1,373. The weak November jobs report pulled down Treasury yields and the dollar, which lifted precious metals, with gold climbing toward $3,800.",
+        "value": "below $1,300/oz",
+        "label": "Platinum futures, Dec 10, 2026",
+        "detail": "Platinum slipped below $1,300 an ounce toward its lowest since June 2025 after the Fed raised rates and signaled more hikes in 2027, which raises the cost of holding a metal that pays no interest. The World Platinum Investment Council also raised its 2026 surplus forecast to 468,000 ounces.",
         "sources": [
           {
-            "name": "MetalCharts, Market report, Dec 4, 2026",
-            "url": "https://metalcharts.org/market-report/2026-12-04"
-          },
-          {
-            "name": "Kitco, Gold climbs toward $3,800, silver gains as weak US jobs data lifts metals, Dec 4, 2026",
-            "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+            "name": "Trading Economics, Platinum pressured near 16-month lows, Dec 10, 2026",
+            "url": "https://tradingeconomics.com/commodity/platinum/news/608476"
           }
         ]
       }
@@ -182,13 +178,13 @@
       "unit": "Average rate, % (Freddie Mac, weekly)",
       "what": "What a typical buyer pays on a 30-year fixed loan. It follows the 10-year Treasury yield plus a spread for risk and lender costs.",
       "context": {
-        "value": "7.21%",
-        "label": "Freddie Mac 30-year fixed average (PMMS), week of Dec 3, 2026",
-        "detail": "The average 30-year rate held at 7.21%, up from 6.19% a year earlier, and the 15-year rate dipped to 6.50%. Rates have stayed in a narrow range as the 10-year Treasury yield hovers near 5% ahead of the Fed's Dec 9 decision.",
+        "value": "7.23%",
+        "label": "Freddie Mac 30-year fixed average (PMMS), week of Dec 10, 2026",
+        "detail": "The average 30-year rate edged up to 7.23% from 7.21%, a year after it was 6.22%, and the 15-year rate rose to 6.51%. Freddie Mac said rates stayed in a narrow range for a fourth week as markets digested new data, including the Fed's Dec 9 rate hike.",
         "sources": [
           {
-            "name": "Freddie Mac via GlobeNewswire, Mortgage rates hold steady at 7.21%, Dec 3, 2026",
-            "url": "https://www.globenewswire.com/news-release/2026/12/03/3415130/0/en/mortgage-rates-hold-steady-at-7-21.html"
+            "name": "Freddie Mac via Yahoo Finance, Mortgage rates remain in narrow range at 7.23%, Dec 10, 2026",
+            "url": "https://finance.yahoo.com/real-estate/articles/mortgage-rates-remain-narrow-range-170000718.html"
           }
         ]
       }
@@ -331,17 +327,13 @@
       "unit": "Index points",
       "what": "225 large Japanese companies. Moves with the yen, exports and chip stocks.",
       "context": {
-        "value": "about 59,814",
-        "label": "Nikkei 225, early trading Dec 11, 2026",
-        "detail": "The Nikkei fell about 3% at the open on Friday as the US selloff spread to Asia, with technology and AI-linked stocks hit hardest.",
+        "value": "57,564.61",
+        "label": "Nikkei 225 close, Dec 11, 2026",
+        "detail": "The Nikkei fell 3.8%, with 207 of its 225 stocks down, as a global sell-off in AI-linked shares deepened on worries about how the AI build-out will be financed. Investors moved into safe Japanese government bonds, pushing the 10-year yield down to 2.52%, a seven-month low.",
         "sources": [
           {
-            "name": "Saxo Bank, Asia Market Quick Take, Dec 11, 2026",
-            "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
-          },
-          {
-            "name": "IC Markets, Global markets slide as Wall Street suffers sharp losses, Dec 11, 2026",
-            "url": "https://www.ic.com/blog/global-markets-slide-as-wall-street-suffers-sharp-losses-11th-december-2026-ic/"
+            "name": "Reuters via Business Recorder, Nikkei tumbles nearly 4% as global AI stock rout deepens, Dec 12, 2026",
+            "url": "https://www.brecorder.com/news/40453266/nikkei-tumbles-nearly-4pc-as-global-ai-stock-rout-deepens"
           }
         ]
       }
@@ -354,13 +346,17 @@
       "unit": "Index points",
       "what": "30 large companies on the Bombay Stock Exchange, a gauge of India's fast-growing economy.",
       "context": {
-        "value": "83,839.77",
-        "label": "BSE Sensex close, Dec 10, 2026 (Nifty 50: 25,719.45)",
-        "detail": "The Sensex fell 0.8% and the Nifty 0.94% as IT and metal stocks slid on weak global cues after the US Fed's 25 basis point rate hike and hawkish comments from its chair.",
+        "value": "84,605.19",
+        "label": "BSE Sensex close, Dec 11, 2026 (Nifty 50: 25,921.80)",
+        "detail": "The Sensex rose 765 points, or 0.9%, recovering more than 1,200 points from its low of the day, as banks and carmakers led and Brent crude fell on hopes of Middle East de-escalation. India drew money rotating out of AI-linked tech markets elsewhere in Asia.",
         "sources": [
           {
-            "name": "Upstox, Market wrap Dec 10: Sensex declines 673 pts, Nifty 50 ends at 25,719, Dec 10, 2026",
-            "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/"
+            "name": "Free Press Journal, Sensex settles 765 points higher, Nifty closes above 25,900, Dec 11, 2026",
+            "url": "https://freepressjournal.in/business/sensex-settles-765-points-higher-nifty-closes-above-25900-as-banking-stocks-fuel-market-recovery"
+          },
+          {
+            "name": "HDFC Sky, Market close report Dec 11, 2026",
+            "url": "https://hdfcsky.com/news/market-close-report-today-december-11-2026-sensex-nifty-stage-strong-recovery-amid-ai-rotation-oil-slide"
           }
         ]
       }
@@ -373,21 +369,13 @@
       "unit": "Index points",
       "what": "Korea's main index, dominated by chipmakers such as Samsung and SK Hynix, so it swings with the AI chip cycle.",
       "context": {
-        "value": "about 5,129",
-        "label": "KOSPI, early trading Dec 11, 2026",
-        "detail": "The Kospi fell more than 4% in early trading, and as much as 5.2% during the session, as chipmakers led losses: SK hynix dropped as much as 8% and Samsung 5.6% after Nvidia's warning about its AI partners' financing.",
+        "value": "5,064.32",
+        "label": "KOSPI close, Dec 11, 2026",
+        "detail": "The Kospi fell 5.36% as chipmakers led the slide: SK hynix dropped 8.12% and Samsung Electronics 5.89%, and the exchange briefly paused program selling. Taiwan's Taiex fell 5.31% the same day as the AI chip sell-off spread through Asia.",
         "sources": [
           {
-            "name": "Saxo Bank, Asia Market Quick Take, Dec 11, 2026",
-            "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
-          },
-          {
-            "name": "Saxo Bank, Market Quick Take: Nosedive in global risk sentiment continues, Dec 11, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026"
-          },
-          {
-            "name": "IC Markets, Global markets slide as Wall Street suffers sharp losses, Dec 11, 2026",
-            "url": "https://www.ic.com/blog/global-markets-slide-as-wall-street-suffers-sharp-losses-11th-december-2026-ic/"
+            "name": "The Kopi Notes, The Asia Wire: Kospi sinks 5.36%, Taiex 5.31%, Dec 12, 2026",
+            "url": "https://thekopinotesasia.substack.com/p/asia-wire-2026-12-12"
           }
         ]
       }

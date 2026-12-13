@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-13-pay-trails-prices",
+    "date": "2026-12-13",
+    "kind": "Signal",
+    "m": "economy",
+    "title": "Prices still outrun pay, even as gasoline falls 8.6%",
+    "stat": "-0.7%",
+    "statLabel": "Real average hourly earnings, all US workers, November 2026 vs a year earlier (BLS)",
+    "body": "Consumer prices fell 0.1% in November as gasoline dropped 8.6% in a month, but they were still 3.7% higher than a year earlier, and core prices, which leave out food and energy, rose 0.2% to stand 2.9% higher. Groceries rose 0.6% in the month and shelter 0.4%. Average hourly pay rose 3.0% over the year to $38.10, so after inflation the typical hour of work buys 0.7% less than it did in November 2025. That is worse than September's -0.5%, and economist Heather Long called it the eighth straight month of inflation wiping out wage gains.",
+    "why": "A raise below the inflation rate is a pay cut in what your money buys, so a 3% raise this year left most workers behind. Compare any raise, fee increase or price you charge with the 3.7% figure, and remember your own inflation depends on what you buy: gasoline is still up 22.2% on the year while used cars are down 4.9%. For a business, falling real pay means customers have less to spend even when their paychecks grow.",
+    "lessons": [
+      "realwages",
+      "cpiinside",
+      "inflation"
+    ],
+    "sources": [
+      {
+        "name": "US Bureau of Labor Statistics, Consumer Price Index – November 2026, Dec 10, 2026",
+        "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+      },
+      {
+        "name": "US Bureau of Labor Statistics, Real Earnings – November 2026, Dec 10, 2026",
+        "url": "https://www.bls.gov/news.release/archives/realer_12102026.htm"
+      },
+      {
+        "name": "CBS News, U.S. inflation eased in November as energy costs drop, Dec 10, 2026",
+        "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-12-oil-war-premium-fades",
     "date": "2026-12-12",
     "kind": "Signal",
