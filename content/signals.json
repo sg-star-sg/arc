@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-14-japan-factory-mood-1991-high",
+    "date": "2026-12-14",
+    "kind": "Signal",
+    "m": "world",
+    "title": "Japan's big factories are their most upbeat since 1991",
+    "stat": "+27",
+    "statLabel": "Bank of Japan Tankan index for large manufacturers, December 2026 survey (Sept: +24)",
+    "body": "The Bank of Japan's quarterly Tankan survey of about 9,000 companies showed large manufacturers' business conditions index rising to +27 from +24, above the +26 economists expected and the highest reading since 1991. The index is the share of firms saying conditions are good minus the share saying they are bad, so +27 means a net 27 points more optimists than pessimists. General-purpose machinery jumped 18 points to +56 and shipbuilding and heavy machinery rose to +48 from +36 on chip and AI-related demand, while big service firms rose to +36. Large firms plan to raise capital spending 11.4% this fiscal year, but they expect conditions to cool to +23 by March, citing the AI stock sell-off and the Middle East.",
+    "why": "Surveys like the Tankan move before profits and jobs data do, which is why central banks lean on them: with firms upbeat and still expecting 2.5% inflation, markets see a Bank of Japan rate rise to 1.50% from 1.25% on Friday as almost certain. Higher Japanese rates can pull money home from abroad and move the yen, which is near 161 per dollar, against companies' own budget rate of about 155. Note the gap between today's +27 and the +23 outlook: firms feel good now but expect less.",
+    "lessons": [
+      "businesssurveys",
+      "indicators",
+      "carrytrade"
+    ],
+    "sources": [
+      {
+        "name": "The Thursday Times, Japan's big manufacturers most confident since 1991, Dec 14, 2026",
+        "url": "https://thursdaytimes.com/2026/12/14/news/economy/japan-tankan-december-large-manufacturers-confidence-highest-since-1991/"
+      },
+      {
+        "name": "FX Broker Trust, Japan Tankan: large manufacturer sentiment hits 35-year high, Dec 14, 2026",
+        "url": "https://www.fxbrokertrust.com/insights/japan-tankan-large-manufacturer-sentiment-hits-35year-high"
+      },
+      {
+        "name": "Trading Economics, Japan Tankan large manufacturing outlook, Dec 14, 2026",
+        "url": "https://tradingeconomics.com/japan/tankan-large-manufacturing-outlook"
+      }
+    ]
+  },
+  {
     "id": "2026-12-13-pay-trails-prices",
     "date": "2026-12-13",
     "kind": "Signal",

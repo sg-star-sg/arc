@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "assets": [
     {
       "id": "gold",
@@ -136,13 +136,17 @@
       "unit": "US$ per million BTU (Henry Hub futures)",
       "what": "Heats homes and runs power plants. US prices depend on weather, storage levels and how much is exported as LNG.",
       "context": {
-        "value": "$3.48/mmBtu",
-        "label": "US natural gas futures (January contract), Dec 3, 2026 (9:24 a.m. ET)",
-        "detail": "Gas eased 0.2% on Dec 3 as El Niño pointed to a milder winter and heating-demand forecasts fell. Analysts expected only a 14 billion cubic foot storage withdrawal for the week, against a five-year average of 40.",
+        "value": "$3.971/mmBtu",
+        "label": "US natural gas futures (January contract) settle, Dec 11, 2026",
+        "detail": "Gas jumped 10.8% in the week, touching $4.10 on Friday before slipping back below $4, as colder late-December forecasts pushed funds holding big bets on lower prices to buy back. Storage is still 4.6% above the five-year average after a small 23 billion cubic foot withdrawal, and output and LNG exports are near records.",
         "sources": [
           {
-            "name": "Reuters via Business Recorder, US natural gas futures ease, Dec 3, 2026",
-            "url": "https://www.brecorder.com/news/40451843/us-natural-gas-futures-ease"
+            "name": "FXEmpire, Natural gas faces supply surplus after failed $4 close, Dec 14, 2026",
+            "url": "https://www.fxempire.com/forecasts/article/natural-gas-faces-supply-surplus-after-failed-4-close-1652150"
+          },
+          {
+            "name": "World Today News, Natural gas futures surge nearly 9% despite 23 Bcf EIA draw, Dec 11, 2026",
+            "url": "https://www.world-today-news.com/natural-gas-futures-surge-nearly-9-despite-23-bcf-eia-draw/"
           }
         ]
       }
@@ -197,17 +201,17 @@
       "unit": "Index vs six major currencies",
       "what": "Measures the dollar against the euro, yen, pound and others. A stronger dollar makes imports cheaper for Americans and dollar debts heavier for other countries.",
       "context": {
-        "value": "105.49",
-        "label": "US dollar index, Dec 11, 2026",
-        "detail": "The dollar index slipped 0.17% on Friday but stays near its highs after the Fed raised rates to 4.00-4.25% and signaled more hikes in 2027, which keeps US yields above those abroad.",
+        "value": "105.75",
+        "label": "US dollar index, high of the week to Dec 11, 2026",
+        "detail": "The dollar index rose for an eighth straight week and touched its highest level since March 2025 after the Fed's rate rise, hitting 2026 lows for the euro, pound and Australian dollar. This week the European Central Bank, Bank of England and Bank of Japan are all expected to raise rates, which could narrow the gap that has favored the dollar.",
         "sources": [
           {
-            "name": "Rio Times, Global economy briefing, Dec 12, 2026",
-            "url": "https://www.riotimesonline.com/global-economy-briefing-december-12-2026"
+            "name": "TalkMarkets (Marc Chandler), Week ahead: ECB, BOE and BOJ to hike, Dec 12, 2026",
+            "url": "https://talkmarkets.com/article/week-ahead-ecb-boe-and-boj-to-hike-while-g20-may-give-trump-and-xi-opportunity-t"
           },
           {
-            "name": "FinancialMarkets.com, Saturday Review, Dec 12, 2026",
-            "url": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-0194"
+            "name": "Danske Research via FXStreet, Focus turns to European and Asian central banks, Dec 14, 2026",
+            "url": "https://www.fxstreet.com/analysis/focus-turns-to-european-and-asian-central-banks-with-more-hikes-expected-202612140701"
           }
         ]
       }
@@ -329,11 +333,15 @@
       "context": {
         "value": "57,564.61",
         "label": "Nikkei 225 close, Dec 11, 2026",
-        "detail": "The Nikkei fell 3.8%, with 207 of its 225 stocks down, as a global sell-off in AI-linked shares deepened on worries about how the AI build-out will be financed. Investors moved into safe Japanese government bonds, pushing the 10-year yield down to 2.52%, a seven-month low.",
+        "detail": "The Nikkei fell 3.8%, with 207 of its 225 stocks down, as a global sell-off in AI-linked shares deepened on worries about how the AI build-out will be financed. Investors moved into safe Japanese government bonds, pushing the 10-year yield down to 2.52%, a seven-month low. On Dec 14 the Bank of Japan's Tankan survey showed big manufacturers at their most optimistic since 1991, at +27, strengthening the case for a rate rise to 1.50% on Dec 18.",
         "sources": [
           {
             "name": "Reuters via Business Recorder, Nikkei tumbles nearly 4% as global AI stock rout deepens, Dec 12, 2026",
             "url": "https://www.brecorder.com/news/40453266/nikkei-tumbles-nearly-4pc-as-global-ai-stock-rout-deepens"
+          },
+          {
+            "name": "The Thursday Times, Japan's big manufacturers most confident since 1991, Dec 14, 2026",
+            "url": "https://thursdaytimes.com/2026/12/14/news/economy/japan-tankan-december-large-manufacturers-confidence-highest-since-1991/"
           }
         ]
       }

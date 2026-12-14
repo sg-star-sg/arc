@@ -2291,5 +2291,38 @@
         "url": "https://www.bls.gov/news.release/archives/realer_11102026.htm"
       }
     ]
+  },
+  {
+    "id": "businesssurveys",
+    "m": "economy",
+    "mod": "Cycles and crises",
+    "title": "Business surveys and diffusion indexes: how the Tankan and PMIs read the economy first",
+    "added": "2026-12-14",
+    "layers": [
+      "A business survey asks thousands of managers simple questions every month or quarter: are conditions good, normal or bad? Are orders, hiring and prices rising, flat or falling? The answers are boiled down into a diffusion index. The best known are Japan's Tankan, run by the Bank of Japan every quarter since 1957 and covering about 9,000 companies, and the purchasing managers' indexes (PMIs) published monthly for the US, Europe, China, India and most large economies. Because the answers arrive within days, these surveys are among the earliest readings of where an economy is heading, weeks or months before GDP, profits or official jobs figures.",
+      "There are two common formulas. The Tankan subtracts the share of firms saying conditions are bad from the share saying they are good, so the index runs from -100 to +100 and zero means optimists and pessimists balance. In December 2026 large manufacturers scored +27: a net 27 points more firms reported good conditions than bad. A PMI instead adds the share reporting 'better' to half the share reporting 'same', so it runs from 0 to 100 with 50 as the dividing line between expansion and contraction. A PMI of 52 does not mean output grew 2%. It means more firms grew than shrank, and the index says nothing about by how much. Surveys also split the answer into parts: new orders, which lead; employment; prices paid by firms, which hint at future inflation; and an outlook question about the coming quarter. The Tankan also asks for capital spending plans, the exchange rate firms are budgeting for, and how much inflation they expect.",
+      "Central banks and investors watch surveys because they answer the questions official data answers late. In December 2026, Japan's Tankan showed big manufacturers at their most upbeat since 1991, big firms planning 11.4% more investment, and companies still expecting 2.5% inflation a year out: three facts that told the Bank of Japan the economy could take another rate rise. Surveys can also mislead. They measure breadth, not size: if most firms grow a little while a few giants shrink sharply, the index can look healthy while output falls. Mood can run ahead of reality, especially after market swings. And the gap between the current reading and the outlook question often matters more than the level: the same Tankan showed firms expecting conditions to slip from +27 to +23 by March, a sign that managers saw the good times cooling.",
+      "Read surveys for direction and turning points, not precision. Watch the change over several releases, the new-orders and outlook components, and whether surveys from different sources agree. A survey at a record high is a reason to ask what could go wrong, not proof that profits will keep rising, because surveys tend to peak near the top of a cycle. For your own business, the same logic works: track the share of customers, suppliers or deals that are getting better versus worse, and you will often see a turn before it shows up in revenue.",
+      [
+        "Is this index a net balance (like the Tankan) or centered on 50 (like a PMI), and what does a change of a few points mean in each?",
+        "Are new orders and the outlook question moving the same way as the headline, or warning of a turn?",
+        "Do other surveys and hard data, such as factory output, exports and hiring, confirm what managers are saying?",
+        "Who is surveyed: big exporters, small domestic firms, factories or service companies, and whose mood matters for the investment you are looking at?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "The Thursday Times, Japan's big manufacturers most confident since 1991, Dec 14, 2026",
+        "url": "https://thursdaytimes.com/2026/12/14/news/economy/japan-tankan-december-large-manufacturers-confidence-highest-since-1991/"
+      },
+      {
+        "name": "FX Broker Trust, Japan Tankan: large manufacturer sentiment hits 35-year high, Dec 14, 2026",
+        "url": "https://www.fxbrokertrust.com/insights/japan-tankan-large-manufacturer-sentiment-hits-35year-high"
+      },
+      {
+        "name": "Trading Economics, Japan Tankan large manufacturing outlook, Dec 14, 2026",
+        "url": "https://tradingeconomics.com/japan/tankan-large-manufacturing-outlook"
+      }
+    ]
   }
 ]

@@ -3283,5 +3283,84 @@
         "url": "https://compoundingai.in/market-news/bel-q2-fy27-results-analysis"
       }
     ]
+  },
+  {
+    "ticker": "CIEN",
+    "name": "Ciena",
+    "country": "United States",
+    "sector": "Technology",
+    "theme": "Optical networks that link AI data centers to each other",
+    "what": "Ciena, based in Hanover, Maryland, makes the optical networking equipment, routing gear and software that carry data over fiber between data centers, cities and continents.",
+    "past": {
+      "label": "Revenue, fiscal 2026 (year to Oct 31, 2026)",
+      "value": "$6.47 B",
+      "detail": "Revenue rose 35.6% to $6.47 billion from $4.77 billion in fiscal 2025. GAAP net income rose to $848.6 million from $123.3 million, and adjusted operating margin widened to 19.6% from 11.2%."
+    },
+    "current": {
+      "label": "Revenue, Q4 fiscal 2026 (quarter to Oct 31, 2026)",
+      "value": "$1.80 B",
+      "growth": 33.0,
+      "detail": "Revenue rose 33.0% to $1.798 billion from $1.352 billion, with optical networking up to $1.30 billion. GAAP net income was $213.7 million against $19.5 million a year earlier. A larger-than-expected inventory charge cut gross margin by about 3.4 points, to 40.5% on a GAAP basis and 41.5% adjusted, both lower than a year earlier."
+    },
+    "future": {
+      "label": "Company outlook, fiscal 2027 (year to Oct 2027)",
+      "value": "$8.6 B ± $0.2 B",
+      "detail": "Ciena raised its fiscal 2027 revenue outlook to $8.6 billion, plus or minus $200 million, with adjusted gross margin of about 46% and adjusted operating margin of about 27%. It guided to fiscal Q1 revenue of $1.85 billion, plus or minus $50 million. It ended the year with a backlog of $10.9 billion, more than double a year earlier, and announced a new buyback authorization of up to $5 billion."
+    },
+    "drivers": [
+      "AI builders linking data centers across regions, which needs high-capacity optical links",
+      "Direct sales to cloud companies, which grew nearly 68% in the quarter",
+      "A $10.9 billion backlog, more than twice last year's",
+      "Operating leverage: adjusted operating margin rose to 18.3% in Q4 from 13.2%"
+    ],
+    "risks": [
+      "Two customers made up about 42% of Q4 revenue, so a pause by either would hurt",
+      "Supply shortages limit how fast it can ship; its CFO does not expect supply and demand to balance before 2028",
+      "The inventory charge on older product lines cut Q4 gross margin, and the stock fell about 12% on results day",
+      "Long-term debt rose to $3.23 billion from $1.52 billion after it issued convertible notes",
+      "Its growth rides on AI spending, which came under doubt during the December 2026 AI selloff"
+    ],
+    "watch": [
+      "Whether Q1 revenue lands near $1.85 billion and adjusted gross margin in the 44-45% range",
+      "Progress on new supplier capacity, which Ciena says should add revenue in the second half of fiscal 2027",
+      "Backlog and the share of revenue from its two largest customers",
+      "How much of the $5 billion buyback it actually uses"
+    ],
+    "why": "AI models are now trained and served across clusters of data centers spread over many miles, and the fiber links between them run on optical gear like Ciena's. Revenue grew 33% in its latest quarter and 35.6% for the year, profit rose roughly sevenfold, and its backlog doubled to $10.9 billion. Its main constraint is not demand but getting enough parts to build what customers have ordered.",
+    "expect": {
+      "company": [
+        "Fiscal Q1 2027 revenue of $1.85 billion ± $50 million (Dec 10, 2026)",
+        "Fiscal Q1 adjusted gross margin of 44-45% and adjusted operating margin of 22-23% (Dec 10, 2026)",
+        "Fiscal 2027 revenue of $8.6 billion ± $200 million, adjusted gross margin of about 46% and adjusted operating margin of about 27% (Dec 10, 2026)",
+        "Fiscal 2029 revenue target of about $14 billion maintained (Dec 10, 2026, per Stock Analysis)"
+      ],
+      "analysts": [
+        "Analysts expected Q4 adjusted EPS of $2.08 on revenue of $1.76 billion (S&P Global consensus, per Stock Analysis, Dec 10, 2026); Ciena reported $1.89 on $1.80 billion"
+      ]
+    },
+    "scenarios": {
+      "bull": "New supplier capacity arrives on time, Ciena ships more of its backlog, and margins rise toward its fiscal 2027 targets as the inventory charge fades.",
+      "base": "Revenue grows with the AI build-out but stays limited by parts supply, with margins improving gradually and customer concentration staying high.",
+      "bear": "One of its two largest customers slows spending, supply shortages persist longer than expected, or further inventory charges keep margins below guidance."
+    },
+    "updated": "2026-12-14",
+    "radar": {
+      "added": "2026-12-14",
+      "why": "Ciena's revenue rose 33% to $1.80 billion in the quarter to Oct 31, 2026, its backlog more than doubled to $10.9 billion, and it raised its fiscal 2027 revenue outlook to $8.6 billion as AI companies link data centers across long distances."
+    },
+    "sources": [
+      {
+        "name": "Ciena, Reports fiscal fourth quarter 2026 and year-end financial results (SEC 8-K Exhibit 99.1), Dec 10, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm"
+      },
+      {
+        "name": "Stock Analysis, Ciena raises fiscal 2027 revenue outlook to $8.6B as inventory charge cuts Q4 margin, Dec 10, 2026",
+        "url": "https://stockanalysis.com/news/ciena-q4-fy2026-earnings-raises-outlook/"
+      },
+      {
+        "name": "SDxCentral, AI demand drives Ciena revenue growth but $10.9B backlog sees supply chain pressures mount, Dec 2026",
+        "url": "https://www.sdxcentral.com/news/ai-demand-drives-ciena-revenue-growth-but-109b-backlog-sees-supply-chain-pressures-mount/"
+      }
+    ]
   }
 ]
