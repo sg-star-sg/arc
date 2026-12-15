@@ -2324,5 +2324,46 @@
         "url": "https://tradingeconomics.com/japan/tankan-large-manufacturing-outlook"
       }
     ]
+  },
+  {
+    "id": "investmentled",
+    "m": "world",
+    "mod": "Money and power",
+    "title": "Investment-led growth: what happens when a country builds more than it buys",
+    "added": "2026-12-15",
+    "layers": [
+      "Every economy splits what it produces between buying things now (consumption) and building things for later (investment in factories, homes, roads and machines). Most rich countries lean heavily on households: consumption is around 60-70% of GDP in the US and Europe, and about 63% on average worldwide. China is the great exception. Its households account for only about 40% of GDP, while fixed investment makes up roughly another 40%. That is called investment-led growth. It can lift a poor country quickly, because the first highways, ports and power plants are enormously useful. The hard part is what comes next, a shift toward household spending that economists call rebalancing.",
+      "The engine runs on savings. Chinese households save roughly 25-30% of their disposable income, about ten times the US rate, and money that is saved can be lent to developers, factories and local governments to build. Two things can then go wrong. First, returns fade. The first bridge across a river transforms a town; the fifth saves a few people a few minutes, yet both count the same in GDP on the day they are built, and the debt behind them stays. Second, extra factories make more than people at home can buy. The surplus has to be sold abroad or sold cheaper, so weak home demand shows up as rising exports and falling margins. A simple identity captures it: a country's trade surplus equals its savings minus its investment. If investment falls and households do not save less, the surplus must grow. China in 2026 fits the pattern: investment fell 8.9% in the first 11 months, retail sales grew 0.5% in November, and the trade surplus reached $1.16 trillion. Rising import prices and an AI-driven chip boom are also moving those trade numbers, so the identity explains the direction, not every dollar.",
+      "Why not simply tell people to spend? Because high saving is a sensible response to risk. Families save more when pensions and health cover are thin, when jobs feel uncertain, and when their main asset is losing value. In China wealth is concentrated in property, and falling home prices make owners feel poorer even if their pay has not changed. About 300 million migrant workers are also shut out of many city benefits by the household registration system, known as hukou. Subsidies for new appliances can pull purchases forward, but they do not remove the reason for saving. The arithmetic is slow too. Economist Stephen Roach calculates that lifting consumption from 40% to 50% of GDP by 2035 would take a gain of about 0.87 percentage points every year. There is also a trap: consumption's share can rise simply because investment collapses. That makes the ratio look healthier while the economy gets weaker. Good rebalancing means household spending speeds up, not only that building slows down.",
+      "Ask where growth comes from before you trust the growth rate. The same 4.6% can come from confident households, from debt-funded building or from selling to foreigners, and each has a different weak point: household debt, wasted projects, or trade barriers. For an investor, a fast-growing country does not guarantee good returns, because overbuilding can destroy profits even as output rises. Check whether companies there earn more per share, not only whether they produce more. For a business owner, the same logic applies inside your own company. Spending on equipment, stock or a bigger space is only growth if customers show up to use it, and capacity built ahead of demand usually ends in discounts.",
+      [
+        "What share of this country's growth comes from households, from investment and from trade, and which is shrinking?",
+        "If consumption's share is rising, is it because people are spending more or because investment is falling?",
+        "Where will the extra output go if home demand stays weak, and which companies or countries will compete with it?",
+        "In my own business, what evidence of demand do I have before I add capacity?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Basilinna Institute, China's consumer economy: the next phase of competition, May 11, 2026",
+        "url": "https://www.basilinna.com/insights/chinas-consumer-economy-the-next-phase-of-competition-part-one"
+      },
+      {
+        "name": "Stephen Roach, The math of China's consumer-led rebalancing, Oct 3, 2025",
+        "url": "https://stephenroach.substack.com/p/the-math-of-chinas-consumer-led-rebalancing"
+      },
+      {
+        "name": "AFP via Free Malaysia Today, China retail, industrial figures miss forecasts in November, Dec 15, 2026",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/china-retail-industrial-figures-miss-forecasts-in-november"
+      },
+      {
+        "name": "AP via KRCG, China's trade surplus is on track for a record year as November exports soar, Dec 8, 2026",
+        "url": "https://krcgtv.com/news/nation-world/chinas-trade-surplus-is-on-track-for-a-record-year-as-november-exports-soar"
+      },
+      {
+        "name": "Reuters via AsiaOne, China's new home prices fall again in November despite big-city gains, Dec 15, 2026",
+        "url": "https://www.asiaone.com/money/chinas-new-home-prices-fall-again-november-despite-big-city-gains"
+      }
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "assets": [
     {
       "id": "gold",
@@ -13,17 +13,17 @@
         "code": "XAU"
       },
       "context": {
-        "value": "$3,727.10/oz",
-        "label": "Gold, Kitco PM spot, Dec 11, 2026",
-        "detail": "Gold rose about 1.2% on Friday after falling nearly 4% on Thursday's broad selloff, having touched $3,640.99, its lowest since Dec 4; a hawkish Fed and a strong dollar have weighed on it.",
+        "value": "$3,665.98/oz",
+        "label": "Gold spot, Dec 14, 2026",
+        "detail": "Gold fell about 1.7% as the dollar index climbed to a 21-month high and the Fed's forecasts pointed to at least two more rate rises in 2027, which makes a metal that pays no interest less attractive.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market at close, December 11, 2026, Dec 12, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week"
+            "name": "MetalCharts, Metals market report, Dec 14, 2026",
+            "url": "https://metalcharts.org/market-report/2026-12-14"
           },
           {
-            "name": "Rio Times, Global economy briefing, Dec 12, 2026",
-            "url": "https://www.riotimesonline.com/global-economy-briefing-december-12-2026"
+            "name": "Investrade, Market review: December 14, 2026",
+            "url": "https://investrade.com/market-review-december-14-2026/"
           }
         ]
       }
@@ -40,17 +40,17 @@
         "code": "XAG"
       },
       "context": {
-        "value": "about $42.75/oz",
-        "label": "Silver, Dec 11, 2026",
-        "detail": "Silver fell another 3.6% and was down about 10% from peak to trough this week, hit by the stronger dollar and expectations of higher interest rates.",
+        "value": "$41.96/oz",
+        "label": "Silver spot, Dec 14, 2026",
+        "detail": "Silver fell about 4.3% in a day, more than twice gold's drop, as a stronger dollar and expectations of higher rates weighed on precious metals. An ounce of gold now buys about 87 ounces of silver.",
         "sources": [
           {
-            "name": "IC Markets, Global markets slide as Wall Street suffers sharp losses, Dec 11, 2026",
-            "url": "https://www.ic.com/blog/global-markets-slide-as-wall-street-suffers-sharp-losses-11th-december-2026-ic/"
+            "name": "MetalCharts, Metals market report, Dec 14, 2026",
+            "url": "https://metalcharts.org/market-report/2026-12-14"
           },
           {
-            "name": "Saxo Bank, Market Quick Take: Nosedive in global risk sentiment continues, Dec 11, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026"
+            "name": "Investrade, Market review: December 14, 2026",
+            "url": "https://investrade.com/market-review-december-14-2026/"
           }
         ]
       }
@@ -67,13 +67,17 @@
         "code": "XPT"
       },
       "context": {
-        "value": "below $1,300/oz",
-        "label": "Platinum futures, Dec 10, 2026",
-        "detail": "Platinum slipped below $1,300 an ounce toward its lowest since June 2025 after the Fed raised rates and signaled more hikes in 2027, which raises the cost of holding a metal that pays no interest. The World Platinum Investment Council also raised its 2026 surplus forecast to 468,000 ounces.",
+        "value": "$1,286.64/oz",
+        "label": "Platinum spot, Dec 14, 2026",
+        "detail": "Platinum fell about 2% alongside gold and silver after trading between $1,276 and $1,318 during the day, with the dollar at a 21-month high.",
         "sources": [
           {
-            "name": "Trading Economics, Platinum pressured near 16-month lows, Dec 10, 2026",
-            "url": "https://tradingeconomics.com/commodity/platinum/news/608476"
+            "name": "MetalCharts, Metals market report, Dec 14, 2026",
+            "url": "https://metalcharts.org/market-report/2026-12-14"
+          },
+          {
+            "name": "Investrade, Market review: December 14, 2026",
+            "url": "https://investrade.com/market-review-december-14-2026/"
           }
         ]
       }
@@ -86,17 +90,21 @@
       "unit": "US$ per pound (futures)",
       "what": "The metal of wiring, grids, motors and data centers. Its price is read as a gauge of global industrial demand, especially China's.",
       "context": {
-        "value": "$12,007/t",
-        "label": "LME official cash copper, Dec 11, 2026",
-        "detail": "Copper fell 2.1% from $12,270 the day before, in a week when a broad selloff hit industrial stocks such as Caterpillar after a large AI data center project was paused for lack of financing.",
+        "value": "$5.30/lb",
+        "label": "COMEX copper futures, Dec 14, 2026",
+        "detail": "Copper fell about 1.8%, and a US fund that tracks copper futures closed at its lowest in at least 12 months, 24% below its September high. The stronger dollar, higher interest rates and doubts about AI spending weighed on it, and China then reported a deeper fall in investment on Dec 15.",
         "sources": [
           {
-            "name": "MeltValue, LME official prices, Dec 11, 2026",
-            "url": "https://meltvalue.com/lme-prices"
+            "name": "MetalCharts, Metals market report, Dec 14, 2026",
+            "url": "https://metalcharts.org/market-report/2026-12-14"
           },
           {
-            "name": "FinancialMarkets.com, Saturday Review, Dec 12, 2026",
-            "url": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-0194"
+            "name": "Rio Times, Copper fund falls 3.1% to a 12-month low, Dec 14, 2026",
+            "url": "https://www.riotimesonline.com/copper-markets-latam-monday-december-14-2026"
+          },
+          {
+            "name": "AFP via Free Malaysia Today, China retail, industrial figures miss forecasts in November, Dec 15, 2026",
+            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/china-retail-industrial-figures-miss-forecasts-in-november"
           }
         ]
       }
@@ -159,17 +167,17 @@
       "unit": "Yield, %",
       "what": "The interest rate the US government pays to borrow for ten years. It sets the tone for mortgage rates and for how much investors pay for stocks.",
       "context": {
-        "value": "about 4.94%",
-        "label": "US 10-year Treasury yield, Dec 10, 2026 (early trading)",
-        "detail": "The 10-year yield eased about 4 basis points after the Fed raised rates to 4.00-4.25%, while the 2-year sat just below 4.79%, leaving the gap between them at 16 basis points, the narrowest since late 2024. November CPI was due at 8:30 a.m. ET on Dec 10.",
+        "value": "4.86%",
+        "label": "US 10-year Treasury yield, Dec 14, 2026",
+        "detail": "The 10-year yield slipped about 2 basis points as stocks fell, less than a week after the Fed raised rates by a quarter point. The Fed's forecasts point to at least two more rises in 2027.",
         "sources": [
           {
-            "name": "Saxo Bank, Market Quick Take: FOMC makes few waves, US CPI on tap, Dec 10, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
+            "name": "Investrade, Market review: December 14, 2026",
+            "url": "https://investrade.com/market-review-december-14-2026/"
           },
           {
-            "name": "Tickmill, Daily market outlook, Dec 10, 2026",
-            "url": "https://www.tickmill.com/blog/daily-market-outlook-december-10-2026"
+            "name": "Yahoo Finance, Stock market today, Dec 14, 2026",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
           }
         ]
       }
@@ -262,17 +270,21 @@
       "unit": "Index points",
       "what": "500 large US companies weighted by size. The benchmark most US investors measure themselves against.",
       "context": {
-        "value": "7,066.17",
-        "label": "S&P 500 close, Dec 11, 2026",
-        "detail": "The index rose 0.28% on Friday but lost 3.2% for the week after Thursday's 2.9% drop, driven by Nvidia's warning about its AI partners' financing, the Fed's rate hike and paused data center projects.",
+        "value": "6,984.58",
+        "label": "S&P 500 close, Dec 14, 2026",
+        "detail": "The index fell 1.15% and is about 10% below its October 6 high after three losing months in a row. Nvidia dropped 3.1% as doubts about how the AI build-out is being financed continued.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market at close, December 11, 2026, Dec 12, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week"
+            "name": "Yahoo Finance, Stock market today, Dec 14, 2026",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
           },
           {
-            "name": "The Motley Fool, Stock market today, Dec 11: Broadcom jumps nearly 9% as Nasdaq bounces, Dec 11, 2026",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+            "name": "Investrade, Market review: December 14, 2026",
+            "url": "https://investrade.com/market-review-december-14-2026/"
+          },
+          {
+            "name": "Share Talk, What happened overnight, Dec 15, 2026",
+            "url": "https://www.share-talk.com/what-happened-overnight-tuesday-15th-december-2026/"
           }
         ]
       }
@@ -285,17 +297,17 @@
       "unit": "Index points",
       "what": "Heavy in technology and AI companies, so it moves more than the S&P 500.",
       "context": {
-        "value": "23,587.96",
-        "label": "Nasdaq Composite close, Dec 11, 2026",
-        "detail": "The Nasdaq rebounded 1.09% on Friday as chip stocks rose 4.2%, led by Broadcom's near 9% gain on a raised AI sales outlook, but it still fell 2.5% for the week.",
+        "value": "23,308.75",
+        "label": "Nasdaq Composite close, Dec 14, 2026",
+        "detail": "The Nasdaq fell 1.18% as an early gain faded and tech stocks slid ahead of Oracle's results. After the close Oracle reported 38% revenue growth but a $24.4 billion quarterly cash outflow after capital spending.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market at close, December 11, 2026, Dec 12, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week"
+            "name": "Yahoo Finance, Stock market today, Dec 14, 2026",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
           },
           {
-            "name": "The Motley Fool, Stock market today, Dec 11: Broadcom jumps nearly 9% as Nasdaq bounces, Dec 11, 2026",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+            "name": "Oracle, Q2 fiscal 2027 results, Dec 14, 2026",
+            "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
           }
         ]
       }
@@ -331,17 +343,17 @@
       "unit": "Index points",
       "what": "225 large Japanese companies. Moves with the yen, exports and chip stocks.",
       "context": {
-        "value": "57,564.61",
-        "label": "Nikkei 225 close, Dec 11, 2026",
-        "detail": "The Nikkei fell 3.8%, with 207 of its 225 stocks down, as a global sell-off in AI-linked shares deepened on worries about how the AI build-out will be financed. Investors moved into safe Japanese government bonds, pushing the 10-year yield down to 2.52%, a seven-month low. On Dec 14 the Bank of Japan's Tankan survey showed big manufacturers at their most optimistic since 1991, at +27, strengthening the case for a rate rise to 1.50% on Dec 18.",
+        "value": "58,198.21",
+        "label": "Nikkei 225 close, Dec 15, 2026",
+        "detail": "The Nikkei fell 0.83% after Wall Street's drop, with SoftBank and chip-tester maker Advantest among the stocks lower during the day.",
         "sources": [
           {
-            "name": "Reuters via Business Recorder, Nikkei tumbles nearly 4% as global AI stock rout deepens, Dec 12, 2026",
-            "url": "https://www.brecorder.com/news/40453266/nikkei-tumbles-nearly-4pc-as-global-ai-stock-rout-deepens"
+            "name": "EconoTimes, South Korea's KOSPI closes at 5,008.98 after 2.38% drop, Dec 15, 2026",
+            "url": "https://econotimes.com/South-Korea-s-KOSPI-Closes-at-5-008-98-After-2-38-Drop-1786653"
           },
           {
-            "name": "The Thursday Times, Japan's big manufacturers most confident since 1991, Dec 14, 2026",
-            "url": "https://thursdaytimes.com/2026/12/14/news/economy/japan-tankan-december-large-manufacturers-confidence-highest-since-1991/"
+            "name": "Share Talk, What happened overnight, Dec 15, 2026",
+            "url": "https://www.share-talk.com/what-happened-overnight-tuesday-15th-december-2026/"
           }
         ]
       }
@@ -354,17 +366,17 @@
       "unit": "Index points",
       "what": "30 large companies on the Bombay Stock Exchange, a gauge of India's fast-growing economy.",
       "context": {
-        "value": "84,605.19",
-        "label": "BSE Sensex close, Dec 11, 2026 (Nifty 50: 25,921.80)",
-        "detail": "The Sensex rose 765 points, or 0.9%, recovering more than 1,200 points from its low of the day, as banks and carmakers led and Brent crude fell on hopes of Middle East de-escalation. India drew money rotating out of AI-linked tech markets elsewhere in Asia.",
+        "value": "84,459.91",
+        "label": "BSE Sensex close, Dec 15, 2026 (Nifty 50: 25,900.60)",
+        "detail": "The Sensex slipped 0.17% in a narrow range, with private banks down and carmakers up, even after India signed an interim trade agreement with the US that sets a 17% tariff on its exports.",
         "sources": [
           {
-            "name": "Free Press Journal, Sensex settles 765 points higher, Nifty closes above 25,900, Dec 11, 2026",
-            "url": "https://freepressjournal.in/business/sensex-settles-765-points-higher-nifty-closes-above-25900-as-banking-stocks-fuel-market-recovery"
+            "name": "Kotak Neo, Closing bell, Dec 15, 2026",
+            "url": "https://www.kotakneo.com/news/market-news/closing-bell-15-december-2026-bse-sensex-and-nifty-50-end-in-negative-broader-markets-finish-mixed/"
           },
           {
-            "name": "HDFC Sky, Market close report Dec 11, 2026",
-            "url": "https://hdfcsky.com/news/market-close-report-today-december-11-2026-sensex-nifty-stage-strong-recovery-amid-ai-rotation-oil-slide"
+            "name": "Business Standard, Stock market live, Dec 15, 2026",
+            "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
           }
         ]
       }
@@ -377,13 +389,17 @@
       "unit": "Index points",
       "what": "Korea's main index, dominated by chipmakers such as Samsung and SK Hynix, so it swings with the AI chip cycle.",
       "context": {
-        "value": "5,064.32",
-        "label": "KOSPI close, Dec 11, 2026",
-        "detail": "The Kospi fell 5.36% as chipmakers led the slide: SK hynix dropped 8.12% and Samsung Electronics 5.89%, and the exchange briefly paused program selling. Taiwan's Taiex fell 5.31% the same day as the AI chip sell-off spread through Asia.",
+        "value": "5,008.98",
+        "label": "KOSPI close, Dec 15, 2026",
+        "detail": "The Kospi fell 2.38%, holding just above 5,000, as SK hynix lost about 3% and Samsung Electronics about 2% after another weak day for US tech stocks.",
         "sources": [
           {
-            "name": "The Kopi Notes, The Asia Wire: Kospi sinks 5.36%, Taiex 5.31%, Dec 12, 2026",
-            "url": "https://thekopinotesasia.substack.com/p/asia-wire-2026-12-12"
+            "name": "EconoTimes, South Korea's KOSPI closes at 5,008.98 after 2.38% drop, Dec 15, 2026",
+            "url": "https://econotimes.com/South-Korea-s-KOSPI-Closes-at-5-008-98-After-2-38-Drop-1786653"
+          },
+          {
+            "name": "Share Talk, What happened overnight, Dec 15, 2026",
+            "url": "https://www.share-talk.com/what-happened-overnight-tuesday-15th-december-2026/"
           }
         ]
       }
@@ -400,13 +416,13 @@
         "code": "bitcoin"
       },
       "context": {
-        "value": "about $46,550",
-        "label": "Bitcoin, Dec 11, 2026 (about 05:00 CET)",
-        "detail": "Bitcoin slipped below $47,000 as the AI-led selloff spread: BlackRock's bitcoin ETF fell 5.7% on Dec 10 and Strategy dropped 8%, while the FDIC issued a final stablecoin rule ahead of the GENIUS Act taking effect in January.",
+        "value": "about $44,000",
+        "label": "Bitcoin, Dec 15, 2026 (1:30 a.m. ET)",
+        "detail": "Bitcoin fell about 7% in 24 hours to its lowest in nine days. Analysts pointed to the Fed's outlook for more rate rises, forced selling of borrowed bets, and investors selling losers before year-end to cut their tax bills.",
         "sources": [
           {
-            "name": "Saxo Bank, Market Quick Take: Nosedive in global risk sentiment continues, Dec 11, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026"
+            "name": "The Block, Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting, Dec 15, 2026",
+            "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
           }
         ]
       }

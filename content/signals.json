@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026-12-15-china-investment-falls-8-9",
+    "date": "2026-12-15",
+    "kind": "Signal",
+    "m": "world",
+    "title": "China's investment slump deepens as shoppers barely spend more",
+    "stat": "-8.9%",
+    "statLabel": "China fixed-asset investment, January-November 2026 vs a year earlier (Jan-Oct: -8.1%)",
+    "body": "Spending on factories, roads and buildings in China fell 8.9% in the first 11 months of 2026, a steeper drop than the 8.1% fall through October, and real estate development investment fell 22.1%. Shoppers are not filling the gap: retail sales rose just 0.5% in November from a year earlier, below the 0.8% economists expected, and factory output growth slowed to 4.6%. New home prices slipped another 0.1% in the month and are 2.2% lower than a year ago, though prices in the largest cities rose. What is holding growth up is selling abroad: November exports jumped 30.2%, and the trade surplus for the first 11 months reached $1.16 trillion.",
+    "why": "When a country makes far more than its own people buy, the extra goods go abroad, which can mean cheaper products for you, tougher competition if you sell something China also makes, and more tariff fights. Weak building in China also matters for anyone holding miners, commodity funds, luxury brands or emerging-market funds, since all of them lean on Chinese demand. An official cited by state media expects growth of about 4.6% this year, so look at where the growth comes from as well as how big it is.",
+    "lessons": [
+      "investmentled",
+      "gdpinside",
+      "uschina"
+    ],
+    "sources": [
+      {
+        "name": "AFP via Free Malaysia Today, China retail, industrial figures miss forecasts in November, Dec 15, 2026",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/china-retail-industrial-figures-miss-forecasts-in-november"
+      },
+      {
+        "name": "Global Times, China's January-November economic data (National Bureau of Statistics), Dec 15, 2026",
+        "url": "https://www.globaltimes.cn/page/202612/1376277.shtml"
+      },
+      {
+        "name": "Reuters via AsiaOne, China's new home prices fall again in November despite big-city gains, Dec 15, 2026",
+        "url": "https://www.asiaone.com/money/chinas-new-home-prices-fall-again-november-despite-big-city-gains"
+      },
+      {
+        "name": "AP via KRCG, China's trade surplus is on track for a record year as November exports soar, Dec 8, 2026",
+        "url": "https://krcgtv.com/news/nation-world/chinas-trade-surplus-is-on-track-for-a-record-year-as-november-exports-soar"
+      }
+    ]
+  },
+  {
     "id": "2026-12-14-japan-factory-mood-1991-high",
     "date": "2026-12-14",
     "kind": "Signal",

@@ -3362,5 +3362,88 @@
         "url": "https://www.sdxcentral.com/news/ai-demand-drives-ciena-revenue-growth-but-109b-backlog-sees-supply-chain-pressures-mount/"
       }
     ]
+  },
+  {
+    "ticker": "LYC",
+    "yahoo": "LYC.AX",
+    "name": "Lynas Rare Earths",
+    "country": "Australia",
+    "sector": "Materials",
+    "theme": "Rare earths mined and refined outside China",
+    "what": "Lynas mines rare earths at Mt Weld in Western Australia and refines them in Kalgoorlie and Malaysia into the materials used in powerful magnets for electric cars, wind turbines, robots and defense equipment.",
+    "past": {
+      "label": "Revenue, fiscal 2026 (year to June 30, 2026)",
+      "value": "A$977.9 M",
+      "detail": "Revenue rose 76% from A$556.5 million. Net profit rose to A$222.4 million from A$8.0 million, and EBITDA rose to A$386.0 million from A$101.2 million. It produced 7,260 tonnes of NdPr, the key magnet material, up 11%."
+    },
+    "current": {
+      "label": "Gross sales revenue, Q1 fiscal 2027 (quarter to Sept 30, 2026, unaudited)",
+      "value": "A$310.1 M",
+      "growth": 55.0,
+      "detail": "Sales revenue rose 55% from A$200.2 million, the highest since the June quarter of 2022. Price did the work: the average selling price rose to a record A$102.1 per kg from A$54.3, while the volume sold fell about 18% to 3,039 tonnes. NdPr output was 2,082 tonnes, up from 2,003. Cash and short-term deposits were A$1.21 billion."
+    },
+    "future": {
+      "label": "Company plans: expanded heavy rare earths plant in Malaysia",
+      "value": "about A$294 M",
+      "detail": "Lynas expects first gadolinium output from the expansion in early fiscal 2028 and yttrium in early 2028; the cost estimate rose from about A$180 million. It also agreed on Oct 1, 2026 to acquire Meteoric Resources, owner of the Caldeira project in Brazil, in an all-share deal that still needs approvals. A Japanese partner has a firm commitment to take 5,000 tonnes of NdPr a year under an agreement running to 2038. The quarterly report gives no numeric production or sales guidance."
+    },
+    "drivers": [
+      "Buyers paying more for supply from outside China",
+      "Floor-price agreements that now cover more than half of its production, including US$110 per kg of NdPr with its Japanese partner",
+      "New heavy rare earth products: dysprosium and terbium since 2025, samarium since March 2026",
+      "Government support: a letter of intent for about US$96 million of sales over four years to US industry"
+    ],
+    "risks": [
+      "Recent growth came from price, not volume, and rare earth prices swing sharply",
+      "Maintenance and power-grid work will shut its Malaysian plant for about a month and Kalgoorlie for about two weeks in the December 2026 quarter, cutting output",
+      "The cost of the heavy rare earths expansion has risen about 63%",
+      "It has an interim CEO after Amanda Lacaze retired in June 2026",
+      "Its Malaysian operating licence, renewed for 10 years in March 2026, comes with conditions",
+      "New shares issued in fiscal 2026, and more if the Meteoric deal closes, dilute existing owners"
+    ],
+    "watch": [
+      "How far December-quarter output falls during the shutdowns, and how fast it recovers",
+      "The average selling price compared with A$102.1 per kg",
+      "Approvals for the Meteoric deal in Brazil",
+      "The choice of a permanent CEO"
+    ],
+    "why": "Carmakers, defense suppliers and governments want magnet materials that do not depend on China, and Lynas is one of the few companies that already mines and refines them at scale elsewhere. Its average selling price rose 88% in a year, which took annual profit from A$8.0 million to A$222.4 million. Much of a higher price falls straight to profit because mining and refining costs rise far less, and the same effect works in reverse when prices fall.",
+    "expect": {
+      "company": [
+        "Lower production in the December 2026 quarter because of planned shutdowns in Malaysia and Kalgoorlie (Oct 29, 2026)",
+        "First gadolinium from the expanded heavy rare earths plant in early fiscal 2028, yttrium in early 2028 (Aug 26, 2026)"
+      ],
+      "analysts": [
+        "September-quarter revenue came in 18.2% below a Visible Alpha consensus estimate, according to Bushletter citing Reuters (Oct 30, 2026)"
+      ]
+    },
+    "scenarios": {
+      "bull": "Buyers keep paying a premium for non-Chinese supply, the plants return from maintenance at higher output, and the new heavy rare earth products find contracted customers.",
+      "base": "Prices stay supported by floor agreements, volumes grow unevenly as plants are upgraded, and large projects absorb much of the cash.",
+      "bear": "China's supply pushes prices down, shutdowns or licence conditions limit output, or project costs rise again."
+    },
+    "updated": "2026-12-15",
+    "radar": {
+      "added": "2026-12-15",
+      "why": "Lynas's sales revenue rose 55% to A$310.1 million in the September 2026 quarter as its average selling price hit a record A$102.1 per kg, and floor-price agreements now cover more than half of its production. It is a quieter supplier behind electric cars, robots and defense equipment."
+    },
+    "sources": [
+      {
+        "name": "Lynas Rare Earths, Quarterly report for the quarter ended September 30, 2026 (ASX), Oct 29, 2026",
+        "url": "https://announcements.asx.com.au/asxpdf/20261029/pdf/075xzndxqk7000.pdf"
+      },
+      {
+        "name": "Lynas Rare Earths, Appendix 4E and 2026 annual report (ASX), Aug 26, 2026",
+        "url": "https://announcements.asx.com.au/asxpdf/20260826/pdf/0737nx07s3tnf7.pdf"
+      },
+      {
+        "name": "Rare Earth Exchanges, Lynas FY26 results and HRE capex escalation, Aug 2026",
+        "url": "https://rareearthexchanges.com/news/lynas-fy26-profit-hre-capex-escalation/"
+      },
+      {
+        "name": "Bushletter, Record rare earth prices lift Lynas revenue 55 per cent, Oct 30, 2026",
+        "url": "https://www.bushletter.com/lynas-record-rare-earth-prices-lift-revenue-55-per-cent/"
+      }
+    ]
   }
 ]
