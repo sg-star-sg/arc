@@ -1,5 +1,43 @@
 [
   {
+    "id": "2026-12-16-circuit-board-prices-jump-31",
+    "date": "2026-12-16",
+    "kind": "Signal",
+    "m": "economy",
+    "title": "Circuit board prices jump 31% in a month as AI demand bites",
+    "stat": "+31.2%",
+    "statLabel": "US producer prices for printed circuit assemblies, boards and modules, November 2026 vs October",
+    "body": "Overall US producer prices slipped 0.1% in November because gasoline fell, but prices excluding food and energy rose 0.4%, double the 0.2% economists expected. Electronics stood out: circuit board assemblies jumped 31.2% in one month, servers 18.8% and computers 6.3%, leaving computer prices 29.4% higher than a year ago, the biggest yearly rise in records back to 1991. Goldman Sachs says supply is tight for the high-end boards used to make AI chips, though not for the simpler ones in consumer PCs and phones. Circuit board makers' bookings rose 56.1% through September from a year earlier while shipments rose only 13.3%, and an industry association sees no real relief before mid-2028.",
+    "why": "Higher factory prices do not always reach shoppers, and one supply chain professor puts the delay at six months to a year, so laptops and other electronics could still get dearer in 2027. If you run a business, get quotes early for computers and servers. Stubborn core prices also feed rate expectations: futures put the odds of another Fed rise in January at about 83%. For investors, a bulging order book is not the same as lasting demand, because buyers often over-order when they fear running out.",
+    "lessons": [
+      "bullwhip",
+      "producerprices",
+      "passthrough"
+    ],
+    "sources": [
+      {
+        "name": "TheStreet Pro, Hot core producer prices give Fed no reason to pause, Dec 15, 2026",
+        "url": "https://pro.thestreet.com/market-commentary/hot-core-producer-prices-give-fed-no-reason-to-pause"
+      },
+      {
+        "name": "Axios, AI inflation and printed circuit boards, Dec 16, 2026",
+        "url": "https://www.axios.com/2026/12/16/ai-inflation-printed-circuit"
+      },
+      {
+        "name": "Notebookcheck, PCB crisis could rival the 2021 chip shortfall, Nov 19, 2026",
+        "url": "https://www.notebookcheck.net/One-more-shortage-is-looming-PCB-crisis-could-rival-the-2021-chip-shortfall.1454765.0.html"
+      },
+      {
+        "name": "Axios, Circuit boards, AI and Iran: why inflation could get worse, Aug 18, 2026",
+        "url": "https://www.axios.com/2026/08/18/circuit-board-inflation-ai-iran"
+      },
+      {
+        "name": "Kalkine, How did AI hardware stocks react as PPI showed computer prices up 6.3%, Dec 2026",
+        "url": "https://kalkine.com/news/technology/how-did-ai-hardware-stocks-react-as-ppi-showed-computer-prices-up-63-and-components-up-123"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-china-investment-falls-8-9",
     "date": "2026-12-15",
     "kind": "Signal",

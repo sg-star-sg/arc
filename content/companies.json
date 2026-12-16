@@ -3445,5 +3445,79 @@
         "url": "https://www.bushletter.com/lynas-record-rare-earth-prices-lift-revenue-55-per-cent/"
       }
     ]
+  },
+  {
+    "ticker": "ATS",
+    "yahoo": "ATS.VI",
+    "name": "AT&S",
+    "country": "Austria",
+    "sector": "Technology",
+    "theme": "High-end circuit boards and the substrates that connect AI chips",
+    "what": "AT&S makes advanced printed circuit boards and IC substrates, the layered bases that connect a processor to the rest of a computer, for AI data centers, phones, cars, aircraft and medical devices.",
+    "past": {
+      "label": "Revenue, fiscal 2025/26 (year to March 31, 2026)",
+      "value": "€1.79 B",
+      "detail": "Revenue rose 12.7% from €1.59 billion, or 21% without currency effects. It still lost €25.6 million after interest and depreciation, compared with an €89.7 million profit the year before that was lifted by the sale of its plant in Ansan, South Korea. EBITDA was €418.0 million, a 23.3% margin."
+    },
+    "current": {
+      "label": "Revenue, Q2 fiscal 2026/27 (July-September 2026)",
+      "value": "€681.9 M",
+      "growth": 52.4,
+      "detail": "Revenue rose 52.4% from €447.4 million, the highest quarter in its history. Profit was €125.4 million against a loss of €7.6 million a year earlier, and the EBITDA margin widened to 35.8% from 23.3% on fuller factories, a better product mix and better prices. First-half operating free cash flow was minus €11 million."
+    },
+    "future": {
+      "label": "Company outlook: revenue growth without currency effects, fiscal 2026/27",
+      "value": "45-55%",
+      "detail": "AT&S confirmed this outlook on Nov 5, 2026, with an EBITDA margin of 32-37%, up from the 30-35% growth and 25-29% margin it guided to in May. It plans €1.0-1.2 billion of capital spending this year and positive operating free cash flow. Its expansion in Kulim, Malaysia, based on agreements with AMD and another large technology company, is planned at €1.5-2.0 billion."
+    },
+    "drivers": [
+      "AI processors that need larger, more complex substrates",
+      "Fuller factories and new capacity in Kulim, Malaysia",
+      "Long-term customer agreements, including with AMD and an expanded collaboration with Marvell",
+      "Better pricing while high-end boards are scarce"
+    ],
+    "risks": [
+      "Profit is recent: it lost money in the year to March 2026",
+      "Capital spending of €1.0-1.2 billion this year is large next to €1.79 billion of revenue last year",
+      "More than 80% of fiscal 2025/26 revenue came from US companies, mostly in dollars, so a weaker dollar or a pause in AI spending would hurt",
+      "Some materials are in tight supply, and its outlook assumes that does not get much worse",
+      "Net debt was 2.0 times yearly EBITDA and equity 23.9% of assets at Sept 30, 2026",
+      "Customers may be ordering early during the shortage, which could reverse"
+    ],
+    "watch": [
+      "Whether cash flow turns positive in the second half, as the company plans",
+      "Progress and costs at the Kulim plants",
+      "The EBITDA margin compared with the 32-37% outlook",
+      "Supply of specialist materials such as fiberglass"
+    ],
+    "why": "AI chips need bigger and more complicated bases, and few companies can make them at scale. AT&S spent heavily on factories before the demand arrived, so as those factories fill up, fixed costs are spread over more sales: revenue rose 52.4% while EBITDA more than doubled. The same heavy fixed costs would squeeze profit quickly if orders slowed.",
+    "expect": {
+      "company": [
+        "Revenue growth of 45-55% without currency effects in fiscal 2026/27 (Nov 5, 2026)",
+        "EBITDA margin of 32-37% in fiscal 2026/27 (Nov 5, 2026)",
+        "Capital spending of roughly €1.0-1.2 billion and positive operating free cash flow in fiscal 2026/27 (Nov 5, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "Kulim ramps up on schedule, customers honor long-term agreements, and scarce capacity keeps prices and margins high while cash flow turns positive.",
+      "base": "Revenue grows strongly with AI demand, but heavy investment absorbs much of the cash and margins settle as new capacity starts up.",
+      "bear": "AI customers cut or delay orders, materials run short or the dollar weakens, leaving costly new factories half full and debt harder to carry."
+    },
+    "updated": "2026-12-16",
+    "radar": {
+      "added": "2026-12-16",
+      "why": "AT&S posted record quarterly revenue of €681.9 million, up 52.4%, and swung to a €125.4 million profit in the September 2026 quarter. It is a quieter supplier in the high-end circuit board and chip-substrate market, where shortages are pushing up prices."
+    },
+    "sources": [
+      {
+        "name": "AT&S, Record second-quarter results and confirmed full-year guidance, Nov 5, 2026",
+        "url": "https://ats.net/en/ir-news/ats-reports-record-second-quarter-results-and-fully-confirms-full-year-guidance/"
+      },
+      {
+        "name": "AT&S, Financial year 2025/26 results, May 21, 2026",
+        "url": "https://ats.net/en/ir-news/ats-closes-successful-financial-year-with-strong-fourth-quarter/"
+      }
+    ]
   }
 ]

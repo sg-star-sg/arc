@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -292,14 +292,26 @@
   ],
   "flows": [
     {
-      "title": "Bitcoin ETFs lost money for a third day",
-      "stat": "-$289M",
-      "statLabel": "Net flows from US spot bitcoin ETFs, Dec 14, 2026 (Farside Investors data)",
-      "detail": "US spot bitcoin ETFs lost $289 million on Dec 14, their third straight day of outflows, and ether ETFs lost $46.5 million, as bitcoin fell toward $44,000.",
+      "title": "Australia's central bank sold nearly half its gold",
+      "stat": "~36t",
+      "statLabel": "Reserve Bank of Australia gold sales since September 2026 (disclosed Dec 15, 2026)",
+      "detail": "The RBA raised about A$7.2 billion (US$4.65 billion) in its first gold sale in nearly 30 years. Rising prices had made gold too large a share of its reserves, and it is more volatile than the currencies the bank holds. Gold is now about 10% of its foreign reserves, and the bank plans to buy and sell regularly to hold that share, which is rebalancing on a national scale.",
       "sources": [
         {
-          "name": "The Block, Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting, Dec 15, 2026",
-          "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
+          "name": "Kitco, RBA sells nearly half its gold reserves, Dec 15, 2026",
+          "url": "https://www.kitco.com/news/article/2026-12-15/rba-sells-nearly-half-its-gold-reserves-maintains-10-position"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin ETFs lost money for a fourth day",
+      "stat": "-$777.8M",
+      "statLabel": "Net flows from US spot bitcoin ETFs, four trading days to Dec 15, 2026 (Farside Investors data)",
+      "detail": "The funds lost about $250.8 million on Dec 15 alone, led by $140.7 million from BlackRock's IBIT and $111.4 million from Fidelity's FBTC. The four-day loss erased almost all of the $809.3 million that came in from Dec 7 to 9. Ether ETFs took in about $14 million on the day.",
+      "sources": [
+        {
+          "name": "The Crypto Basic, Bitcoin ETFs lose $777.8 million in four trading days, Dec 16, 2026",
+          "url": "https://thecryptobasic.com/2026/12/16/bitcoin-etfs-lose-777-8-million-in-four-trading-days-as-ethereum-etfs-return-to-positive-inflows/"
         }
       ]
     },
@@ -481,6 +493,34 @@
     }
   ],
   "insiders": [
+    {
+      "company": "Matador Resources",
+      "ticker": "MTDR",
+      "who": "Joseph Wm. Foran, Chairman and CEO",
+      "what": "Bought 12,000 shares at $43.62 on Dec 11, about $523,000",
+      "date": "2026-12-11",
+      "detail": "It is one of a run of open-market purchases he has made this month at the oil and gas producer, which he founded, as oil prices fell.",
+      "sources": [
+        {
+          "name": "Stockcircle, Insider buying (Form 4), Dec 15, 2026",
+          "url": "https://stockcircle.com/insider-trades/buying"
+        }
+      ]
+    },
+    {
+      "company": "OneWater Marine",
+      "ticker": "ONEW",
+      "who": "Philip Austin Singleton Jr., Executive Chairman",
+      "what": "Bought 24,595 shares at $8.40 on Dec 11, about $207,000",
+      "date": "2026-12-11",
+      "detail": "The purchase was filed on Form 4 on Dec 15. The company sells boats, a business that depends on confident shoppers and affordable loans.",
+      "sources": [
+        {
+          "name": "Finviz, Insider trading, Dec 16, 2026",
+          "url": "https://finviz.com/insidertrading"
+        }
+      ]
+    },
     {
       "company": "Gaming and Leisure Properties",
       "ticker": "GLPI",
@@ -734,20 +774,6 @@
       "what": "Bought 60,500 shares at $9.10-$9.22, about $556,000",
       "date": "2026-12-01",
       "detail": "Fioravanti bought 50,000 shares at $9.22 and Stengle 10,500 shares at $9.10 in the operator of senior living communities.",
-      "sources": [
-        {
-          "name": "GazeWire, Insider buying jumps to 18-month high amid market pullback, Dec 5, 2026",
-          "url": "https://gazewire.com/economy/capital-markets/insider-buying-surges-to-18-month-high-as-executives-step-in-during-market-pullback"
-        }
-      ]
-    },
-    {
-      "company": "Matador Resources",
-      "ticker": "MTDR",
-      "who": "Joseph Wm. Foran, Chairman and CEO",
-      "what": "Bought 2,270 shares at $50.69, about $115,000",
-      "date": "2026-12-01",
-      "detail": "The oil and gas producer's founder added to purchases of 15,000 shares earlier in November.",
       "sources": [
         {
           "name": "GazeWire, Insider buying jumps to 18-month high amid market pullback, Dec 5, 2026",

@@ -2365,5 +2365,46 @@
         "url": "https://www.asiaone.com/money/chinas-new-home-prices-fall-again-november-despite-big-city-gains"
       }
     ]
+  },
+  {
+    "id": "bullwhip",
+    "m": "business",
+    "mod": "Growth",
+    "title": "The bullwhip effect: how small changes in demand become shortages, then gluts",
+    "added": "2026-12-16",
+    "layers": [
+      "The bullwhip effect is the way a small change in what shoppers buy turns into a much bigger swing in orders further up the supply chain. Procter & Gamble saw it with Pampers. Babies use diapers at a steady rate and store sales barely moved, yet distributors' orders bounced around, and P&G's own orders to suppliers such as 3M swung even more. Hewlett-Packard found the same pattern in printers: a reseller's orders varied more than its sales, and orders for the chips inside varied more again. Like a whip, a flick at the handle becomes a crack at the tip. The companies furthest from the customer feel the most violent booms and busts.",
+      "Follow the arithmetic in a simplified example. A shop sells 100 units a week and likes to hold four weeks of stock, so 400. Sales rise 10% to 110. The shop now wants 440 in stock, so it orders 110 to replace sales plus 40 to top up: 150 units, a 50% jump. Its supplier, also holding four weeks of stock, sees 150 and assumes that is the new normal. It now wants 600 in stock instead of 400, so it orders 150 plus 200: 350 units. A 10% change at the till has become a 250% jump two steps back, and nobody did anything foolish. Researchers Lee, Padmanabhan and Whang named four causes. Forecast updating: each firm forecasts from its customer's orders, not from real sales. Order batching: firms order in big, occasional lots to save on freight and paperwork. Price swings: discounts make buyers stock up, then go quiet. Shortage gaming: when supply is rationed, buyers ask for more than they need, hoping to receive enough. The boom reverses when supply catches up. Buyers use up their stock, cancel the extra orders, and suppliers are left with inventory and new factories built for demand that was never there.",
+      "Cisco is the classic warning. In 2000, with sales growing more than 50% a year and parts said to be scarce, it piled up components and promised suppliers it would buy more, no matter what. An executive at one supplier described the logic: a buyer who needs 100 parts asks for 120 to make sure of getting 100. When orders dried up, quarterly sales plunged 30% and Cisco wrote off about $2.2 billion of inventory. Circuit boards in 2026 show some of the same signs. Orders through September were up 56.1% from a year earlier, but shipments only 13.3%. At board supplier NCAB, the CEO said that of a 58% rise in orders, about 20 points came from higher prices and almost as much from customers buying early, leaving roughly a third as truly new demand. An industry association is telling members to avoid duplicate orders and warns the picture could change if companies unwind early purchases in 2027. That does not prove a glut is coming. AI servers really do need boards with 40 to 60 or more layers instead of about 12, and key materials come from very few suppliers. Real demand and inflated demand can arrive together, and from inside the boom they look identical.",
+      "Judge demand as close to the final customer as you can. When a supplier reports a record backlog, ask how much is real use, how much is higher prices and how much is buyers protecting themselves. Useful clues are orders growing far faster than shipments, customers' inventories rising faster than their sales, and contracts that can be cancelled for free. Prepayments and take-or-pay contracts, where the buyer pays even if it does not take the goods, make a backlog sturdier. In your own business, the cures are practical: share actual sales data with suppliers, order smaller amounts more often, shorten lead times, and keep prices steady instead of running deep promotions. If you ration a scarce product, allocate it by what customers bought in the past, not by what they ask for now, which removes the reward for exaggerating. And when everyone is panic-buying, decide how much extra stock you could afford to be stuck with before you join in.",
+      [
+        "Is this company's order growth matched by shipments, and by sales to final customers?",
+        "How much of the backlog can be cancelled, and has anyone paid up front?",
+        "Who in this supply chain is adding factories, and when will that capacity arrive compared with demand?",
+        "In my business, am I ordering from real sales or from fear of running out?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "MIT Sloan Management Review, The bullwhip effect in supply chains (Lee, Padmanabhan and Whang), 1997",
+        "url": "https://sloanreview.mit.edu/article/the-bullwhip-effect-in-supply-chains"
+      },
+      {
+        "name": "UC Berkeley course reading, summary of The bullwhip effect in supply chains",
+        "url": "https://courses.ischool.berkeley.edu/i290-4/s03/readings/bullwhip.htm"
+      },
+      {
+        "name": "CIO, What went wrong at Cisco in 2001, Aug 1, 2001",
+        "url": "https://www.cio.com/article/266552/it-organization-what-went-wrong-at-cisco-in-2001.html"
+      },
+      {
+        "name": "Notebookcheck, PCB crisis could rival the 2021 chip shortfall, Nov 19, 2026",
+        "url": "https://www.notebookcheck.net/One-more-shortage-is-looming-PCB-crisis-could-rival-the-2021-chip-shortfall.1454765.0.html"
+      },
+      {
+        "name": "Prewave, Supply chain analysis: PCB shortage, Oct 20, 2026",
+        "url": "https://8402685.fs1.hubspotusercontent-eu1.net/hubfs/8402685/Situation%20Reports/Prewave_201026_SupplyChainAnalysisPCBshortage.pdf"
+      }
+    ]
   }
 ]
