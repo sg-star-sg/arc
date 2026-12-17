@@ -2406,5 +2406,58 @@
         "url": "https://8402685.fs1.hubspotusercontent-eu1.net/hubfs/8402685/Situation%20Reports/Prewave_201026_SupplyChainAnalysisPCBshortage.pdf"
       }
     ]
+  },
+  {
+    "id": "exchangerates",
+    "m": "world",
+    "mod": "Currencies",
+    "title": "Exchange rates: what moves a currency, and what it does to your money",
+    "added": "2026-12-17",
+    "layers": [
+      "An exchange rate is the price of one country's money in terms of another's. When the euro trades at $1.07, one euro costs a dollar and seven cents. It is the busiest market in the world: $9.6 trillion changed hands every day in April 2025, and the dollar was on one side of 89% of all trades. Every rate is a comparison, so a currency can fall even when its own country is doing well, simply because another looks better. That also means there is no such thing as a currency going up on its own. If the euro rises against the dollar, the dollar has fallen against the euro.",
+      "Four forces pull on a currency, over different lengths of time. First, interest rates. Suppose one-year dollars pay 4% and one-year euros pay 2.75%. If investors could lock in the same exchange rate for a year, everyone would choose dollars. Instead, the price of buying euros a year ahead settles about 1.2% higher than today's, which cancels the advantage (1.04 divided by 1.0275). This is called covered interest parity, and trading keeps it close to true. Second, surprises. Markets price in what they expect, so only news moves the rate. On Dec 17, 2026 the European Central Bank raised rates as expected and the euro showed little reaction. The Bank of England unexpectedly held, and the pound fell about 0.4% against the euro. Third, flows of trade and capital. Foreigners need a country's currency to buy its goods, shares and bonds, and in frightening times money often runs to the dollar. Fourth, prices. If inflation runs 3% in one country and 1% in another, the first currency should lose about 2% a year, so that the same basket costs the same in both. This is purchasing power parity. It works as an anchor over long periods and is close to useless for guessing next month.",
+      "The euro in 2022 shows all the forces working together. It traded near $1.20 in mid-2021. Then Russia's invasion of Ukraine sent European gas prices soaring, the Federal Reserve raised rates by three-quarters of a point in a single meeting while the European Central Bank had not yet started, and nervous investors bought dollars. On July 13, 2022 the euro dropped below $1, for the first time in about 20 years. Who feels such a move depends on which currency prices are written in. More than 93% of US imports are invoiced in dollars, so American shoppers are unusually shielded: economist Gita Gopinath estimated that a 10% fall in the dollar lifts US import prices about 4.4% after two years and consumer prices by only 0.4 to 0.7 points. In Turkey, where just 3% of imports are priced in lira, almost the whole 10% passes into import prices. The same currency swing can be a footnote in one country and a cost-of-living crisis in another.",
+      "When you own something abroad, you own two things: the asset and its currency. A simple example: you put $10,000 into a European fund with the euro at $1.10, which buys about €9,091. The fund rises 10% to €10,000, but the euro slides to $1.00. You have $10,000 again. The investment worked and you earned nothing. Had the euro risen to $1.20, you would have $12,000, a 20% gain from a 10% rise. Some funds hedge, meaning they lock in exchange rates, which removes that swing but has a cost or a benefit set by the interest-rate gap. Over short periods exchange rates behave much like a random walk, so few people can predict them reliably. The more useful habit is matching: hold money in the currency you will spend it in, and keep debts in the currency you earn. In a business, decide which currency you quote in, because whoever does not choose it carries the risk. A seller paid in pounds with costs in dollars can lose her whole margin in one bad quarter without losing a single customer.",
+      [
+        "Which currencies do I earn, owe, spend and invest in, and do they match?",
+        "Is my international fund hedged or unhedged, and how much of last year's return came from currency?",
+        "Was this currency move a reaction to news, or had markets already expected it?",
+        "In my contracts, who carries the exchange-rate risk between the quote and the payment?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "CFA Institute, Currency exchange rates: understanding equilibrium value, 2026",
+        "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/currency-exchange-rates-understanding-equilibrium-value"
+      },
+      {
+        "name": "MIT OpenCourseWare 15.014, Exchange rate determination, 2004",
+        "url": "https://dspace.mit.edu/bitstream/handle/1721.1/105767/15-014-spring-2004/contents/recitations/exchange_rate.pdf"
+      },
+      {
+        "name": "BIS, Global FX trading hits $9.6 trillion per day in April 2025, Sept 30, 2025",
+        "url": "https://www.bis.org/press/p250930.htm"
+      },
+      {
+        "name": "Gina Gopinath, The International Price System, Kansas City Fed Jackson Hole paper, 2015",
+        "url": "https://kansascityfed.org/documents/7061/GopinathPaper_JH2015.pdf"
+      },
+      {
+        "name": "Al Jazeera, What prompted euro's parity with US dollar, July 13, 2022",
+        "url": "https://www.aljazeera.com/news/2022/7/13/what-prompted-euros-parity-with-us-dollar-and-whats-its-impact"
+      },
+      {
+        "name": "World Economic Forum, Why the euro's fall below parity matters, July 14, 2022",
+        "url": "https://www.weforum.org/stories/geographies-in-depth/explainer-why-the-euros-fall-below-parity-versus-dollar-matters/"
+      },
+      {
+        "name": "FXStreet, Euro shows little reaction to ECB rate hike, Dec 17, 2026",
+        "url": "https://www.fxstreet.com/news/euro-shows-little-reaction-to-ecb-rate-hike-softer-us-dollar-lends-support-202612171356"
+      },
+      {
+        "name": "FXStreet, Euro climbs against British pound after surprise BoE hold, Dec 17, 2026",
+        "url": "https://www.fxstreet.com/news/euro-climbs-against-british-pound-after-surprise-boe-hold-ecb-decision-looms-202612171234"
+      }
+    ]
   }
 ]

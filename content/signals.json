@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026-12-17-europe-raises-britain-waits",
+    "date": "2026-12-17",
+    "kind": "Signal",
+    "m": "world",
+    "title": "Europe raises rates to 2.75%, while Britain surprises markets by waiting",
+    "stat": "2.75%",
+    "statLabel": "European Central Bank deposit rate from Dec 23, 2026, up from 2.50%",
+    "body": "The European Central Bank raised its deposit rate by a quarter point on Dec 17, its third rise of 2026, and now expects inflation to average 3.1% in both 2026 and 2027 before reaching 2.0% in 2029. An hour or so earlier the Bank of England kept its rate at 4% in a 5-4 vote, when most forecasters it surveyed expected a rise. Its reasoning: inflation of 3.6% was lower than it had forecast, and oil and gas prices have dropped since November. The pound slipped about 0.4% against the euro, while the euro barely moved against the dollar because its rise was already expected.",
+    "why": "Currencies react to the gap between countries' interest rates, and above all to surprises. The Fed is at 4.00-4.25% and futures put the odds of another rise in January at about 83%, which helped lift the dollar to a 21-month high on Dec 16. A strong dollar makes travel and many imports cheaper for Americans, but it shrinks the dollar value of overseas investments and of sales made abroad. If you earn, owe or invest in more than one currency, the exchange rate is part of your return.",
+    "lessons": [
+      "exchangerates",
+      "fomcvote",
+      "carrytrade"
+    ],
+    "sources": [
+      {
+        "name": "Bank of England, Monetary Policy Summary and minutes, Dec 17, 2026",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+      },
+      {
+        "name": "Stock Analysis, ECB raises rates by 0.25% to 2.75%, Dec 17, 2026",
+        "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
+      },
+      {
+        "name": "FXStreet, Euro shows little reaction to ECB rate hike, Dec 17, 2026",
+        "url": "https://www.fxstreet.com/news/euro-shows-little-reaction-to-ecb-rate-hike-softer-us-dollar-lends-support-202612171356"
+      },
+      {
+        "name": "FXStreet, Euro climbs against British pound after surprise BoE hold, Dec 17, 2026",
+        "url": "https://www.fxstreet.com/news/euro-climbs-against-british-pound-after-surprise-boe-hold-ecb-decision-looms-202612171234"
+      }
+    ]
+  },
+  {
     "id": "2026-12-16-circuit-board-prices-jump-31",
     "date": "2026-12-16",
     "kind": "Signal",

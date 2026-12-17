@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "assets": [
     {
       "id": "gold",
@@ -13,17 +13,17 @@
         "code": "XAU"
       },
       "context": {
-        "value": "$3,694.90/oz",
-        "label": "Gold spot, late Dec 15, 2026",
-        "detail": "Gold held near $3,700 as falling stocks supported it and a strong dollar held it back. Australia's central bank said it has sold about 36 tonnes since September, nearly half its gold, after higher prices made gold too large a share of its reserves.",
+        "value": "about $3,659/oz",
+        "label": "Gold spot, late Dec 16, 2026",
+        "detail": "Gold fell about 1.2% as the dollar reached its highest level of the year and Treasury yields climbed. Higher yields raise the cost of holding a metal that pays no income.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market, December 15, 2026: Dow erases 2026 gains, Dec 16, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
+            "name": "Kitco, Gold and silver prices decline as US dollar tests yearly highs, Dec 16, 2026",
+            "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street"
           },
           {
-            "name": "Kitco, RBA sells nearly half its gold reserves, Dec 15, 2026",
-            "url": "https://www.kitco.com/news/article/2026-12-15/rba-sells-nearly-half-its-gold-reserves-maintains-10-position"
+            "name": "Eurasia Business News, Stock market at close, December 16, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
           }
         ]
       }
@@ -40,17 +40,13 @@
         "code": "XAG"
       },
       "context": {
-        "value": "$41.96/oz",
-        "label": "Silver spot, Dec 14, 2026",
-        "detail": "Silver fell about 4.3% in a day, more than twice gold's drop, as a stronger dollar and expectations of higher rates weighed on precious metals. An ounce of gold now buys about 87 ounces of silver.",
+        "value": "$42.26/oz",
+        "label": "Silver spot, late Dec 16, 2026",
+        "detail": "Silver slipped about 0.9%, less than gold, as the stronger dollar and higher yields weighed on precious metals. An ounce of gold buys about 87 ounces of silver.",
         "sources": [
           {
-            "name": "MetalCharts, Metals market report, Dec 14, 2026",
-            "url": "https://metalcharts.org/market-report/2026-12-14"
-          },
-          {
-            "name": "Investrade, Market review: December 14, 2026",
-            "url": "https://investrade.com/market-review-december-14-2026/"
+            "name": "Kitco, Gold and silver prices decline as US dollar tests yearly highs, Dec 16, 2026",
+            "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street"
           }
         ]
       }
@@ -90,21 +86,17 @@
       "unit": "US$ per pound (futures)",
       "what": "The metal of wiring, grids, motors and data centers. Its price is read as a gauge of global industrial demand, especially China's.",
       "context": {
-        "value": "$5.30/lb",
-        "label": "COMEX copper futures, Dec 14, 2026",
-        "detail": "Copper fell about 1.8%, and a US fund that tracks copper futures closed at its lowest in at least 12 months, 24% below its September high. The stronger dollar, higher interest rates and doubts about AI spending weighed on it, and China then reported a deeper fall in investment on Dec 15.",
+        "value": "about $5.38/lb",
+        "label": "Copper, Dec 17, 2026 (benchmark tracked by Trading Economics)",
+        "detail": "Copper rose about 3% as technology shares recovered and shipments from some Congolese producers were suspended. On Dec 15 it had touched a one-year low in London of $11,490.50 a tonne, on a strong dollar, weak Chinese data and doubts about AI spending.",
         "sources": [
           {
-            "name": "MetalCharts, Metals market report, Dec 14, 2026",
-            "url": "https://metalcharts.org/market-report/2026-12-14"
+            "name": "Trading Economics, Copper, Dec 17, 2026",
+            "url": "https://tradingeconomics.com/commodity/copper"
           },
           {
-            "name": "Rio Times, Copper fund falls 3.1% to a 12-month low, Dec 14, 2026",
-            "url": "https://www.riotimesonline.com/copper-markets-latam-monday-december-14-2026"
-          },
-          {
-            "name": "AFP via Free Malaysia Today, China retail, industrial figures miss forecasts in November, Dec 15, 2026",
-            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/china-retail-industrial-figures-miss-forecasts-in-november"
+            "name": "Spreadex, Copper price hits 1-year low, Dec 16, 2026",
+            "url": "https://www.spreadex.com/financials/news-analysis/financial-trading-blog/16-12-2026"
           }
         ]
       }
@@ -117,17 +109,21 @@
       "unit": "US$ per barrel (futures)",
       "what": "The global oil benchmark. Moves with supply decisions by OPEC+, conflict in the Gulf, and demand from China and the US.",
       "context": {
-        "value": "about $83.20/bbl",
-        "label": "Brent crude settle, Dec 15, 2026",
-        "detail": "Brent fell almost 2% to its lowest close since early August on worries about demand, after touching $82.59 during the day.",
+        "value": "about $86.18/bbl",
+        "label": "Brent crude settle, Dec 16, 2026",
+        "detail": "Brent jumped about 3.6%, its biggest one-day gain since Nov 5, after reports of attacks on tankers in and around the Gulf and a surprise drop of 2.1 million barrels in US crude stocks. It had closed at its lowest since early August a day earlier.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market, December 15, 2026: Dow erases 2026 gains, Dec 16, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
+            "name": "Eurasia Business News, Stock market at close, December 16, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
           },
           {
-            "name": "FXBrokerTrust, Market morning briefing, Dec 16, 2026",
-            "url": "https://www.fxbrokertrust.com/insights/market-morning-briefing-16-december-gold-holds-3700-oil-at-fourmonth-low"
+            "name": "Strategitz, Global markets close, Dec 16, 2026",
+            "url": "https://strategitz.substack.com/p/global-markets-close-121626-chips"
+          },
+          {
+            "name": "Babypips, Financial and forex market recap, Dec 16, 2026",
+            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16"
           }
         ]
       }
@@ -163,17 +159,21 @@
       "unit": "Yield, %",
       "what": "The interest rate the US government pays to borrow for ten years. It sets the tone for mortgage rates and for how much investors pay for stocks.",
       "context": {
-        "value": "4.84%",
-        "label": "US 10-year Treasury yield, Dec 15, 2026",
-        "detail": "The 10-year yield edged lower as stocks fell, even though core producer prices rose more than expected. Futures put the odds of another Fed rate rise in January at a little over 80%.",
+        "value": "about 4.90%",
+        "label": "US 10-year Treasury yield, Dec 16, 2026",
+        "detail": "The yield rose about 6 basis points as stocks rebounded and oil jumped. November retail sales were flat overall, but the core group that feeds into GDP rose 0.7%, more than expected, and markets see about an 80% chance of a Fed rise in January.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market, December 15, 2026: Dow erases 2026 gains, Dec 16, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
+            "name": "Eurasia Business News, Stock market at close, December 16, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
           },
           {
-            "name": "FXBrokerTrust, Market morning briefing, Dec 16, 2026",
-            "url": "https://www.fxbrokertrust.com/insights/market-morning-briefing-16-december-gold-holds-3700-oil-at-fourmonth-low"
+            "name": "Babypips, Financial and forex market recap, Dec 16, 2026",
+            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16"
+          },
+          {
+            "name": "Kitco, Gold and silver prices decline as US dollar tests yearly highs, Dec 16, 2026",
+            "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street"
           }
         ]
       }
@@ -205,17 +205,17 @@
       "unit": "Index vs six major currencies",
       "what": "Measures the dollar against the euro, yen, pound and others. A stronger dollar makes imports cheaper for Americans and dollar debts heavier for other countries.",
       "context": {
-        "value": "105.81",
-        "label": "US dollar index close, Dec 15, 2026",
-        "detail": "The index touched a 20-month high of 106.10 during the day, and the yen weakened past 162 per dollar. Expected rate rises in Europe, Britain and Japan this week could narrow the rate gap that favors the dollar.",
+        "value": "about 106.20",
+        "label": "US dollar index, Dec 17, 2026, after the European Central Bank decision",
+        "detail": "The index eased from a 21-month high of 106.65 on Dec 16. The European Central Bank's rise to 2.75% was expected and the Bank of England unexpectedly held at 4%, so neither did much to close the gap with the Fed, which futures expect to raise again in January.",
         "sources": [
           {
-            "name": "FXBrokerTrust, Market morning briefing, Dec 16, 2026",
-            "url": "https://www.fxbrokertrust.com/insights/market-morning-briefing-16-december-gold-holds-3700-oil-at-fourmonth-low"
+            "name": "FXStreet, Euro shows little reaction to ECB rate hike, Dec 17, 2026",
+            "url": "https://www.fxstreet.com/news/euro-shows-little-reaction-to-ecb-rate-hike-softer-us-dollar-lends-support-202612171356"
           },
           {
-            "name": "Saxo, Market quick take, Dec 16, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
+            "name": "Bank of England, Monetary Policy Summary and minutes, Dec 17, 2026",
+            "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
           }
         ]
       }
@@ -266,17 +266,21 @@
       "unit": "Index points",
       "what": "500 large US companies weighted by size. The benchmark most US investors measure themselves against.",
       "context": {
-        "value": "6,893.46",
-        "label": "S&P 500 close, Dec 15, 2026",
-        "detail": "The index fell 1.3%, taking its two-day loss to about 2.4%. Nvidia dropped 3.6% to lead all 30 Dow stocks lower, and hotter core producer prices kept another Fed rate rise in view.",
+        "value": "6,974.08",
+        "label": "S&P 500 close, Dec 16, 2026",
+        "detail": "The index rose 1.17%, its best day since late November, led by chipmakers. Micron gained 7.9% on an $8.5 billion supply deal with Apple, and reports that the US would allow more chip exports to China lifted AMD and Nvidia.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market, December 15, 2026: Dow erases 2026 gains, Dec 16, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
+            "name": "Eurasia Business News, Stock market at close, December 16, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
           },
           {
-            "name": "FXBrokerTrust, Market morning briefing, Dec 16, 2026",
-            "url": "https://www.fxbrokertrust.com/insights/market-morning-briefing-16-december-gold-holds-3700-oil-at-fourmonth-low"
+            "name": "Strategitz, Global markets close, Dec 16, 2026",
+            "url": "https://strategitz.substack.com/p/global-markets-close-121626-chips"
+          },
+          {
+            "name": "Kitco, Gold and silver prices decline as US dollar tests yearly highs, Dec 16, 2026",
+            "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street"
           }
         ]
       }
@@ -289,17 +293,21 @@
       "unit": "Index points",
       "what": "Heavy in technology and AI companies, so it moves more than the S&P 500.",
       "context": {
-        "value": "23,106.43",
-        "label": "Nasdaq Composite close, Dec 15, 2026",
-        "detail": "The Nasdaq fell 0.9% and is about 16% below its October 6 record. Oracle jumped about 10% after its results, but Nvidia's fall and worries about AI profits outweighed it.",
+        "value": "23,448.50",
+        "label": "Nasdaq Composite close, Dec 16, 2026",
+        "detail": "The Nasdaq rose 1.48% as chip stocks rallied: AMD gained about 9%, Micron 7.9% and Nvidia 3.4%. Micron reports results after the close on Dec 17, a test of whether demand for AI memory is holding up.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market, December 15, 2026: Dow erases 2026 gains, Dec 16, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
+            "name": "Eurasia Business News, Stock market at close, December 16, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
           },
           {
-            "name": "FXBrokerTrust, Market morning briefing, Dec 16, 2026",
-            "url": "https://www.fxbrokertrust.com/insights/market-morning-briefing-16-december-gold-holds-3700-oil-at-fourmonth-low"
+            "name": "Strategitz, Global markets close, Dec 16, 2026",
+            "url": "https://strategitz.substack.com/p/global-markets-close-121626-chips"
+          },
+          {
+            "name": "Babypips, Financial and forex market recap, Dec 16, 2026",
+            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16"
           }
         ]
       }
@@ -312,17 +320,17 @@
       "unit": "Index points",
       "what": "Europe's best-known index of 40 large German companies, many of them exporters and industrial firms.",
       "context": {
-        "value": "25,142",
-        "label": "Germany's DAX close, Dec 15, 2026",
-        "detail": "The DAX fell about 0.9% and the Stoxx 600 about 1.2% as Wall Street weakened. The European Central Bank and the Bank of England both decide on rates on Thursday, with markets expecting rises.",
+        "value": "about 25,141",
+        "label": "Germany's DAX, morning of Dec 17, 2026 (not a close)",
+        "detail": "The DAX rose about 1.3% in early trading as the US chip rally spread, after the Stoxx 600 had fallen five days in a row. The European Central Bank later raised its deposit rate to 2.75%, as markets expected.",
         "sources": [
           {
-            "name": "Rio Times, Global economy briefing, Dec 16, 2026",
-            "url": "https://www.riotimesonline.com/global-economy-briefing-december-16-2026"
+            "name": "Eurasia Business News, European and Asian stock markets, Dec 17, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/17/european-and-asian-stock-markets-today-december-17-2026-tech-rally-lifts-europe-and-asia-ahead-of-ecb/"
           },
           {
-            "name": "Saxo, Market quick take, Dec 16, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
+            "name": "Stock Analysis, ECB raises rates by 0.25% to 2.75%, Dec 17, 2026",
+            "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
           }
         ]
       }
@@ -335,17 +343,13 @@
       "unit": "Index points",
       "what": "225 large Japanese companies. Moves with the yen, exports and chip stocks.",
       "context": {
-        "value": "58,033.11",
-        "label": "Nikkei 225 close, Dec 16, 2026",
-        "detail": "The Nikkei slipped 0.28% after falling more than 2% in the morning, helped back by a 7.2% jump in SoftBank. Markets expect the Bank of Japan to raise its rate to 1.50% from 1.25% on Friday.",
+        "value": "about 59,766",
+        "label": "Nikkei 225, Dec 17, 2026 (during trading, not a close)",
+        "detail": "The Nikkei gained about 3% as chip and AI shares followed Wall Street higher. The Bank of Japan decides on Friday, and a rise to 1.50% is widely expected.",
         "sources": [
           {
-            "name": "HK MoneyClub, Japan, South Korea stocks close mixed, Dec 16, 2026",
-            "url": "https://www.hkmoneyclub.com/en/2026/12/16/japan-south-korea-stocks-close-mixed-kospi-reverses-losses-to-reclaim-5000-nikkei-225-drops-0-28-as-softbank-surges-over-7/"
-          },
-          {
-            "name": "Saxo, Market quick take, Dec 16, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
+            "name": "Eurasia Business News, European and Asian stock markets, Dec 17, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/17/european-and-asian-stock-markets-today-december-17-2026-tech-rally-lifts-europe-and-asia-ahead-of-ecb/"
           }
         ]
       }
@@ -381,13 +385,13 @@
       "unit": "Index points",
       "what": "Korea's main index, dominated by chipmakers such as Samsung and SK Hynix, so it swings with the AI chip cycle.",
       "context": {
-        "value": "5,039.69",
-        "label": "KOSPI close, Dec 16, 2026",
-        "detail": "The Kospi rose 0.59% after dropping as much as 2.95% during the day, as Samsung Electronics gained 1.3% and SK hynix 1.8%.",
+        "value": "5,153.66",
+        "label": "KOSPI close, Dec 17, 2026",
+        "detail": "The Kospi rose 2.26% as the Apple-Micron deal and hopes of more chip exports to China lifted SK hynix about 4% and Samsung Electronics about 2%. Foreign investors were net sellers for a 10th straight day.",
         "sources": [
           {
-            "name": "HK MoneyClub, Japan, South Korea stocks close mixed, Dec 16, 2026",
-            "url": "https://www.hkmoneyclub.com/en/2026/12/16/japan-south-korea-stocks-close-mixed-kospi-reverses-losses-to-reclaim-5000-nikkei-225-drops-0-28-as-softbank-surges-over-7/"
+            "name": "MoneyToday, KOSPI regains 5,150 mark as focus shifts to Micron earnings, Dec 17, 2026",
+            "url": "https://www.mt.co.kr/en/stock/2026/12/17/2026121716242149980"
           }
         ]
       }
@@ -404,21 +408,13 @@
         "code": "bitcoin"
       },
       "context": {
-        "value": "about $44,300",
-        "label": "Bitcoin, early Dec 16, 2026",
-        "detail": "Bitcoin stayed close to this week's low and is down more than 28% in a month. US spot bitcoin ETFs lost $777.8 million over four trading days to Dec 15.",
+        "value": "about $43,700",
+        "label": "Bitcoin, afternoon of Dec 16, 2026 (US time)",
+        "detail": "Bitcoin fell about 2.6% and dipped below $43,000 during the day, its fourth daily loss in a row, as money left US spot ETFs and markets prepared for higher interest rates.",
         "sources": [
           {
-            "name": "Saxo, Market quick take, Dec 16, 2026",
-            "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
-          },
-          {
-            "name": "Eurasia Business News, Stock market, December 15, 2026: Dow erases 2026 gains, Dec 16, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
-          },
-          {
-            "name": "The Crypto Basic, Bitcoin ETFs lose $777.8 million in four trading days, Dec 16, 2026",
-            "url": "https://thecryptobasic.com/2026/12/16/bitcoin-etfs-lose-777-8-million-in-four-trading-days-as-ethereum-etfs-return-to-positive-inflows/"
+            "name": "Babypips, Financial and forex market recap, Dec 16, 2026",
+            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16"
           }
         ]
       }

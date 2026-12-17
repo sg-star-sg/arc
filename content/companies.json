@@ -382,7 +382,7 @@
     "future": {
       "label": "Backlog of orders",
       "value": "$197B",
-      "detail": "2026 revenue guidance raised to $46.5–47.5B; free cash flow guidance $16–17B."
+      "detail": "2026 revenue guidance raised to $46.5–47.5B; free cash flow guidance $16–17B. On Dec 3, 2026 the CEO said the backlog should grow to at least $250B in 2027."
     },
     "drivers": [
       "Electricity demand from data centers and factories",
@@ -399,11 +399,15 @@
       "Backlog growth",
       "Margins on new orders"
     ],
-    "updated": "2026-11-12",
+    "updated": "2026-12-17",
     "sources": [
       {
         "name": "GE Vernova press release (SEC), Oct 28, 2026",
         "url": "https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000162/gevpressrelease3q26.htm"
+      },
+      {
+        "name": "The Motley Fool, GE Vernova eyes over $250 billion backlog in 2027, Dec 4, 2026",
+        "url": "https://www.fool.com/investing/2026/12/04/ge-vernova-eyes-over-usd250-billion-backlog-in-2027-could-the-stock-rally/"
       },
       {
         "name": "GE Vernova Investor Update, Dec 9, 2025",
@@ -414,7 +418,8 @@
     "expect": {
       "company": [
         "2026 revenue guidance of $46.5–47.5B, raised in October",
-        "2028 targets set in December 2025: about $52B revenue, a 20% adjusted EBITDA margin and about $200B backlog. The backlog is already near that target."
+        "2028 targets set in December 2025: about $52B revenue, a 20% adjusted EBITDA margin and about $200B backlog. The backlog is already near that target.",
+        "Backlog of at least $250B in 2027, according to the CEO at a Goldman Sachs conference on Dec 3, 2026"
       ],
       "analysts": [
         "UBS called the 2028 targets a very strong update when they were raised"
@@ -3517,6 +3522,86 @@
       {
         "name": "AT&S, Financial year 2025/26 results, May 21, 2026",
         "url": "https://ats.net/en/ir-news/ats-closes-successful-financial-year-with-strong-fourth-quarter/"
+      }
+    ]
+  },
+  {
+    "ticker": "ARGX",
+    "name": "argenx",
+    "country": "Netherlands",
+    "sector": "Health Care",
+    "theme": "Medicines for rare autoimmune diseases",
+    "what": "argenx develops and sells antibody medicines, led by VYVGART, for rare diseases in which the immune system attacks the body's own nerves and muscles.",
+    "past": {
+      "label": "Product net sales, full year 2025",
+      "value": "$4.15B",
+      "detail": "Sales rose 90% from $2.19 billion in 2024. It was the first year of operating profit, $1.05 billion against a $22 million loss the year before, and net profit was $1.29 billion."
+    },
+    "current": {
+      "label": "Product net sales, Q3 2026 (July-September)",
+      "value": "$1.72B",
+      "growth": 53,
+      "detail": "Sales rose from $1.13 billion a year earlier and 13% from the previous quarter. Net profit was $506 million, up from $344 million. Operating profit was $486 million, held back by about $150 million of costs from buying Forte Biosciences. Cash and current investments were $3.7 billion."
+    },
+    "future": {
+      "label": "Company goal for 2030 (Vision 2030)",
+      "value": "50,000 patients",
+      "detail": "argenx aims to treat 50,000 patients worldwide, reach 10 approved uses and have five pipeline drugs in late-stage development by 2030. For 2026 it guides to about $4 billion of research, selling and administrative spending, and gives no revenue forecast."
+    },
+    "drivers": [
+      "More patients with myasthenia gravis, including a wider US label for patients without the usual antibody",
+      "Growth in CIDP, a nerve disease long treated with infusions of donated antibodies",
+      "Easier ways to take the drug, with an autoinjector planned for the second half of 2027",
+      "A second drug, empasiprubart, which met its main goal in a late-stage trial in December 2026"
+    ],
+    "risks": [
+      "Sales rest on a single medicine family, VYVGART",
+      "The US brought in about $1.5 billion of $1.72 billion in third-quarter sales, so US pricing and insurance rules matter greatly",
+      "Trials can fail: a VYVGART study missed its main goal in dermatomyositis, a muscle and skin disease",
+      "Costs are climbing: third-quarter operating expenses rose to $1.27 billion from $805 million",
+      "Forte cost about $2.1 billion, and its main drug still has to prove itself in late-stage trials"
+    ],
+    "watch": [
+      "When empasiprubart is filed with regulators",
+      "The US decision on VYVGART for children, due February 2027",
+      "Trial results in ITP, a bleeding disorder, in the first half of 2027",
+      "Full-year results on Feb 25, 2027"
+    ],
+    "why": "argenx found one mechanism, removing the harmful antibodies behind several autoimmune diseases, and keeps applying it to new conditions. Each new approval reuses the same drug, factories and sales teams, so profit can grow faster than sales: in the first nine months of 2026 sales rose 58% and operating profit doubled. The weak point of the model is that so much depends on one product.",
+    "expect": {
+      "company": [
+        "About $4 billion of combined research and selling, general and administrative expenses in 2026 (Oct 22, 2026)",
+        "50,000 patients, 10 approved uses and five late-stage pipeline drugs by 2030 (Oct 22, 2026)",
+        "VYVGART autoinjector launch in the second half of 2027 (Oct 22, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "VYVGART wins more approved uses, the autoinjector widens its reach, and empasiprubart becomes a second major product.",
+      "base": "VYVGART keeps growing at a slowing pace, while heavy research spending absorbs part of the gains.",
+      "bear": "Competitors or US price pressure slow VYVGART, more trials fail, and spending stays high on pipeline drugs that do not work."
+    },
+    "updated": "2026-12-17",
+    "radar": {
+      "added": "2026-12-17",
+      "why": "Sales rose 53% to $1.72 billion in the September 2026 quarter. On Dec 2 its second drug, empasiprubart, beat the standard treatment in a late-stage trial for a rare nerve disease, a step toward relying less on one product."
+    },
+    "sources": [
+      {
+        "name": "argenx, Third quarter 2026 financial results, Oct 22, 2026",
+        "url": "https://argenx.com/news/2026/press-release-3386023"
+      },
+      {
+        "name": "argenx, Positive topline results from Phase 3 EMPASSION study, Dec 2, 2026",
+        "url": "https://argenx.com/news/2026/press-release-3413643"
+      },
+      {
+        "name": "argenx via BioSpace, Full year 2025 financial results, Feb 26, 2026",
+        "url": "https://www.biospace.com/press-releases/argenx-reports-full-year-2025-financial-results-and-provides-fourth-quarter-business-update"
+      },
+      {
+        "name": "The Motley Fool, argenx Q3 2026 earnings call transcript, Oct 23, 2026",
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/10/23/argenx-argx-q3-2026-earnings-call-transcript/"
       }
     ]
   }

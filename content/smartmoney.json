@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -288,6 +288,23 @@
           "url": "https://justthenews.com/nation/technology/spacex-says-it-will-invest-74-billion-building-data-centers-arizona-texas"
         }
       ]
+    },
+    {
+      "company": "Apple and Micron",
+      "ticker": "MU",
+      "stat": "$8.5B",
+      "statLabel": "Apple's purchase commitments for US-made Micron memory, announced Dec 16, 2026",
+      "detail": "Apple will buy memory for its own 5G modems from Micron's plant in Manassas, Virginia, with production expected to start in 2028. Micron will spend more than $1 billion to expand the plant. The companies did not say how many years the $8.5 billion covers.",
+      "sources": [
+        {
+          "name": "Apple Newsroom, Micron and Apple expand partnership, Dec 16, 2026",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+        },
+        {
+          "name": "Reuters via The Spokesman-Review, Dec 16, 2026",
+          "url": "https://www.spokesman.com/stories/2026/dec/16/micron-apple-expand-partnership-with-85-billion-de/"
+        }
+      ]
     }
   ],
   "flows": [
@@ -396,6 +413,34 @@
       ]
     },
     {
+      "title": "Investors kept buying US stock ETFs through November's fall",
+      "stat": "$204B",
+      "statLabel": "Net inflows into US-listed ETFs, November 2026 (State Street; FactSet counts $229.8B)",
+      "detail": "Stock ETFs took in about $179.5 billion even as the market had a correction, and total inflows for 2026 reached $1.96 trillion. Bond ETFs slowed to $34.6 billion, ending a six-month run above $50 billion, and crypto funds lost $7.9 billion.",
+      "sources": [
+        {
+          "name": "Pulse 2.0, State Street reports US ETF inflows hit $1.96 trillion, Dec 3, 2026",
+          "url": "https://pulse2.com/state-street-reports-u-s-etf-inflows-hit-1-96-trillion-after-204-billion-november-haul/"
+        },
+        {
+          "name": "FactSet Insight, US ETF Monthly Summary: November 2026 Results, Dec 4, 2026",
+          "url": "https://insight.factset.com/u.s.-etf-monthly-summary-november-2026-results"
+        }
+      ]
+    },
+    {
+      "title": "Gold ETFs lost money for the first time in five months",
+      "stat": "-$1.6B",
+      "statLabel": "Global gold ETF net flows, November 2026 (World Gold Council)",
+      "detail": "Holdings fell 21 tonnes to 4,254 tonnes as higher yields and a stronger dollar hurt gold. North American funds lost $1.1 billion and European funds $709 million, while Indian funds added $1 billion. Global inflows for the year are still $40 billion.",
+      "sources": [
+        {
+          "name": "World Gold Council, Gold ETF Flows: November 2026, Dec 8, 2026",
+          "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
+        }
+      ]
+    },
+    {
       "title": "Bitcoin ETFs had their worst month on record",
       "stat": "-$6.2B",
       "statLabel": "Net outflows from US spot bitcoin ETFs, November 2026",
@@ -436,30 +481,6 @@
       ]
     },
     {
-      "title": "October was a near-record month for US ETFs",
-      "stat": "$204B",
-      "statLabel": "Net inflows into US ETFs, October 2026",
-      "detail": "US ETFs took in $204.2 billion in October, up 45% from September, and total ETF assets reached $16.5 trillion. Stock ETFs took about $126 billion and bond ETFs about $74 billion. Currency ETFs lost $1.6 billion.",
-      "sources": [
-        {
-          "name": "FactSet Insight, U.S. ETF Monthly Summary: October 2026 Results, Nov 6 2026",
-          "url": "https://insight.factset.com/u.s.-etf-monthly-summary-october-2026-results"
-        }
-      ]
-    },
-    {
-      "title": "Bond ETFs had their best month ever",
-      "stat": "$71.0B",
-      "statLabel": "Net inflows into US bond ETFs, October 2026 (TD Securities, Bloomberg data)",
-      "detail": "Bond ETFs took in a record $71.0 billion in October, and municipal bond ETFs also had their best month at $21.1 billion. Money left some areas: crypto ETFs lost $2.3 billion, US gold ETFs lost $699 million, and the SPDR S&P 500 ETF lost $6.9 billion.",
-      "sources": [
-        {
-          "name": "InvestmentNews, US ETF flows hit $204BN in October as fixed income sets record, Nov 5 2026",
-          "url": "https://www.investmentnews.com/etfs/us-etf-flows-hit-204bn-in-october-as-fixed-income-sets-record/268895"
-        }
-      ]
-    },
-    {
       "title": "Central banks bought 42% more gold",
       "stat": "321t",
       "statLabel": "Central bank net gold purchases, Q3 2026 (World Gold Council)",
@@ -474,25 +495,73 @@
           "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks"
         }
       ]
-    },
-    {
-      "title": "Gold ETFs kept growing outside the US",
-      "stat": "$2.7B",
-      "statLabel": "Global gold ETF net inflows, October 2026 (World Gold Council)",
-      "detail": "Global gold ETFs took in $2.7 billion in October, their fourth monthly inflow in a row, and holdings reached a record 4,275 tonnes. Europe added $1.8 billion and Asia $1.3 billion, while North American funds lost $512 million. In Q3, gold ETFs added 211 tonnes.",
-      "sources": [
-        {
-          "name": "World Gold Council, Gold ETF Flows: October 2026, Nov 5 2026",
-          "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/11"
-        },
-        {
-          "name": "World Gold Council, Central bank buying and ETF inflows support gold demand in Q3, Nov 3 2026",
-          "url": "https://www.gold.org/news-and-events/press-releases/central-bank-buying-and-etf-inflows-support-gold-demand-q3/"
-        }
-      ]
     }
   ],
   "insiders": [
+    {
+      "company": "Flagstar Bank",
+      "ticker": "FLG",
+      "who": "Liberty Strategic Capital, the investment firm of director and former US Treasury Secretary Steven Mnuchin",
+      "what": "Bought 5,450,000 shares at about $9.15-$9.21 from Dec 11 to Dec 15, about $50.1 million",
+      "date": "2026-12-15",
+      "detail": "The firm now holds about 80.4 million shares. It led a rescue investment in the bank in 2024, so it is adding to a large existing position rather than starting a new one.",
+      "sources": [
+        {
+          "name": "SEC Form 4, Flagstar Bank, Dec 15, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000910073/000095014226003295/es260867257_4-flg.xml"
+        },
+        {
+          "name": "24/7 Wall St., Former Treasury Secretary Mnuchin is buying Flagstar Bank stock, Dec 16, 2026",
+          "url": "https://247wallst.com/investing/2026/12/16/former-treasury-secretary-mnuchin-is-buying-flagstar-bank-stock-under-10/"
+        }
+      ]
+    },
+    {
+      "company": "Brightstar Lottery",
+      "ticker": "BRSL",
+      "who": "Enrico Drago, director",
+      "what": "Bought 450,000 shares at $8.76 on Dec 15, about $3.94 million",
+      "date": "2026-12-15",
+      "detail": "The purchase was reported on Form 4 on Dec 16, which shows 450,000 shares held after the trade. The company runs lottery systems for governments.",
+      "sources": [
+        {
+          "name": "Finviz, Insider trading, Dec 16, 2026",
+          "url": "https://finviz.com/insidertrading"
+        }
+      ]
+    },
+    {
+      "company": "Cleveland-Cliffs",
+      "ticker": "CLF",
+      "who": "Celso Goncalves Jr., President and CFO",
+      "what": "Bought 50,000 shares at $10.22 on Dec 15, about $511,000",
+      "date": "2026-12-15",
+      "detail": "It came five days after he bought 100,000 shares at a higher price alongside the CEO. He now holds 334,542 shares of the steelmaker directly.",
+      "sources": [
+        {
+          "name": "Finviz, Insider trading, Dec 16, 2026",
+          "url": "https://finviz.com/insidertrading"
+        }
+      ]
+    },
+    {
+      "company": "GE Vernova",
+      "ticker": "GEV",
+      "who": "Stephen F. Angel, director",
+      "what": "Bought 1,500 shares at $695.40 on Dec 11, about $1.04 million",
+      "date": "2026-12-11",
+      "detail": "The open-market purchase came eight days after the CEO said the order backlog should reach at least $250 billion in 2027.",
+      "sources": [
+        {
+          "name": "Stockcircle, Insider buying (Form 4), Dec 16, 2026",
+          "url": "https://stockcircle.com/insider-trades/buying"
+        },
+        {
+          "name": "The Motley Fool, GE Vernova eyes over $250 billion backlog in 2027, Dec 4, 2026",
+          "url": "https://www.fool.com/investing/2026/12/04/ge-vernova-eyes-over-usd250-billion-backlog-in-2027-could-the-stock-rally/"
+        }
+      ]
+    },
     {
       "company": "Matador Resources",
       "ticker": "MTDR",
