@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "assets": [
     {
       "id": "gold",
@@ -13,17 +13,13 @@
         "code": "XAU"
       },
       "context": {
-        "value": "about $3,659/oz",
-        "label": "Gold spot, late Dec 16, 2026",
-        "detail": "Gold fell about 1.2% as the dollar reached its highest level of the year and Treasury yields climbed. Higher yields raise the cost of holding a metal that pays no income.",
+        "value": "about $3,654/oz",
+        "label": "Gold spot, Dec 17, 2026",
+        "detail": "Gold fell 1.3% as the dollar gained 0.6% and Treasury yields rose. More central bank rate rises raise the cost of holding a metal that pays no income.",
         "sources": [
           {
-            "name": "Kitco, Gold and silver prices decline as US dollar tests yearly highs, Dec 16, 2026",
-            "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street"
-          },
-          {
-            "name": "Eurasia Business News, Stock market at close, December 16, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+            "name": "The Edge Malaysia (Bloomberg), US stocks snap two days of declines on AI optimism, Dec 17, 2026",
+            "url": "https://theedgemalaysia.com/node/830071"
           }
         ]
       }
@@ -159,21 +155,17 @@
       "unit": "Yield, %",
       "what": "The interest rate the US government pays to borrow for ten years. It sets the tone for mortgage rates and for how much investors pay for stocks.",
       "context": {
-        "value": "about 4.90%",
-        "label": "US 10-year Treasury yield, Dec 16, 2026",
-        "detail": "The yield rose about 6 basis points as stocks rebounded and oil jumped. November retail sales were flat overall, but the core group that feeds into GDP rose 0.7%, more than expected, and markets see about an 80% chance of a Fed rise in January.",
+        "value": "about 4.89%",
+        "label": "US 10-year Treasury yield, Dec 17, 2026",
+        "detail": "The yield rose about 6 basis points as producer-price data reinforced expectations of more Fed rate rises after the December hike. Japan's rate rise to 1.5% the next day adds another pull on global bond yields.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market at close, December 16, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+            "name": "The Edge Malaysia (Bloomberg), US stocks snap two days of declines on AI optimism, Dec 17, 2026",
+            "url": "https://theedgemalaysia.com/node/830071"
           },
           {
-            "name": "Babypips, Financial and forex market recap, Dec 16, 2026",
-            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16"
-          },
-          {
-            "name": "Kitco, Gold and silver prices decline as US dollar tests yearly highs, Dec 16, 2026",
-            "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street"
+            "name": "Stock Analysis, Bank of Japan lifts rates to 31-year high of 1.5%, Dec 18, 2026",
+            "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
           }
         ]
       }
@@ -186,13 +178,13 @@
       "unit": "Average rate, % (Freddie Mac, weekly)",
       "what": "What a typical buyer pays on a 30-year fixed loan. It follows the 10-year Treasury yield plus a spread for risk and lender costs.",
       "context": {
-        "value": "7.23%",
-        "label": "Freddie Mac 30-year fixed average (PMMS), week of Dec 10, 2026",
-        "detail": "The average 30-year rate edged up to 7.23% from 7.21%, a year after it was 6.22%, and the 15-year rate rose to 6.51%. Freddie Mac said rates stayed in a narrow range for a fourth week as markets digested new data, including the Fed's Dec 9 rate hike.",
+        "value": "7.15%",
+        "label": "Freddie Mac 30-year fixed average (PMMS), week of Dec 17, 2026",
+        "detail": "The average 30-year rate fell to 7.15% from 7.23%, its lowest in over a month, though still well above 6.21% a year earlier. The 15-year rate rose slightly to 6.55%.",
         "sources": [
           {
-            "name": "Freddie Mac via Yahoo Finance, Mortgage rates remain in narrow range at 7.23%, Dec 10, 2026",
-            "url": "https://finance.yahoo.com/real-estate/articles/mortgage-rates-remain-narrow-range-170000718.html"
+            "name": "Freddie Mac via GlobeNewswire, Mortgage rates fall to 7.15%, Dec 17, 2026",
+            "url": "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html"
           }
         ]
       }
@@ -408,13 +400,13 @@
         "code": "bitcoin"
       },
       "context": {
-        "value": "about $43,700",
-        "label": "Bitcoin, afternoon of Dec 16, 2026 (US time)",
-        "detail": "Bitcoin fell about 2.6% and dipped below $43,000 during the day, its fourth daily loss in a row, as money left US spot ETFs and markets prepared for higher interest rates.",
+        "value": "about $43,722",
+        "label": "Bitcoin, Dec 17, 2026",
+        "detail": "Bitcoin fell 3.2% even as US tech stocks rallied, and ether fell 3.5% to about $1,350.",
         "sources": [
           {
-            "name": "Babypips, Financial and forex market recap, Dec 16, 2026",
-            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16"
+            "name": "The Edge Malaysia (Bloomberg), US stocks snap two days of declines on AI optimism, Dec 17, 2026",
+            "url": "https://theedgemalaysia.com/node/830071"
           }
         ]
       }

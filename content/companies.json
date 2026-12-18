@@ -95,15 +95,15 @@
       "detail": "Up from $37.4B in fiscal 2025, about 3.6 times larger."
     },
     "current": {
-      "label": "Latest quarter revenue (Jun–Aug 2026)",
-      "value": "$54.2B",
-      "growth": 379,
-      "detail": "Versus $11.3B a year earlier. Gross margin 86.8%."
+      "label": "Latest quarter revenue (Sep–early Dec 2026, fiscal Q1 2027)",
+      "value": "$63.6B",
+      "growth": 366,
+      "detail": "Versus $13.6B a year earlier and $54.2B the quarter before. GAAP gross margin 86.7%, net income $47.2B. Data center unit revenue $20.9B, up from $2.4B, at a 90% gross margin."
     },
     "future": {
-      "label": "Company outlook, next quarter",
-      "value": "$61.5B",
-      "detail": "Plus or minus $1.5B."
+      "label": "Company outlook, fiscal Q2 2027",
+      "value": "$68.0B",
+      "detail": "Plus or minus $1.5B, with a gross margin of about 87%. The CEO said he expects another record quarter."
     },
     "drivers": [
       "AI servers need far more high-bandwidth memory",
@@ -118,19 +118,25 @@
     "watch": [
       "Memory prices",
       "Competitors' new factory capacity",
-      "Gross margin direction"
+      "Gross margin direction",
+      "Micron's own capital spending ($13.2B last quarter, up from $5.4B a year earlier)"
     ],
-    "updated": "2026-11-12",
+    "updated": "2026-12-18",
     "sources": [
+      {
+        "name": "Micron press release, fiscal Q1 2027 results (SEC), Dec 17, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+      },
       {
         "name": "Micron press release (SEC), Sep 30, 2026",
         "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm"
       }
     ],
-    "why": "AI servers need huge amounts of high-bandwidth memory, and only three companies make it at scale: Micron, Samsung and SK hynix. Supply is tight, so memory prices have soared. That pushed Micron's gross margin to 86.8% last quarter, extraordinary for a memory company.",
+    "why": "AI servers need huge amounts of high-bandwidth memory, and only three companies make it at scale: Micron, Samsung and SK hynix. Supply is tight, so memory prices have soared: revenue in the quarter to early December was 4.7 times the year before, and the gross margin held at about 87%. Capital spending also rose to $13.2B in the quarter, which is how past memory booms eventually turned into gluts.",
     "expect": {
       "company": [
-        "Next quarter revenue of about $61.5B, plus or minus $1.5B, up from $54.2B"
+        "Fiscal Q2 2027 revenue of about $68.0B, plus or minus $1.5B, and gross margin of about 87% (Dec 17, 2026)",
+        "Board added $36B to the share buyback authorization, equal to the quarter's adjusted free cash flow less dividends (Dec 17, 2026)"
       ],
       "analysts": [
         "Analysts debate how long the memory upcycle lasts: past booms ended when new factories came online and prices fell"
@@ -3602,6 +3608,75 @@
       {
         "name": "The Motley Fool, argenx Q3 2026 earnings call transcript, Oct 23, 2026",
         "url": "https://www.fool.com/earnings/call-transcripts/2026/10/23/argenx-argx-q3-2026-earnings-call-transcript/"
+      }
+    ]
+  },
+  {
+    "ticker": "POWL",
+    "name": "Powell Industries",
+    "country": "United States",
+    "sector": "Industrials",
+    "theme": "Power equipment for data centers, utilities and LNG",
+    "what": "Powell builds custom electrical equipment, such as switchgear and power control rooms, that distributes and protects electricity at LNG plants, utilities, factories and data centers.",
+    "past": {
+      "label": "Revenue, fiscal 2026 (year to Sept 2026)",
+      "value": "$1.26B",
+      "detail": "Up 14% from $1.10B in fiscal 2025. Net income rose 22% to $221M, and gross margin widened to 31.3% from 29.4%."
+    },
+    "current": {
+      "label": "Revenue, Q4 fiscal 2026 (July-Sept 2026)",
+      "value": "$397M",
+      "growth": 33,
+      "detail": "Up from $298M a year earlier. Gross margin 34.9%, net income $81.5M (up 59%), diluted EPS $2.23 vs $1.41. Sales to commercial and other industrial customers, which include data centers, rose 179%."
+    },
+    "future": {
+      "label": "Order backlog, Sept 30, 2026",
+      "value": "$2.7B",
+      "detail": "Nearly double the $1.4B of a year earlier and about twice a year's revenue. New orders for fiscal 2026 were $2.6B, up 124%, including a roughly $250M LNG order and an $85M data center order in the last quarter. Management gave no numeric 2027 guidance but said the 2026 margin level is sustainable."
+    },
+    "drivers": [
+      "US LNG export plants under construction",
+      "Utilities investing in power generation and delivery",
+      "Data center electrical demand",
+      "Higher margins on a fuller order book"
+    ],
+    "risks": [
+      "Revenue depends on large one-off projects, so orders and sales can swing from quarter to quarter",
+      "Petrochemical sales fell 42% in fiscal 2026",
+      "LNG and data center projects can be delayed or cancelled",
+      "A small company: big orders make up a large share of its backlog"
+    ],
+    "watch": [
+      "Quarterly orders and book-to-bill (2.0x in fiscal 2026)",
+      "Whether gross margin stays above 30%",
+      "Share of orders from data centers vs oil and gas"
+    ],
+    "why": "Every power plant, LNG terminal and data center needs equipment to switch, control and protect large flows of electricity, and Powell builds it to order. Orders more than doubled in fiscal 2026 to $2.6B, twice what it shipped, so its backlog nearly doubled to $2.7B. A full order book lets it choose work and price it better, which is why margins and profit grew faster than sales.",
+    "expect": {
+      "company": [
+        "Demand across key end markets to remain healthy and momentum to continue into fiscal 2027, with a seasonally slower first quarter (Nov 16, 2026)",
+        "Fiscal 2026 full-year margin profile sustainable in fiscal 2027 (Nov 16, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "LNG, utility and data center projects keep ordering at fiscal 2026's pace, and the backlog converts into sales at today's higher margins.",
+      "base": "Orders cool from a record year, but the $2.7B backlog keeps revenue growing while margins hold near 31%.",
+      "bear": "Large projects are delayed or cancelled, orders drop sharply, and the factory runs below capacity as the backlog shrinks."
+    },
+    "updated": "2026-12-18",
+    "radar": {
+      "added": "2026-12-18",
+      "why": "New orders more than doubled to $2.6B in the year to September 2026, driven by LNG, utilities and data centers, lifting its backlog 96% to $2.7B. Fourth-quarter revenue rose 33% and net income 59%."
+    },
+    "sources": [
+      {
+        "name": "Powell Industries, Q4 and fiscal 2026 results (SEC Exhibit 99.1), Nov 16, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000080420/000008042026000139/ex991-powlq4xfy2026earning.htm"
+      },
+      {
+        "name": "24/7 Wall St., Powell Industries Q4 2026: backlog doubles",
+        "url": "https://247wallst.com/cards/powell-industries-q4-2026-earnings-powl-01m7k4s0m3vt55bdbwf2k46hby"
       }
     ]
   }

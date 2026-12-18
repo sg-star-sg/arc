@@ -2459,5 +2459,42 @@
         "url": "https://www.fxstreet.com/news/euro-climbs-against-british-pound-after-surprise-boe-hold-ecb-decision-looms-202612171234"
       }
     ]
+  },
+  {
+    "id": "finconditions",
+    "m": "economy",
+    "mod": "Money and banks",
+    "title": "Financial conditions: why a rate hike can leave money just as easy to get",
+    "added": "2026-12-18",
+    "layers": [
+      "A central bank controls one price: the overnight interest rate banks charge each other. What actually changes how people spend and invest is a much wider set of prices, which economists call financial conditions: what businesses and households pay to borrow for years rather than overnight, how willing banks are to lend, how much extra yield risky borrowers must pay over the government (the credit spread), how high stock and property prices are, and how strong the currency is. Easy conditions mean money is cheap and plentiful; tight conditions mean it is scarce and dear. The Chicago Fed combines many such measures from money, bond and stock markets and banking into one weekly number, the National Financial Conditions Index, grouped into risk, credit and leverage. By its convention a reading above zero means tighter than average and below zero looser. It runs back to 1970.",
+      "The policy rate is the lever, but financial conditions are the gears it has to turn. Usually they move together: the bank raises its rate, bond yields climb, lenders tighten standards, shares fall and the currency firms. But each gear can slip. Markets may expect cuts soon, so long-term yields stay low. Strong profits or a technology boom can keep stock prices rising, making people feel richer. Investors hungry for yield can squeeze credit spreads. And if inflation is running above the policy rate, the real cost of borrowing is still negative. Japan in December 2026 shows the gap: the Bank of Japan lifted its rate to 1.5%, the highest since 1995, yet core inflation was 2.6%, so the real policy rate was about minus 1%. Governor Kazuo Ueda said formal data suggested conditions remained 'quite loose' and that corporate borrowing rates had not risen much despite the hikes, while surveys were starting to show an effect.",
+      "This is why central banks talk about the neutral rate, the level that neither speeds up nor slows the economy, and why they cannot simply count their rate rises. If the policy rate sits below neutral, or markets offset the move, policy is not yet a brake. One estimate of the US neutral real rate, cited by economist Joseph Tracy of Purdue, was about 1.4%. Estimates like this have wide error bands, so central bankers watch whether conditions are really tightening and adjust: a bank that sees stocks soaring and spreads shrinking after a hike may decide it has to do more, and one that sees credit drying up may stop early. Conditions can also tighten with no rate move at all, as in a market panic, when lenders pull back and spreads blow out, which is why a central bank sometimes pauses even with inflation high.",
+      "Judge a central bank by what is happening to money, not by its headline rate. Check the real rate (the policy rate minus inflation), the direction of long-term yields and mortgage rates, credit spreads, bank lending surveys and the currency. When the bank is hiking but those measures stay easy, expect it to keep going, and expect inflation to be stubborn. When conditions tighten faster than the bank intended, as in a sell-off, expect it to slow down. For your own decisions, what matters is your conditions: the rate you can lock in on a loan, what your cash earns after inflation, and how much your investments rely on money staying cheap.",
+      [
+        "Is the policy rate above or below inflation, and is that gap closing?",
+        "Are long-term borrowing costs and credit spreads moving with the central bank, or against it?",
+        "What would make conditions tighten suddenly without any rate move?",
+        "Which of my own costs or returns depend on money staying easy to get?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Stock Analysis, Bank of Japan lifts rates to 31-year high of 1.5%, Dec 18, 2026",
+        "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+      },
+      {
+        "name": "MLQ.ai, Bank of Japan raises rates to 1.5% in 7-2 vote, Ueda quotes via Reuters, Dec 18, 2026",
+        "url": "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/"
+      },
+      {
+        "name": "Federal Reserve Bank of Chicago, National Financial Conditions Index",
+        "url": "https://www.chicagofed.org/research/data/nfci/current-data"
+      },
+      {
+        "name": "Joseph Tracy, Purdue Daniels School of Business, Monetary policy and financial conditions, 2026",
+        "url": "https://business.purdue.edu/daniels-insights/posts/2026/monetary-policy-and-financial-conditions.php"
+      }
+    ]
   }
 ]
