@@ -2496,5 +2496,42 @@
         "url": "https://business.purdue.edu/daniels-insights/posts/2026/monetary-policy-and-financial-conditions.php"
       }
     ]
+  },
+  {
+    "id": "valuationallowance",
+    "m": "wealth",
+    "mod": "Stocks",
+    "title": "Deferred tax assets and valuation allowances: what a tax charge says about the future",
+    "added": "2026-12-19",
+    "layers": [
+      "A deferred tax asset is a future tax saving a company has already earned. The most common kind comes from losses: in most countries, a business that loses money one year can use that loss to cut its taxable profit in later years. Others come from costs the accounts recognize before the tax authority allows them, such as some stock pay or warranty costs. On the balance sheet these savings sit as an asset, because they will reduce cash taxes later. A valuation allowance is a write-down of that asset. Under US accounting rules (ASC 740), a company must record one when, weighing all the evidence, it is more likely than not, meaning a likelihood of more than 50%, that some of those savings will never be used.",
+      "Start with a simple example. A company's unit in one country loses $100 million and the local tax rate is 25%. It books a $25 million deferred tax asset, because if the unit earns $100 million later, it will pay $25 million less tax. Each quarter the accountants and auditors ask whether enough future profit will show up. They look at four possible sources of taxable income set out in the rules: existing differences that will reverse and create taxable income, future profit from operations, carrying the loss back to earlier profitable years where the law allows it, and tax-planning moves. Then they weigh evidence. The strongest negative evidence is a cumulative loss in recent years, usually measured over three years, which RSM's guide calls difficult to overcome. Positive evidence includes signed contracts, a firm backlog, or assets worth more than their tax value. If the doubt wins, the company records an allowance, and the charge flows through income tax expense. Pre-tax profit is unchanged, but the tax rate jumps and net income falls. Nike's quarter to November 2026 shows this: its tax rate rose to 31.5% from 20.7%, mainly from an allowance on its deferred tax assets in China, and net income fell 31% while operating income fell 18%. The process also runs in reverse. When a business returns to steady profit, the company releases the allowance, tax expense drops, and earnings get a one-time lift that says nothing about the quarter's actual sales.",
+      "Why it matters: the allowance is one of the few places where accounting forces management to put a probability on its own future. A company can talk about a turnaround in a region while its accountants have concluded the opposite. Rules on how long losses last also shape the value of these assets. In the US, net operating losses from tax years after 2020 can generally no longer be carried back (farming losses are an exception), and losses from after 2017 can offset at most 80% of a later year's taxable income, so savings come in slower slices. Other countries set time limits; when losses expire after a fixed number of years, a weak business has a deadline to recover, which makes an allowance more likely. Investors also watch the release side, because a big release can make a mediocre year look like a record one.",
+      "The lesson: read the tax line, not just the profit line. A sudden rise in the tax rate that the company explains as a valuation allowance is a signal about where management's own accountants have lost confidence, and in which country or business. A sudden drop from a release is the opposite signal, but it is a one-time gain, so strip it out before judging earnings growth. Compare operating income, which the tax charge does not touch, with net income to see how much of a swing is real business and how much is accounting judgment. In your own business, remember that past losses can be worth money later, but only if you return to profit before the rules let them lapse.",
+      [
+        "Did the tax rate move sharply this quarter, and does the company say why?",
+        "Is the valuation allowance tied to one country or business, and what does that say about its recovery?",
+        "How much of the change in net income is operating performance, and how much is a one-time tax charge or release?",
+        "Would earnings growth still look strong if a past allowance release were removed?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "RSM, Accounting for income taxes: valuation allowance, Dec 2023",
+        "url": "https://rsmus.com/content/dam/rsm/insights/financial-reporting/1pdf/accounting-for-income-taxes-valuation-allowance.pdf"
+      },
+      {
+        "name": "IRS, Instructions for Form 172 (net operating losses), Dec 2024",
+        "url": "https://www.irs.gov/instructions/i172"
+      },
+      {
+        "name": "Nike, Fiscal 2027 second quarter results, Dec 17, 2026",
+        "url": "https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results"
+      },
+      {
+        "name": "Stock Analysis, Nike misses Q2 estimates as revenue falls 11% and Greater China drops 29%, Dec 17, 2026",
+        "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/"
+      }
+    ]
   }
 ]

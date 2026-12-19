@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -322,6 +322,22 @@
   ],
   "flows": [
     {
+      "title": "Investors went bargain hunting in tech funds as Europe kept drawing money",
+      "stat": "+$12.54B",
+      "statLabel": "Net flows into global equity funds, week to Dec 16, 2026 (LSEG Lipper)",
+      "detail": "European equity funds took in $13.59 billion, the most since mid-November, and Asian funds $3.56 billion, while US equity funds lost $8.1 billion. Technology funds drew $8.63 billion worldwide, ending three weeks of outflows. Bond funds lost money for a sixth week and money market funds lost $98.82 billion.",
+      "sources": [
+        {
+          "name": "Reuters via Yahoo Finance, European funds lead weekly inflows into global equity funds in the week to December 16, Dec 18, 2026",
+          "url": "https://uk.finance.yahoo.com/news/european-funds-lead-weekly-inflows-100623395.html"
+        },
+        {
+          "name": "Reuters via WTVB, Bargain hunting in beaten-down technology funds eases US equity fund outflows, Dec 18, 2026",
+          "url": "https://wtvbam.com/2026/12/18/bargain-hunting-in-beaten-down-technology-funds-eases-us-equity-fund-outflows-in-week-to-december-16/"
+        }
+      ]
+    },
+    {
       "title": "Money market funds dipped from a record, as institutions pulled cash",
       "stat": "$8.07T",
       "statLabel": "US money market fund assets, week ended Dec 16, 2026 (ICI)",
@@ -492,25 +508,69 @@
           "url": "https://finance.biggo.com/news/e7a16a2e-2c79-4d72-9c78-f5fb7ab35144"
         }
       ]
-    },
-    {
-      "title": "Central banks bought 42% more gold",
-      "stat": "321t",
-      "statLabel": "Central bank net gold purchases, Q3 2026 (World Gold Council)",
-      "detail": "Central banks bought 321 tonnes of gold in the third quarter, up 42% from a year earlier, bringing 2026 purchases to 675 tonnes. China's central bank reported the most at 63 tonnes, followed by Poland at 40 tonnes, while Russia sold 19 tonnes. Total gold demand was 1,369 tonnes, worth $188 billion (up 22%), at an average price of $4,262 an ounce.",
-      "sources": [
-        {
-          "name": "World Gold Council, Central bank buying and ETF inflows support gold demand in Q3, Nov 3 2026",
-          "url": "https://www.gold.org/news-and-events/press-releases/central-bank-buying-and-etf-inflows-support-gold-demand-q3/"
-        },
-        {
-          "name": "World Gold Council, Gold Demand Trends Q3 2026: Central Banks",
-          "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks"
-        }
-      ]
     }
   ],
   "insiders": [
+    {
+      "company": "Expro Group",
+      "ticker": "XPRO",
+      "who": "Michael Jardon, President and CEO",
+      "what": "Bought 25,000 shares at $10.30 on Dec 17, about $258,000",
+      "date": "2026-12-17",
+      "detail": "He now holds 582,642 shares. Expro provides well services and equipment to oil and gas producers.",
+      "sources": [
+        {
+          "name": "SEC Form 4, Expro Group, filed Dec 17, 2026",
+          "url": "http://www.sec.gov/Archives/edgar/data/1882881/000143774926040179/xslF345X06/rdgdoc.xml"
+        },
+        {
+          "name": "Finviz insider trading, Michael Jardon",
+          "url": "https://finviz.com/insidertrading?oc=1882881&tc=7"
+        }
+      ]
+    },
+    {
+      "company": "Life360",
+      "ticker": "LIF",
+      "who": "Lauren Antonoff, CEO",
+      "what": "Bought 15,000 shares at $34.38 on Dec 16, about $516,000",
+      "date": "2026-12-16",
+      "detail": "The purchase raised her direct holdings by about 5%; the stock closed 13% above her price by Dec 18. In the same week, insiders across the market sold about $25 for every $1 they bought, mostly under prearranged plans.",
+      "sources": [
+        {
+          "name": "Unusual Whales, Lemonade's president and Stifel's CEO each bought $1M of their companies' stock, Dec 18, 2026",
+          "url": "https://unusualwhales.com/news/insider-buying-lemonade-stifel-matador-week-2026-12-18"
+        }
+      ]
+    },
+    {
+      "company": "Lemonade",
+      "ticker": "LMND",
+      "who": "Shai Wininger, President and co-founder",
+      "what": "Bought 28,000 shares at an average of $36.08 on Dec 14, about $1.0 million",
+      "date": "2026-12-14",
+      "detail": "He holds 4,444,873 shares directly, about 1% more than before. Lemonade is a digital insurer.",
+      "sources": [
+        {
+          "name": "Unusual Whales, Lemonade's president and Stifel's CEO each bought $1M of their companies' stock, Dec 18, 2026",
+          "url": "https://unusualwhales.com/news/insider-buying-lemonade-stifel-matador-week-2026-12-18"
+        }
+      ]
+    },
+    {
+      "company": "Stifel Financial",
+      "ticker": "SF",
+      "who": "Ronald Kruszewski, CEO",
+      "what": "Bought 16,000 shares at $62.50 on Dec 11, about $1.0 million",
+      "date": "2026-12-11",
+      "detail": "The purchase was made outside a prearranged trading plan. Stifel is a US investment bank and wealth manager.",
+      "sources": [
+        {
+          "name": "Unusual Whales, Lemonade's president and Stifel's CEO each bought $1M of their companies' stock, Dec 18, 2026",
+          "url": "https://unusualwhales.com/news/insider-buying-lemonade-stifel-matador-week-2026-12-18"
+        }
+      ]
+    },
     {
       "company": "Ladder Capital",
       "ticker": "LADR",

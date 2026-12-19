@@ -3679,5 +3679,80 @@
         "url": "https://247wallst.com/cards/powell-industries-q4-2026-earnings-powl-01m7k4s0m3vt55bdbwf2k46hby"
       }
     ]
+  },
+  {
+    "ticker": "ASML",
+    "name": "ASML Holding",
+    "country": "Netherlands",
+    "sector": "Technology",
+    "theme": "Lithography machines that print the world's most advanced chips",
+    "what": "ASML makes the lithography machines that chipmakers use to print circuit patterns onto silicon, and it is the only maker of the extreme ultraviolet (EUV) machines needed for the most advanced chips.",
+    "past": {
+      "label": "Net sales, 2025 (company outlook as of Oct 2025)",
+      "value": "~€32.5B",
+      "detail": "In October 2025 ASML expected 2025 sales of around €32.5 billion and said 2026 would be, at worst, flat. It now guides 2026 sales to €44-45 billion, roughly a third higher."
+    },
+    "current": {
+      "label": "Net sales, Q3 2026 (July-Sept)",
+      "value": "€11.7B",
+      "growth": 55,
+      "detail": "A record, up 55% from a year earlier and 25% from the second quarter, near the top of its guidance. Gross margin was 57.5%, above guidance, and net income was €5.0 billion. Sales of services and upgrades to machines already installed were €3.3 billion."
+    },
+    "future": {
+      "label": "Q4 2026 sales guidance",
+      "value": "€14.2-15.2B",
+      "detail": "Guidance for a gross margin of around 57%. ASML says its planned supply for both 2027 and 2028 will not fully meet customer demand, after planning a 30% increase in some EUV and immersion capacity for 2027, and that customers want to place orders for 2029 and even 2030."
+    },
+    "drivers": [
+      "Chipmakers adding capacity for AI chips and high-bandwidth memory",
+      "Memory makers raising spending (Micron spent $13.2B on plants and equipment in one quarter)",
+      "A monopoly on EUV machines",
+      "Growing service revenue from a large installed base"
+    ],
+    "risks": [
+      "Export controls limit what it can sell to China, once a large share of sales",
+      "Chipmaker spending is cyclical and can be cut quickly if AI demand slows",
+      "Supply limits mean it cannot meet all demand, which could slow growth",
+      "A highly valued stock is sensitive to any slowdown in orders"
+    ],
+    "watch": [
+      "Quarterly net bookings when it reports in January",
+      "Whether 2027 capacity expands beyond the planned 30%",
+      "Gross margin near 57%",
+      "Sales to China"
+    ],
+    "why": "Every advanced chip, from AI processors to the latest memory, needs ASML's machines, and only ASML makes EUV systems. Sales rose 55% in a year to a record €11.7 billion as chipmakers race to add AI capacity, and margins rose with volume. It now says demand for 2027 and 2028 exceeds what it can build.",
+    "expect": {
+      "company": [
+        "Q4 2026 total net sales of €14.2B-€15.2B and gross margin around 57% (Oct 2026)",
+        "Full-year 2026 total net sales of €44B-€45B, gross margin around 56% (Oct 2026)",
+        "Planned supply for 2027 and 2028 will not fully meet customer demand (Oct 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "AI and memory spending keeps rising, ASML adds capacity faster than planned, and orders for 2028-2030 lock in years of growth at higher margins.",
+      "base": "Demand stays above supply through 2027, sales grow as new capacity comes online, and margins hold near guidance.",
+      "bear": "AI spending is cut after financing strains, chipmakers delay machine orders, and tighter export rules shrink sales to China."
+    },
+    "updated": "2026-12-19",
+    "radar": {
+      "added": "2026-12-19",
+      "why": "Third-quarter 2026 sales rose 55% from a year earlier to a record €11.7 billion, and ASML says its planned supply for 2027 and 2028 will not fully meet demand. Memory makers are spending heavily on new plants, with Micron's latest quarter showing $13.2 billion of capital spending."
+    },
+    "sources": [
+      {
+        "name": "StorageNewsletter (ASML press release), ASML fiscal Q3 2026 financial results, Oct 27, 2026",
+        "url": "https://www.storagenewsletter.com/2026/10/27/asml-fiscal-3q26-financial-results/"
+      },
+      {
+        "name": "Reuters via Yahoo Finance, Global AI rush helps ASML beat orders estimates, Oct 15, 2025",
+        "url": "https://finance.yahoo.com/news/asmls-third-quarter-bookings-above-051227435.html"
+      },
+      {
+        "name": "Micron press release, fiscal Q1 2027 results (SEC), Dec 17, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+      }
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "assets": [
     {
       "id": "gold",
@@ -13,13 +13,13 @@
         "code": "XAU"
       },
       "context": {
-        "value": "about $3,654/oz",
-        "label": "Gold spot, Dec 17, 2026",
-        "detail": "Gold fell 1.3% as the dollar gained 0.6% and Treasury yields rose. More central bank rate rises raise the cost of holding a metal that pays no income.",
+        "value": "about $3,655/oz",
+        "label": "Gold spot, Dec 18, 2026 (Reuters, via Eurasia Business News)",
+        "detail": "Gold fell 1.1% on the day and was headed for a second weekly drop, as the dollar firmed and the 10-year Treasury yield neared 5%. Higher yields and more expected Fed hikes raise the cost of holding a metal that pays nothing.",
         "sources": [
           {
-            "name": "The Edge Malaysia (Bloomberg), US stocks snap two days of declines on AI optimism, Dec 17, 2026",
-            "url": "https://theedgemalaysia.com/node/830071"
+            "name": "Eurasia Business News, Stock market today, December 18, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/"
           }
         ]
       }
@@ -36,13 +36,13 @@
         "code": "XAG"
       },
       "context": {
-        "value": "$42.26/oz",
-        "label": "Silver spot, late Dec 16, 2026",
-        "detail": "Silver slipped about 0.9%, less than gold, as the stronger dollar and higher yields weighed on precious metals. An ounce of gold buys about 87 ounces of silver.",
+        "value": "about $42.61/oz",
+        "label": "Silver spot, Dec 18, 2026",
+        "detail": "Silver fell 1.9%, more than gold, on the same pressure from a firmer dollar and rising yields.",
         "sources": [
           {
-            "name": "Kitco, Gold and silver prices decline as US dollar tests yearly highs, Dec 16, 2026",
-            "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street"
+            "name": "Eurasia Business News, Stock market today, December 18, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/"
           }
         ]
       }
@@ -105,21 +105,17 @@
       "unit": "US$ per barrel (futures)",
       "what": "The global oil benchmark. Moves with supply decisions by OPEC+, conflict in the Gulf, and demand from China and the US.",
       "context": {
-        "value": "about $86.18/bbl",
-        "label": "Brent crude settle, Dec 16, 2026",
-        "detail": "Brent jumped about 3.6%, its biggest one-day gain since Nov 5, after reports of attacks on tankers in and around the Gulf and a surprise drop of 2.1 million barrels in US crude stocks. It had closed at its lowest since early August a day earlier.",
+        "value": "$90.02/bbl",
+        "label": "Brent crude settle (February contract), Dec 18, 2026",
+        "detail": "Brent rose about 6% over the week on attacks on Iranian tankers and an unexpected drop in US crude stocks, but it is still down more than 7% for the month and far below late-October highs near $118.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market at close, December 16, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+            "name": "Eurasia Business News, Stock market today, December 18, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/"
           },
           {
-            "name": "Strategitz, Global markets close, Dec 16, 2026",
-            "url": "https://strategitz.substack.com/p/global-markets-close-121626-chips"
-          },
-          {
-            "name": "Babypips, Financial and forex market recap, Dec 16, 2026",
-            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16"
+            "name": "The Blye Sheet, After the Bell, week ending December 18, 2026",
+            "url": "https://theblyesheet.substack.com/p/the-blye-sheet-after-the-bell-week"
           }
         ]
       }
@@ -155,17 +151,17 @@
       "unit": "Yield, %",
       "what": "The interest rate the US government pays to borrow for ten years. It sets the tone for mortgage rates and for how much investors pay for stocks.",
       "context": {
-        "value": "about 4.89%",
-        "label": "US 10-year Treasury yield, Dec 17, 2026",
-        "detail": "The yield rose about 6 basis points as producer-price data reinforced expectations of more Fed rate rises after the December hike. Japan's rate rise to 1.5% the next day adds another pull on global bond yields.",
+        "value": "about 4.99%",
+        "label": "US 10-year Treasury yield, Dec 18, 2026",
+        "detail": "The yield rose about 10 basis points over the week (Tradeweb: 4.978% at 3pm) while the 2-year slipped to 4.82%. Markets priced more than two further Fed hikes through mid-2027 after Fed officials said more may be needed.",
         "sources": [
           {
-            "name": "The Edge Malaysia (Bloomberg), US stocks snap two days of declines on AI optimism, Dec 17, 2026",
-            "url": "https://theedgemalaysia.com/node/830071"
+            "name": "Eurasia Business News, Stock market today, December 18, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/"
           },
           {
-            "name": "Stock Analysis, Bank of Japan lifts rates to 31-year high of 1.5%, Dec 18, 2026",
-            "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+            "name": "The Blye Sheet, After the Bell, week ending December 18, 2026",
+            "url": "https://theblyesheet.substack.com/p/the-blye-sheet-after-the-bell-week"
           }
         ]
       }
@@ -197,17 +193,17 @@
       "unit": "Index vs six major currencies",
       "what": "Measures the dollar against the euro, yen, pound and others. A stronger dollar makes imports cheaper for Americans and dollar debts heavier for other countries.",
       "context": {
-        "value": "about 106.20",
-        "label": "US dollar index, Dec 17, 2026, after the European Central Bank decision",
-        "detail": "The index eased from a 21-month high of 106.65 on Dec 16. The European Central Bank's rise to 2.75% was expected and the Bank of England unexpectedly held at 4%, so neither did much to close the gap with the Fed, which futures expect to raise again in January.",
+        "value": "about 100.54",
+        "label": "US dollar index, Dec 18, 2026",
+        "detail": "The dollar firmed as Treasury yields rose and Fed officials signaled more hikes, even as the Bank of Japan raised its rate to 1.5%.",
         "sources": [
           {
-            "name": "FXStreet, Euro shows little reaction to ECB rate hike, Dec 17, 2026",
-            "url": "https://www.fxstreet.com/news/euro-shows-little-reaction-to-ecb-rate-hike-softer-us-dollar-lends-support-202612171356"
+            "name": "Eurasia Business News, Stock market today, December 18, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/"
           },
           {
-            "name": "Bank of England, Monetary Policy Summary and minutes, Dec 17, 2026",
-            "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+            "name": "The Blye Sheet, After the Bell, week ending December 18, 2026",
+            "url": "https://theblyesheet.substack.com/p/the-blye-sheet-after-the-bell-week"
           }
         ]
       }
@@ -258,21 +254,17 @@
       "unit": "Index points",
       "what": "500 large US companies weighted by size. The benchmark most US investors measure themselves against.",
       "context": {
-        "value": "6,974.08",
-        "label": "S&P 500 close, Dec 16, 2026",
-        "detail": "The index rose 1.17%, its best day since late November, led by chipmakers. Micron gained 7.9% on an $8.5 billion supply deal with Apple, and reports that the US would allow more chip exports to China lifted AMD and Nvidia.",
+        "value": "up 3.3% for the week",
+        "label": "S&P 500, week ending Dec 18, 2026",
+        "detail": "The index rose about 1.5% on Friday to its highest close since Dec 3, its strongest three-day run since April 2025, with all 11 sectors up. A rebound in AI stocks, a record options expiry and year-end buying drove it; Micron fell about 8% despite beating forecasts.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market at close, December 16, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+            "name": "The Blye Sheet, After the Bell, week ending December 18, 2026",
+            "url": "https://theblyesheet.substack.com/p/the-blye-sheet-after-the-bell-week"
           },
           {
-            "name": "Strategitz, Global markets close, Dec 16, 2026",
-            "url": "https://strategitz.substack.com/p/global-markets-close-121626-chips"
-          },
-          {
-            "name": "Kitco, Gold and silver prices decline as US dollar tests yearly highs, Dec 16, 2026",
-            "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street"
+            "name": "Eurasia Business News, Stock market today, December 18, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/"
           }
         ]
       }
@@ -285,21 +277,17 @@
       "unit": "Index points",
       "what": "Heavy in technology and AI companies, so it moves more than the S&P 500.",
       "context": {
-        "value": "23,448.50",
-        "label": "Nasdaq Composite close, Dec 16, 2026",
-        "detail": "The Nasdaq rose 1.48% as chip stocks rallied: AMD gained about 9%, Micron 7.9% and Nvidia 3.4%. Micron reports results after the close on Dec 17, a test of whether demand for AI memory is holding up.",
+        "value": "up 5.5% for the week",
+        "label": "Nasdaq Composite, week ending Dec 18, 2026",
+        "detail": "The Nasdaq gained 7.7% in three sessions as AMD, Super Micro and other AI stocks rebounded, but it remains about 9.8% below its October record.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market at close, December 16, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+            "name": "The Blye Sheet, After the Bell, week ending December 18, 2026",
+            "url": "https://theblyesheet.substack.com/p/the-blye-sheet-after-the-bell-week"
           },
           {
-            "name": "Strategitz, Global markets close, Dec 16, 2026",
-            "url": "https://strategitz.substack.com/p/global-markets-close-121626-chips"
-          },
-          {
-            "name": "Babypips, Financial and forex market recap, Dec 16, 2026",
-            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16"
+            "name": "Eurasia Business News, Stock market today, December 18, 2026",
+            "url": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/"
           }
         ]
       }

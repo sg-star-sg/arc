@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-19-nike-china-tax-writeoff",
+    "date": "2026-12-19",
+    "kind": "Signal",
+    "m": "business",
+    "title": "Nike's sales fall 11%, and it writes off future tax savings in China",
+    "stat": "-29%",
+    "statLabel": "Nike revenue in Greater China, Sept-Nov 2026, vs a year earlier ($1.01B)",
+    "body": "Nike's revenue fell 11% to $11.0 billion in the quarter to Nov 30, 2026, with Greater China down 29%, Converse down 27% and North America down 8%. Profit fell faster than sales: operating income dropped 18% to $820 million and net income 31% to $543 million. One reason was tax. Nike's tax rate jumped to 31.5% from 20.7%, mainly because it recognized a valuation allowance on deferred tax assets in China, an admission that it no longer expects enough profit there to use past tax savings. Nike kept its full-year outlook: revenue down by a high-single-digit percentage and adjusted earnings of $1.15 to $1.35 a share.",
+    "why": "When a company writes down tax assets in a country, it is telling you something its sales numbers do not: its own accountants doubt that business will be profitable soon. For anyone reading results, a sudden jump in the tax rate is worth one extra line of reading, because it can reveal where management has quietly lowered its expectations. For founders, it is a reminder that a strong brand does not protect a market once local rivals and discounting take hold.",
+    "lessons": [
+      "valuationallowance",
+      "guidance",
+      "readco"
+    ],
+    "sources": [
+      {
+        "name": "Nike, Fiscal 2027 second quarter results, Dec 17, 2026",
+        "url": "https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results"
+      },
+      {
+        "name": "Stock Analysis, Nike misses Q2 estimates as revenue falls 11% and Greater China drops 29%, Dec 17, 2026",
+        "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/"
+      },
+      {
+        "name": "AskTraders, Nike sales fall 11% as EPS matches forecast, Dec 17, 2026",
+        "url": "https://www.asktraders.com/analysis/nike-sales-fall-11-as-eps-matches-forecast-shares-slip-after-hours/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-18-japan-rates-31-year-high",
     "date": "2026-12-18",
     "kind": "Signal",
