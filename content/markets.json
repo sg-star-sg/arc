@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "assets": [
     {
       "id": "gold",
@@ -59,17 +59,13 @@
         "code": "XPT"
       },
       "context": {
-        "value": "$1,286.64/oz",
-        "label": "Platinum spot, Dec 14, 2026",
-        "detail": "Platinum fell about 2% alongside gold and silver after trading between $1,276 and $1,318 during the day, with the dollar at a 21-month high.",
+        "value": "$1,328.59/oz",
+        "label": "Platinum, close on Dec 18, 2026",
+        "detail": "Platinum rose 1.6% over the week as stocks rallied, but it is still about 37% lower than at the end of 2025, when it traded near $2,107.",
         "sources": [
           {
-            "name": "MetalCharts, Metals market report, Dec 14, 2026",
-            "url": "https://metalcharts.org/market-report/2026-12-14"
-          },
-          {
-            "name": "Investrade, Market review: December 14, 2026",
-            "url": "https://investrade.com/market-review-december-14-2026/"
+            "name": "MeltValue, Platinum price on December 18, 2026",
+            "url": "https://meltvalue.com/platinum-price-on/2026-12-18"
           }
         ]
       }
@@ -323,13 +319,13 @@
       "unit": "Index points",
       "what": "225 large Japanese companies. Moves with the yen, exports and chip stocks.",
       "context": {
-        "value": "about 59,766",
-        "label": "Nikkei 225, Dec 17, 2026 (during trading, not a close)",
-        "detail": "The Nikkei gained about 3% as chip and AI shares followed Wall Street higher. The Bank of Japan decides on Friday, and a rise to 1.50% is widely expected.",
+        "value": "60,482.35",
+        "label": "Nikkei 225 close, Dec 18, 2026",
+        "detail": "The Nikkei rose 1.2% after a 3% gain the day before, as chip shares followed Nvidia's 12% jump on Wall Street. It held its gains even as the Bank of Japan raised its rate to 1.5%, the highest in 31 years.",
         "sources": [
           {
-            "name": "Eurasia Business News, European and Asian stock markets, Dec 17, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/17/european-and-asian-stock-markets-today-december-17-2026-tech-rally-lifts-europe-and-asia-ahead-of-ecb/"
+            "name": "Kotak Neo, Nikkei 225 gains 1.2% as Bank of Japan raises interest rates to 31-year high, Dec 18, 2026",
+            "url": "https://www.kotakneo.com/news/global-markets/japan-stock-market-today-nikkei-225-gains-1-2-percent-as-bank-of-japan-raises-interest-rates-to-31-year-high"
           }
         ]
       }
@@ -342,17 +338,13 @@
       "unit": "Index points",
       "what": "30 large companies on the Bombay Stock Exchange, a gauge of India's fast-growing economy.",
       "context": {
-        "value": "84,459.91",
-        "label": "BSE Sensex close, Dec 15, 2026 (Nifty 50: 25,900.60)",
-        "detail": "The Sensex slipped 0.17% in a narrow range, with private banks down and carmakers up, even after India signed an interim trade agreement with the US that sets a 17% tariff on its exports.",
+        "value": "83,654.40",
+        "label": "BSE Sensex close, Dec 18, 2026 (Nifty 50: 25,728.55)",
+        "detail": "Indian stocks fell for the week even as the Nasdaq gained 5.5%, while Brent crude rose about 5% in the week toward $90, a cost India imports.",
         "sources": [
           {
-            "name": "Kotak Neo, Closing bell, Dec 15, 2026",
-            "url": "https://www.kotakneo.com/news/market-news/closing-bell-15-december-2026-bse-sensex-and-nifty-50-end-in-negative-broader-markets-finish-mixed/"
-          },
-          {
-            "name": "Business Standard, Stock market live, Dec 15, 2026",
-            "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
+            "name": "NiftyTrader, Global markets today, Dec 19: Nasdaq surges 5.51% this week, oil near $90",
+            "url": "https://www.niftytrader.in/markets/global-markets-today-dec-19-nasdaq-nifty/"
           }
         ]
       }
@@ -388,13 +380,17 @@
         "code": "bitcoin"
       },
       "context": {
-        "value": "about $43,722",
-        "label": "Bitcoin, Dec 17, 2026",
-        "detail": "Bitcoin fell 3.2% even as US tech stocks rallied, and ether fell 3.5% to about $1,350.",
+        "value": "$44,442",
+        "label": "Bitcoin, 6:30 a.m. ET, Dec 18, 2026",
+        "detail": "Bitcoin fell 2.6% in a day and is down about 31% in a month and 48% in a year, even as stocks rallied. It ended 2025 near $87,500, so it has lost roughly half its value in 2026.",
         "sources": [
           {
-            "name": "The Edge Malaysia (Bloomberg), US stocks snap two days of declines on AI optimism, Dec 17, 2026",
-            "url": "https://theedgemalaysia.com/node/830071"
+            "name": "Fortune, Price of bitcoin, Dec 18, 2026",
+            "url": "https://fortune.com/article/price-of-bitcoin-12-18-2026/"
+          },
+          {
+            "name": "PrimeXBT, Bitcoin falls over 20% in December and loses about half its value in 2026, Dec 18, 2026",
+            "url": "https://primexbt.com/news/bitcoin-falls-over-20-in-december-and-loses-about-half-its-value-in-2026/"
           }
         ]
       }

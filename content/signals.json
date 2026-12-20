@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-20-housing-permits-six-year-low",
+    "date": "2026-12-20",
+    "kind": "Signal",
+    "m": "economy",
+    "title": "Permits to build new homes fall to their lowest since 2020",
+    "stat": "-15.8%",
+    "statLabel": "US building permits, November 2026, vs a year earlier (1.191 million a year, annualized)",
+    "body": "Permits to build new homes fell 8.2% in November to an annual pace of 1.191 million, the lowest since April 2020 and 15.8% below a year earlier. Single-family starts dropped to 786,000, down 15.4% in a year and the fewest in about six and a half years, while completions fell to their lowest since 2018. The same week, the homebuilder Lennar said new orders fell 20% in the quarter to Nov. 30, its gross margin on homes dropped to 12.2% from 17.0%, and quarterly profit fell to $14 million from $490 million. With the 30-year mortgage rate near 7.2%, against 6.22% a year earlier, builders are cutting prices and still selling fewer homes.",
+    "why": "Permits are the first step in building a home, so a fall today means fewer new homes finished in 2027 and 2028, which tends to support prices for existing homes even while sales are weak. Housing is also one of the earliest signals of a slowing economy, because it reacts to interest rates before almost anything else. If you plan to buy, builders' discounts and incentives are unusually large right now; if you own a business tied to construction or home furnishing, the permit numbers are your order book for next year.",
+    "lessons": [
+      "housingpipeline",
+      "newhomes",
+      "indicators"
+    ],
+    "sources": [
+      {
+        "name": "Stock Analysis, US housing starts fall to 1.191 million in November, permits lowest since April 2020, Dec 17, 2026",
+        "url": "https://stockanalysis.com/news/us-housing-starts-november-2026/"
+      },
+      {
+        "name": "KPMG Economics, Permits point to weaker 2027 (November 2026 housing starts), Dec 2026",
+        "url": "https://kpmg.com/us/en/articles/2026/november-2026-housing-starts.html"
+      },
+      {
+        "name": "Lennar, Fourth quarter and fiscal 2026 results (SEC Form 8-K exhibit), Dec 16, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000920760/000162828026079770/ex991-20261130x8kq4.htm"
+      }
+    ]
+  },
+  {
     "id": "2026-12-19-nike-china-tax-writeoff",
     "date": "2026-12-19",
     "kind": "Signal",

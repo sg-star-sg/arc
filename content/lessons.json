@@ -2533,5 +2533,42 @@
         "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/"
       }
     ]
+  },
+  {
+    "id": "housingpipeline",
+    "m": "economy",
+    "mod": "Cycles and crises",
+    "title": "Permits, starts and completions: why housing turns before the economy does",
+    "added": "2026-12-20",
+    "layers": [
+      "Every new home in the US passes through a pipeline that the Census Bureau measures each month. First a builder gets a building permit from the local government. Then the home is started, meaning the foundation is dug. Months later it is completed. Each stage is reported as a seasonally adjusted annual rate: the November 2026 figure of 1.191 million permits means that if every month were like November, about 1.19 million homes would be approved in a year. Between the stages sit two stockpiles worth knowing: homes permitted but not yet started (277,000 in November 2026) and homes under construction (1.29 million). Single-family homes and apartment buildings of five or more units are reported separately, and they behave differently: apartments are planned years ahead by developers, while single-family homes respond quickly to what buyers can afford this month.",
+      "The pipeline turns because builders follow buyers, and buyers follow mortgage rates. When the 30-year rate rises from about 6.2% to 7.2%, as it did between late 2025 and late 2026, the monthly payment on the same loan rises by about 11%, and fewer families qualify. Builders respond in stages. First they offer incentives: rate buydowns, closing costs, upgrades. In late 2026 the average builder discount was 7%, the most in four years, and nearly two-thirds offered incentives. Then they accept lower margins: Lennar's gross margin on homes fell to 12.2% in its quarter to Nov. 30, 2026, from 17.0% a year earlier, and it guided to about 11% for the next quarter. Finally they stop buying land and pulling permits, because there is no point starting homes they will have to sell at a loss. That is why permits fall before starts, and starts before completions. KPMG's economists put it simply after the November data: permits falling faster than starts leaves a narrower pipeline for the following year.",
+      "Housing matters far beyond its share of the economy because it is the most interest-rate-sensitive thing households buy, and it pulls a long chain of spending with it: lumber, concrete, appliances, furniture, carpet, mortgages, insurance, moving trucks and local jobs. In 2007 the economist Edward Leamer argued that 'of the components of GDP, residential investment offers by far the best early warning sign of an oncoming recession'. He counted eight US recessions since World War II that were preceded by substantial problems in housing and consumer durables. The two exceptions he named were the defense cutbacks after the Korean War in 1953 and the dot-com bust of 2001, downturns that started outside the household. His conclusion was that housing starts and their change are 'the best forward-looking indicator of the cycle' he knew. Housing is not a perfect forecaster, but when it weakens, the rest of the economy usually feels it later.",
+      "Read housing data as a pipeline, not a headline. Watch permits first, because they lead; single-family permits most of all, because apartments are lumpy and planned long in advance. Compare the year-over-year change, which removes seasonal noise better than one month's move. Then check the builders: their orders, cancellation rates, incentives and gross margins show whether weakness is about demand or just timing. A falling pipeline has two sides. In the short run it means fewer jobs and less spending tied to construction, and weaker profits for builders and their suppliers. In the longer run it means fewer new homes, which can keep prices of existing homes firm and rents rising once demand returns. That is why the US can have falling home sales and stubborn home prices at the same time.",
+      [
+        "Are building permits in my area rising or falling compared with a year ago, and is the change in single-family homes or apartments?",
+        "How large are the incentives builders near me are offering, and what would the same home cost after they end?",
+        "If my business depends on new construction, what share of next year's sales depends on homes that have not been permitted yet?",
+        "If fewer homes are built for two years, what happens to rents and existing home prices once mortgage rates fall?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Edward E. Leamer, Housing IS the Business Cycle, NBER Working Paper 13428 (Jackson Hole symposium, 2007)",
+        "url": "https://www.nber.org/papers/w13428"
+      },
+      {
+        "name": "KPMG Economics, Permits point to weaker 2027 (November 2026 housing starts), Dec 2026",
+        "url": "https://kpmg.com/us/en/articles/2026/november-2026-housing-starts.html"
+      },
+      {
+        "name": "Lennar, Fourth quarter and fiscal 2026 results (SEC Form 8-K exhibit), Dec 16, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000920760/000162828026079770/ex991-20261130x8kq4.htm"
+      },
+      {
+        "name": "Reuters via WHTC, US single-family housing starts dive to 6-1/2-year low in November, Dec 17, 2026",
+        "url": "https://whtc.com/2026/12/17/us-single-family-housing-starts-dive-to-6-1-2-year-low-in-november/"
+      }
+    ]
   }
 ]

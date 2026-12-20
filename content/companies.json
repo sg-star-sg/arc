@@ -3754,5 +3754,82 @@
         "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
       }
     ]
+  },
+  {
+    "ticker": "ATEYY",
+    "name": "Advantest",
+    "country": "Japan",
+    "sector": "Technology",
+    "theme": "Machines that test AI chips before they ship",
+    "what": "Advantest makes the automated test systems that chipmakers use to check every processor and memory chip for defects before it is packaged and sold, and it is the largest supplier of testers for AI chips.",
+    "past": {
+      "label": "Net sales, fiscal 2025 (April 2025-March 2026)",
+      "value": "¥1.13T",
+      "detail": "Sales were ¥1.1288 trillion with operating income of ¥499.3 billion, an operating margin of 44.2%."
+    },
+    "current": {
+      "label": "Net sales, fiscal Q2 2026 (July-Sept 2026)",
+      "value": "¥477.7B",
+      "growth": 81.7,
+      "detail": "A record, up 81.7% from a year earlier and 30% from the previous quarter. Operating income rose 146% to ¥266.8 billion, an operating margin of 55.9%, and gross margin topped 70%. Testers for processor-type chips (SoC) brought in ¥353.3 billion and memory testers ¥53.4 billion. 99.4% of first-half sales came from customers outside Japan."
+    },
+    "future": {
+      "label": "Full-year forecast, fiscal 2026 (to March 2027)",
+      "value": "¥1,863B",
+      "detail": "Raised in October from ¥1,714 billion, which would be 65% growth. Operating income is forecast at ¥967 billion (from ¥846 billion), a 51.9% margin. Advantest has reached capacity of more than 5,000 SoC testers a year and says it will reach 10,000 well ahead of its original schedule."
+    },
+    "drivers": [
+      "AI chips are larger and more complex, so each one needs more test time",
+      "Demand spreading from GPUs to custom AI chips, CPUs and high-bandwidth memory",
+      "Advanced packaging adds more test steps per chip",
+      "Rising capacity: SoC tester output heading from 5,000 to 10,000 a year"
+    ],
+    "risks": [
+      "Chip equipment spending is cyclical and can drop quickly if AI budgets are cut",
+      "A small number of very large chip customers account for much of demand",
+      "Rising component costs, especially memory chips",
+      "Export controls and geopolitics affecting sales to China, where sales rose in Q2",
+      "A stronger yen would cut profits: each yen of movement against the dollar shifts operating income by about ¥5.8 billion"
+    ],
+    "watch": [
+      "Next results in late January 2027",
+      "Whether operating margin stays above 50% in the second half",
+      "Progress toward 10,000 SoC testers a year",
+      "Memory tester sales as memory makers expand"
+    ],
+    "why": "Every AI chip has to be tested, and as chips get bigger and are stacked with memory, testing takes longer and needs more machines. Advantest's quarterly sales rose 82% to a record as AI chip production ramped, and because its factories were already built, most of the extra revenue fell to profit, lifting operating margin to 55.9%. It raised its full-year forecast in October and is doubling production capacity faster than planned.",
+    "expect": {
+      "company": [
+        "Fiscal 2026 (to March 2027) net sales of ¥1,863B, operating income of ¥967B and net income of ¥741.5B (Oct 28, 2026)",
+        "Second-half operating margin expected to exceed 50% (Oct 28, 2026)",
+        "Supply constraints expected to continue into calendar 2027 (Oct 28, 2026)",
+        "Share buyback of up to ¥280B from Oct 29, 2026 to Mar 24, 2027, and an interim dividend of ¥49, up from ¥29 (Oct 28, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "AI chip output keeps rising across GPUs, custom chips and memory, Advantest reaches 10,000 testers a year early, and margins hold above 50%.",
+      "base": "Demand stays above supply into 2027, sales grow with new capacity, and margins ease slightly as component costs rise.",
+      "bear": "AI spending is cut after financing strains, chipmakers delay tester orders, a stronger yen lowers profits, and export rules limit China sales."
+    },
+    "updated": "2026-12-20",
+    "radar": {
+      "added": "2026-12-20",
+      "why": "Sales in the July-September 2026 quarter jumped 81.7% to a record ¥477.7 billion and operating margin reached 55.9% as AI chip production needed more testing. In October it raised its full-year operating profit forecast to ¥967 billion and said it will double tester capacity to 10,000 units a year well ahead of schedule."
+    },
+    "sources": [
+      {
+        "name": "Advantest, FY2026 second quarter (semi-annual) consolidated financial results, Oct 28, 2026",
+        "url": "https://www.advantest.com/document/en/investors/ir-library/result/E_FR_FY2026_2Q.pdf"
+      },
+      {
+        "name": "Advantest, Q2 FY2026 earnings presentation notes, Oct 28, 2026",
+        "url": "https://www.advantest.com/document/en/investors/ir-library/result/JE_BIZ_261028_note.pdf"
+      },
+      {
+        "name": "BigGo Finance, Advantest FY2026 Q2 earnings call summary, Oct 28, 2026",
+        "url": "https://finance.biggo.com/news/JP_6857.T_2026-10-28"
+      }
+    ]
   }
 ]
