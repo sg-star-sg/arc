@@ -3831,5 +3831,78 @@
         "url": "https://finance.biggo.com/news/JP_6857.T_2026-10-28"
       }
     ]
+  },
+  {
+    "ticker": "PRY",
+    "yahoo": "PRY.MI",
+    "name": "Prysmian",
+    "country": "Italy",
+    "sector": "Industrials",
+    "theme": "The cables that carry power and data",
+    "what": "Prysmian makes and installs high-voltage, building and fiber-optic cables, from undersea links between power grids to the wiring inside data centers.",
+    "past": {
+      "label": "Revenue, January-September 2025",
+      "value": "€14.7B",
+      "detail": "Revenue was €14,684 million with adjusted EBITDA (profit before interest, tax, depreciation and one-off items) of €1,776 million."
+    },
+    "current": {
+      "label": "Revenue, Q3 2026 (July-September; growth is organic)",
+      "value": "€6.42B",
+      "growth": 13.1,
+      "detail": "Organic growth, which strips out metal prices, currencies and acquisitions, was 13.1%. Reported revenue rose faster, from €5.03 billion, partly because metal prices were higher. Adjusted EBITDA rose 32.1% to €851 million, and the margin at standard metal prices widened to 16.8% from 14.8%. Net profit fell to €408 million from €595 million; over nine months the company explains the decline by a one-off gain in 2025 from selling its stake in YOFC."
+    },
+    "future": {
+      "label": "Adjusted EBITDA guidance, full-year 2026",
+      "value": "€3.08-3.13B",
+      "detail": "Raised on October 29 from €2.8-2.9 billion. Free cash flow guidance rose to €1.75-1.85 billion. The backlog of high-voltage transmission projects was about €16.5 billion, with about €2 billion of further awards not yet included."
+    },
+    "drivers": [
+      "Undersea and underground links that connect power grids",
+      "Data centers, which need both power cable and optical fiber",
+      "Transmission margin up to 20.0% from 17.8% a year earlier",
+      "US building and industrial cable through Encore Wire, where organic growth was 14.2%"
+    ],
+    "risks": [
+      "Margins in the Power Grid business fell to 13.8% from 14.7% in Q3",
+      "Reported revenue swings with copper and aluminum prices",
+      "Large undersea projects can run late or over budget",
+      "Several acquisitions, including Atkore and Xtera, must be integrated at once",
+      "Net financial debt was €2.86 billion at the end of September"
+    ],
+    "watch": [
+      "Full-year 2026 results",
+      "Whether transmission margins hold near 20%",
+      "New medium-term targets at a Capital Markets Day planned for the first half of 2027",
+      "How Atkore affects US margins"
+    ],
+    "why": "Grids are being extended and data centers need far more cable. In Q3, transmission revenue grew 23.1% organically and digital revenue 17.3%, and both earned higher margins than a year earlier. Profit grew faster than sales, and the company raised its full-year guidance again.",
+    "expect": {
+      "company": [
+        "2026 adjusted EBITDA of €3,075-3,125 million (Oct 29, 2026)",
+        "2026 free cash flow of €1,750-1,850 million (Oct 29, 2026)",
+        "Expects to beat its 2028 adjusted EBITDA and free cash flow targets two years early (Oct 29, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "Grid and data center orders keep growing, transmission margins hold near 20%, and the acquisitions add profit without disruption.",
+      "base": "The backlog keeps transmission busy, digital growth cools from its current pace, and margins stay close to today's level.",
+      "bear": "Data center spending is cut, new cable factories push prices down, or a large undersea project goes wrong while the company is absorbing acquisitions."
+    },
+    "updated": "2026-12-21",
+    "radar": {
+      "added": "2026-12-21",
+      "why": "Prysmian called July-September 2026 its best quarter to date: adjusted EBITDA rose 32.1% to €851 million on 13.1% organic growth. It raised its 2026 guidance again and expects to beat its 2028 profit and cash flow targets two years early."
+    },
+    "sources": [
+      {
+        "name": "Prysmian, Q3 and nine-month 2026 results press release, Oct 29, 2026",
+        "url": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/PR_Q326_ENGLISH.pdf"
+      },
+      {
+        "name": "Prysmian, Prysmian to exceed 2028 financial targets two years early, Oct 29, 2026",
+        "url": "https://www.prysmian.com/en/media/press-releases/prysmian-to-exceed-2028-financial-targets-two-years-early-raises-2026-guidance-again-after-its-best-quarter-to-date"
+      }
+    ]
   }
 ]

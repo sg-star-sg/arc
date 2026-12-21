@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026-12-21-amazon-12-small-reactors",
+    "date": "2026-12-21",
+    "kind": "Signal",
+    "m": "future",
+    "title": "Amazon backs plans for 12 small nuclear reactors in Pennsylvania",
+    "stat": "960 MW",
+    "statLabel": "Proposed new nuclear capacity at Vistra's Beaver Valley site, announced Dec 21, 2026",
+    "body": "Amazon, power producer Vistra and reactor designer X-energy agreed on December 21 to study building 12 small reactors of 80 megawatts each at the Beaver Valley nuclear plant near Pittsburgh. Amazon will help pay for the early design, environmental and permitting work. It would sign a long-term contract to buy the power only if the project goes ahead. Separately, it signed a 20-year agreement for the output of the two reactors already there, which total 1,872 megawatts and have run for more than 50 years. The companies gave no construction cost or completion date, and X-energy's design has not been built anywhere yet.",
+    "why": "The two halves of this deal carry very different risk: one buys power from a plant that already works, the other pays to find out whether a new one is possible. Lazard's 2026 estimates put new US nuclear at $175 to $255 per megawatt-hour, against $51 to $129 for efficient gas plants, so a customer willing to commit for decades matters as much as the technology. When you read a big energy or AI headline, check what is signed, what is conditional and who pays if costs rise.",
+    "lessons": [
+      "ppa",
+      "energy",
+      "costofcapital"
+    ],
+    "sources": [
+      {
+        "name": "StreetInsider, X-energy, Amazon, and Vistra plan 960 MW SMR project in Pennsylvania, Dec 21, 2026",
+        "url": "https://www.streetinsider.com/Corporate+News/X-energy,+Amazon,+and+Vistra+plan+960+MW+SMR+project+in+Pennsylvania/27498213.html"
+      },
+      {
+        "name": "Pittsburgh Post-Gazette, Amazon, Vistra exploring small modular reactors for Shippingport site, Dec 21, 2026",
+        "url": "https://www.post-gazette.com/western-pennsylvania/beaver-valley-power-amazon-vistra-xenergy-IVZLVW624NEP3PTBAIMBM4SCQU/"
+      },
+      {
+        "name": "Oilprice via Yahoo Finance, Amazon Backs 960 MW Nuclear Expansion in Pennsylvania, Dec 21, 2026",
+        "url": "https://finance.yahoo.com/energy/articles/amazon-backs-960-mw-nuclear-114000618.html"
+      },
+      {
+        "name": "Utility Dive on Lazard's 2026 LCOE+ report, July 16, 2026",
+        "url": "https://www.utilitydive.com/news/renewables-remain-cheapest-lcoe-rising-lazard/825443/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-20-housing-permits-six-year-low",
     "date": "2026-12-20",
     "kind": "Signal",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "assets": [
     {
       "id": "gold",
@@ -78,17 +78,17 @@
       "unit": "US$ per pound (futures)",
       "what": "The metal of wiring, grids, motors and data centers. Its price is read as a gauge of global industrial demand, especially China's.",
       "context": {
-        "value": "about $5.38/lb",
-        "label": "Copper, Dec 17, 2026 (benchmark tracked by Trading Economics)",
-        "detail": "Copper rose about 3% as technology shares recovered and shipments from some Congolese producers were suspended. On Dec 15 it had touched a one-year low in London of $11,490.50 a tonne, on a strong dollar, weak Chinese data and doubts about AI spending.",
+        "value": "$5.45/lb",
+        "label": "US copper futures (March contract), settled Dec 18, 2026",
+        "detail": "Copper ended the week down 0.3%. Early on December 21 London copper slipped after a 3.1% rally, as traders weighed higher US interest rates and doubts about AI-linked spending.",
         "sources": [
           {
-            "name": "Trading Economics, Copper, Dec 17, 2026",
-            "url": "https://tradingeconomics.com/commodity/copper"
+            "name": "The Edge, Weekly commodities summary, Dec 19, 2026",
+            "url": "https://edgeconsultancykw.com/weekly-commodities-summary-19-december-2026/"
           },
           {
-            "name": "Spreadex, Copper price hits 1-year low, Dec 16, 2026",
-            "url": "https://www.spreadex.com/financials/news-analysis/financial-trading-blog/16-12-2026"
+            "name": "Saxo, Asia Market Quick Take, Dec 21, 2026",
+            "url": "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
           }
         ]
       }
@@ -124,17 +124,17 @@
       "unit": "US$ per million BTU (Henry Hub futures)",
       "what": "Heats homes and runs power plants. US prices depend on weather, storage levels and how much is exported as LNG.",
       "context": {
-        "value": "$3.91/mmBtu",
-        "label": "US natural gas futures (January contract), Dec 15, 2026",
-        "detail": "Gas has eased from Friday's 10-month high of $4.10 as forecasts turned milder through Dec 30. Output is close to a record and storage is above normal.",
+        "value": "$3.57/mmBtu",
+        "label": "US natural gas futures (January contract), settled Dec 18, 2026",
+        "detail": "Gas fell about 10% over the week, from $3.97, the largest move of any major commodity. A mild start to winter means less gas burned for heating.",
         "sources": [
           {
-            "name": "Reuters via Pipeline & Gas Journal, US natural gas futures ease to $3.91, Dec 15, 2026",
-            "url": "https://pgjonline.com/news/2026/december/391mmbtu-us-natural-gas-futures-ease-on-near-record-output-mild-weather-outlook"
+            "name": "The Edge, Weekly commodities summary, Dec 19, 2026",
+            "url": "https://edgeconsultancykw.com/weekly-commodities-summary-19-december-2026/"
           },
           {
-            "name": "Reuters via Business Recorder, US natgas futures retreat from 10-month high, Dec 15, 2026",
-            "url": "https://brecorder.com/news/40453666/us-natgas-futures-retreat-from-10-month-high"
+            "name": "Saxo, Asia Market Quick Take, Dec 21, 2026",
+            "url": "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
           }
         ]
       }
@@ -189,17 +189,17 @@
       "unit": "Index vs six major currencies",
       "what": "Measures the dollar against the euro, yen, pound and others. A stronger dollar makes imports cheaper for Americans and dollar debts heavier for other countries.",
       "context": {
-        "value": "about 100.54",
+        "value": "about 106.3",
         "label": "US dollar index, Dec 18, 2026",
-        "detail": "The dollar firmed as Treasury yields rose and Fed officials signaled more hikes, even as the Bank of Japan raised its rate to 1.5%.",
+        "detail": "The dollar gained for an eighth straight week and touched a 21-month high of 106.65 on December 16. Markets expect the Fed to raise rates again, which makes holding dollars pay more.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market today, December 18, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/"
+            "name": "FXStreet, United States Dollar Index eyes eighth straight weekly gain, Dec 18, 2026",
+            "url": "https://www.fxstreet.com/news/united-states-dollar-index-eyes-eighth-straight-weekly-gain-amid-hawkish-fed-outlook-202612181405"
           },
           {
-            "name": "The Blye Sheet, After the Bell, week ending December 18, 2026",
-            "url": "https://theblyesheet.substack.com/p/the-blye-sheet-after-the-bell-week"
+            "name": "Saxo, Asia Market Quick Take, Dec 21, 2026",
+            "url": "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
           }
         ]
       }
@@ -296,17 +296,21 @@
       "unit": "Index points",
       "what": "Europe's best-known index of 40 large German companies, many of them exporters and industrial firms.",
       "context": {
-        "value": "about 25,141",
-        "label": "Germany's DAX, morning of Dec 17, 2026 (not a close)",
-        "detail": "The DAX rose about 1.3% in early trading as the US chip rally spread, after the Stoxx 600 had fallen five days in a row. The European Central Bank later raised its deposit rate to 2.75%, as markets expected.",
+        "value": "643.73",
+        "label": "Stoxx Europe 600 close, Dec 18, 2026",
+        "detail": "The index rose 1.1% on Friday, led by technology and energy shares, but was little changed over a week in which the European Central Bank raised rates. It edged up again early on December 21 as defense shares gained.",
         "sources": [
           {
-            "name": "Eurasia Business News, European and Asian stock markets, Dec 17, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/17/european-and-asian-stock-markets-today-december-17-2026-tech-rally-lifts-europe-and-asia-ahead-of-ecb/"
+            "name": "Saxo, Asia Market Quick Take, Dec 21, 2026",
+            "url": "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
           },
           {
-            "name": "Stock Analysis, ECB raises rates by 0.25% to 2.75%, Dec 17, 2026",
-            "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
+            "name": "XTB, Morning Wrap, Dec 21, 2026",
+            "url": "https://www.xtb.com/en/market-analysis/morning-wrap-the-best-run-on-wall-street-since-april-2025-21-12-2026"
+          },
+          {
+            "name": "Reuters via Business Recorder, European shares edge up on strength in defence and tech, Dec 21, 2026",
+            "url": "https://www.brecorder.com/news/40454614/european-shares-edge-up-on-strength-in-defence-and-tech"
           }
         ]
       }
@@ -319,13 +323,13 @@
       "unit": "Index points",
       "what": "225 large Japanese companies. Moves with the yen, exports and chip stocks.",
       "context": {
-        "value": "60,482.35",
-        "label": "Nikkei 225 close, Dec 18, 2026",
-        "detail": "The Nikkei rose 1.2% after a 3% gain the day before, as chip shares followed Nvidia's 12% jump on Wall Street. It held its gains even as the Bank of Japan raised its rate to 1.5%, the highest in 31 years.",
+        "value": "about 61,440",
+        "label": "Nikkei 225, Dec 21, 2026",
+        "detail": "The Nikkei rose about 1.6%, led by technology and defense shares after Japan published a new national security strategy. SoftBank gained 8.8%.",
         "sources": [
           {
-            "name": "Kotak Neo, Nikkei 225 gains 1.2% as Bank of Japan raises interest rates to 31-year high, Dec 18, 2026",
-            "url": "https://www.kotakneo.com/news/global-markets/japan-stock-market-today-nikkei-225-gains-1-2-percent-as-bank-of-japan-raises-interest-rates-to-31-year-high"
+            "name": "AP via KSAT, World shares advance after US stocks rallied, Dec 21, 2026",
+            "url": "https://www.ksat.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/"
           }
         ]
       }
@@ -357,13 +361,13 @@
       "unit": "Index points",
       "what": "Korea's main index, dominated by chipmakers such as Samsung and SK Hynix, so it swings with the AI chip cycle.",
       "context": {
-        "value": "5,153.66",
-        "label": "KOSPI close, Dec 17, 2026",
-        "detail": "The Kospi rose 2.26% as the Apple-Micron deal and hopes of more chip exports to China lifted SK hynix about 4% and Samsung Electronics about 2%. Foreign investors were net sellers for a 10th straight day.",
+        "value": "5,290.34",
+        "label": "KOSPI, Dec 21, 2026",
+        "detail": "The Kospi rose 2.7% as Asian markets followed the best three-day run for US stocks since April 2025.",
         "sources": [
           {
-            "name": "MoneyToday, KOSPI regains 5,150 mark as focus shifts to Micron earnings, Dec 17, 2026",
-            "url": "https://www.mt.co.kr/en/stock/2026/12/17/2026121716242149980"
+            "name": "AP via KSAT, World shares advance after US stocks rallied, Dec 21, 2026",
+            "url": "https://www.ksat.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/"
           }
         ]
       }
@@ -380,17 +384,13 @@
         "code": "bitcoin"
       },
       "context": {
-        "value": "$44,442",
-        "label": "Bitcoin, 6:30 a.m. ET, Dec 18, 2026",
-        "detail": "Bitcoin fell 2.6% in a day and is down about 31% in a month and 48% in a year, even as stocks rallied. It ended 2025 near $87,500, so it has lost roughly half its value in 2026.",
+        "value": "about $45,500",
+        "label": "Bitcoin, morning of Dec 21, 2026 (European time)",
+        "detail": "Bitcoin slipped 0.6% after briefly nearing $47,000 over the weekend. It has not matched the sharp rebound in technology stocks.",
         "sources": [
           {
-            "name": "Fortune, Price of bitcoin, Dec 18, 2026",
-            "url": "https://fortune.com/article/price-of-bitcoin-12-18-2026/"
-          },
-          {
-            "name": "PrimeXBT, Bitcoin falls over 20% in December and loses about half its value in 2026, Dec 18, 2026",
-            "url": "https://primexbt.com/news/bitcoin-falls-over-20-in-december-and-loses-about-half-its-value-in-2026/"
+            "name": "XTB, Morning Wrap, Dec 21, 2026",
+            "url": "https://www.xtb.com/en/market-analysis/morning-wrap-the-best-run-on-wall-street-since-april-2025-21-12-2026"
           }
         ]
       }

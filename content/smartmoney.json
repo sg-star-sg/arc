@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -500,6 +500,24 @@
   ],
   "insiders": [
     {
+      "company": "Delta Air Lines",
+      "ticker": "DAL",
+      "who": "Berkshire Hathaway, owner of more than 10%",
+      "what": "Bought about 3.82 million shares from Dec 16 to Dec 18, about $308 million",
+      "date": "2026-12-18",
+      "detail": "Berkshire now holds 69,607,000 shares, about 10.6% of the airline. US rules treat an owner of more than 10% as an insider, so its trades must be reported within two business days instead of after the quarter ends.",
+      "sources": [
+        {
+          "name": "Quartz, Berkshire Hathaway crosses 10% ownership in Delta Air Lines, Dec 21, 2026",
+          "url": "https://qz.com/berkshire-hathaway-delta-air-lines-10-percent-stake-122126"
+        },
+        {
+          "name": "Oninvest, Morning in New York, Dec 21, 2026",
+          "url": "https://en.oninvest.com/article/morning-in-new-york-buyers-remain-in-the-majority"
+        }
+      ]
+    },
+    {
       "company": "Angel Studios",
       "ticker": "ANGX",
       "who": "Steven I. Sarowitz, director",
@@ -556,6 +574,38 @@
         {
           "name": "Unusual Whales, Lemonade's president and Stifel's CEO each bought $1M of their companies' stock, Dec 18, 2026",
           "url": "https://unusualwhales.com/news/insider-buying-lemonade-stifel-matador-week-2026-12-18"
+        }
+      ]
+    },
+    {
+      "company": "USA Rare Earth",
+      "ticker": "USAR",
+      "who": "Michael Blitzer, director",
+      "what": "Bought 600,000 shares at an average of $4.66 on Dec 16, about $2.8 million",
+      "date": "2026-12-16",
+      "detail": "He now holds 2,455,537 shares directly. The company is developing a US supply of rare earth magnets.",
+      "sources": [
+        {
+          "name": "Insider Alpha, Insider Flow: Week of December 12-19, 2026",
+          "url": "https://amberallocates.substack.com/p/insider-flow-week-of-december-1219"
+        },
+        {
+          "name": "AlphaYou, Biggest insider stock buys, Dec 14 to Dec 20, 2026",
+          "url": "https://alphayou.net/weekly/insider-buys/2026-12-14"
+        }
+      ]
+    },
+    {
+      "company": "TMC the metals company",
+      "ticker": "TMC",
+      "who": "Michael Hess, director",
+      "what": "Bought 1,000,000 shares at an average of $1.89 on Dec 16, about $1.9 million",
+      "date": "2026-12-16",
+      "detail": "He now holds 8,737,530 shares directly, and the purchase was not made under a preset plan. TMC wants to mine metals from the deep seabed.",
+      "sources": [
+        {
+          "name": "Insider Alpha, Insider Flow: Week of December 12-19, 2026",
+          "url": "https://amberallocates.substack.com/p/insider-flow-week-of-december-1219"
         }
       ]
     },
@@ -694,6 +744,24 @@
         {
           "name": "Finviz, Insider trading, Dec 16, 2026",
           "url": "https://finviz.com/insidertrading"
+        }
+      ]
+    },
+    {
+      "company": "Robinhood Markets",
+      "ticker": "HOOD",
+      "who": "Meyer Malka, director",
+      "what": "Bought 222,000 shares at an average of $67.31 on Dec 11, about $14.9 million",
+      "date": "2026-12-11",
+      "detail": "It follows his $15.0 million purchase in late November at a lower price. The trade was not made under a preset plan.",
+      "sources": [
+        {
+          "name": "Insider Alpha, Insider Flow: Week of December 12-19, 2026",
+          "url": "https://amberallocates.substack.com/p/insider-flow-week-of-december-1219"
+        },
+        {
+          "name": "AlphaYou, Biggest insider stock buys, Dec 14 to Dec 20, 2026",
+          "url": "https://alphayou.net/weekly/insider-buys/2026-12-14"
         }
       ]
     },

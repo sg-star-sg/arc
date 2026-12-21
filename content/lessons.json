@@ -2570,5 +2570,50 @@
         "url": "https://whtc.com/2026/12/17/us-single-family-housing-starts-dive-to-6-1-2-year-low-in-november/"
       }
     ]
+  },
+  {
+    "id": "ppa",
+    "m": "future",
+    "mod": "Future industries",
+    "title": "Power purchase agreements: how a 20-year promise gets a power plant built",
+    "added": "2026-12-21",
+    "layers": [
+      "A power purchase agreement, or PPA, is a long-term contract in which a buyer agrees to purchase electricity from a specific plant at a set price or by a set formula. The US Environmental Protection Agency describes PPAs for renewable power as usually running 10 to 20 years. The buyer may be a utility, a government or a large company, and is called the offtaker. The contract settles when power must start flowing, what happens if the plant delivers too little, how payment works and how either side can leave. On December 21, 2026, Amazon signed a 20-year agreement for the output of Vistra's existing 1,872-megawatt Beaver Valley nuclear plant. For 12 new reactors proposed at the same site it made a much lighter promise: money for early development, and a purchase contract later if the project goes ahead.",
+      "A power plant costs a great deal before it earns anything, so lenders want to see future income before they lend. The PPA supplies it. The World Bank calls it the primary revenue stream that underwrites a private power project, and says lenders will want it to run long enough to recover the investment. Many contracts split the price in two. A capacity charge is paid for keeping the plant available, whether or not the buyer takes the power, and covers fixed costs such as debt and the owners' return. An energy charge is paid for each unit delivered and covers variable costs such as fuel. Here is the arithmetic, using invented prices. One 80-megawatt reactor running 90% of the year makes about 631,000 megawatt-hours. At $100 each, that is $63 million a year, and every $10 change in price moves income by about $6.3 million. Now add debt. Repaying $1 billion over 20 years costs about $80 million a year at 5% interest and about $117 million at 10%. A strong buyer that helps bring down the interest rate can lower the cost of the power itself.",
+      "This matters most for nuclear, because nearly all the money goes in at the start. The World Nuclear Association says capital makes up at least 60% of a nuclear plant's lifetime cost per unit of power, while fuel for a new plant is typically only 15 to 20%. Lazard's 2026 estimate for new US nuclear is $175 to $255 per megawatt-hour, compared with $51 to $129 for combined-cycle gas and $40 to $98 for large solar farms, although solar does not run at night. Building large reactors has also been slow and expensive: the two newest at Vogtle in Georgia cost about $35 billion in total. Small modular reactors aim to fix this by repeating one standard design, so that each unit gets cheaper. The first big US attempt shows what happens when buyers hesitate. NuScale's 462-megawatt project for a group of Utah-based utilities raised its target price from $58 to $89 per megawatt-hour in January 2023. It needed customers for 80% of its output by February 2024, looked unlikely to find them, and was cancelled in November 2023.",
+      "A PPA does not remove risk. It decides who carries it. A fixed price protects the buyer if power gets more expensive and protects the seller if it gets cheaper; whichever way prices move, one side will wish it had waited. The seller normally carries construction and operating risk. The contract is also only as good as the buyer, because a 20-year promise from a weak company is a weak promise. So sort every announcement into stages. A study or development agreement means someone is paying to find out. A signed PPA means there is a customer. A permit means the regulator allows construction, though not yet operation. A final investment decision means the money is committed. A project can stop at any stage before the last, and some stop after it. The same logic works for a small business: a signed multi-year customer contract can persuade a bank to fund equipment that hopeful sales forecasts would not.",
+      [
+        "Which stage has this project reached: study, purchase contract, permit or final investment decision?",
+        "Who pays if construction costs double: the buyer, the developer, taxpayers or electricity customers?",
+        "How strong is the buyer, and could it still pay in year 15?",
+        "In my own business, which customer commitment would make a lender or investor comfortable funding the next step?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "US EPA, Physical PPA, updated July 10, 2026",
+        "url": "https://www.epa.gov/green-power-markets/physical-ppa"
+      },
+      {
+        "name": "World Bank PPP Resource Center, Power purchase agreements",
+        "url": "https://ppp.worldbank.org/public-private-partnership/print/pdf/node/3449"
+      },
+      {
+        "name": "World Nuclear Association, Economics of Nuclear Power, updated Dec 14, 2026",
+        "url": "https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power"
+      },
+      {
+        "name": "Utility Dive on Lazard's 2026 LCOE+ report, July 16, 2026",
+        "url": "https://www.utilitydive.com/news/renewables-remain-cheapest-lcoe-rising-lazard/825443/"
+      },
+      {
+        "name": "Utility Dive, NuScale and UAMPS terminate small modular reactor project, Nov 9, 2023",
+        "url": "https://www.utilitydive.com/news/nuscale-uamps-terminate-small-modular-nuclear-reactor-smr-project-idaho/699281/"
+      },
+      {
+        "name": "StreetInsider, X-energy, Amazon, and Vistra plan 960 MW SMR project in Pennsylvania, Dec 21, 2026",
+        "url": "https://www.streetinsider.com/Corporate+News/X-energy,+Amazon,+and+Vistra+plan+960+MW+SMR+project+in+Pennsylvania/27498213.html"
+      }
+    ]
   }
 ]
