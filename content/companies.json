@@ -3904,5 +3904,86 @@
         "url": "https://www.prysmian.com/en/media/press-releases/prysmian-to-exceed-2028-financial-targets-two-years-early-raises-2026-guidance-again-after-its-best-quarter-to-date"
       }
     ]
+  },
+  {
+    "ticker": "3750",
+    "yahoo": "3750.HK",
+    "name": "CATL (Contemporary Amperex Technology)",
+    "country": "China",
+    "sector": "Industrials",
+    "theme": "Batteries for electric cars and power storage",
+    "what": "CATL is the world's largest maker of batteries for electric vehicles, and also sells battery systems that store power for grids and other large users.",
+    "past": {
+      "label": "Revenue, January-September 2025",
+      "value": "RMB 283.1B",
+      "detail": "Revenue was RMB 283.07 billion, up 9.28%, and net profit attributable to shareholders was RMB 49.03 billion, up 36.2%."
+    },
+    "current": {
+      "label": "Revenue, Q3 2026 (July-September)",
+      "value": "RMB 165.2B",
+      "growth": 58.58,
+      "detail": "Revenue rose 58.58% from RMB 104.19 billion a year earlier, the third quarter in a row of faster growth. Net profit rose only 14.54% to RMB 21.25 billion and was down 5.77% from the second quarter, because gross margin fell to 20.69% from 25.80%. Over nine months revenue rose 56.19% to RMB 442.14 billion and net profit 31.6% to RMB 64.53 billion."
+    },
+    "future": {
+      "label": "Company outlook, October 2026",
+      "value": "High utilization",
+      "detail": "CATL said it expects capacity utilization to stay relatively high as new capacity comes online, and kept a positive view of battery demand in 2027, with storage demand growing in China and abroad. It gave no numeric revenue or profit guidance."
+    },
+    "drivers": [
+      "Storage batteries were about a quarter of sales volume in Q3, with storage sales up nearly 60%",
+      "Global EV battery share of 39.4% in January-August 2026, up from 37.7% (SNE Research)",
+      "China power battery share of 44.16% over nine months",
+      "Battery swapping networks for cars and heavy trucks"
+    ],
+    "risks": [
+      "Gross margin fell more than 5 points in a year as product mix and tax changes squeezed profit",
+      "Operating cash flow fell 23.6% over nine months while inventory rose 53% and receivables 48%",
+      "Chinese tax changes, including the end of some export tax rebates, raise costs",
+      "Its designation by the US Defense Department as a Chinese military company, which it is challenging in court",
+      "Strong competition from BYD and other Chinese battery makers"
+    ],
+    "watch": [
+      "Whether gross margin stops falling",
+      "Results for full-year 2026",
+      "How customers share the cost of tax changes",
+      "Progress of its US court challenge"
+    ],
+    "why": "Demand for batteries that store power has taken off alongside electric cars, and CATL has kept winning market share in both. Revenue growth sped up every quarter of 2026, but profit grew far more slowly in Q3 as margins narrowed, which is the tension to watch.",
+    "expect": {
+      "company": [
+        "Capacity utilization expected to remain relatively high as new capacity comes online (Oct 2026 results)",
+        "Positive outlook for battery demand in 2027 (Oct 2026 results)",
+        "Discussing cost-sharing arrangements with customers over tax changes (Oct 2026 results)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "Storage orders keep growing, new capacity fills quickly and customers absorb more of the tax costs, so margins stabilize.",
+      "base": "Volumes keep rising faster than profit as prices and tax changes hold margins near today's level.",
+      "bear": "Price competition and tax costs keep cutting margins, cash flow weakens further, and US restrictions narrow its markets outside China."
+    },
+    "updated": "2026-12-22",
+    "radar": {
+      "added": "2026-12-22",
+      "why": "CATL's revenue grew 58.58% in Q3 2026, speeding up for the third straight quarter, as storage batteries rose to about a quarter of sales volume. Its profit grew only 14.54% because margins narrowed, so it is growing fast while its profitability is being tested."
+    },
+    "sources": [
+      {
+        "name": "CnEVPost, CATL Q3 2026 earnings, Oct 20, 2026",
+        "url": "https://cnevpost.com/2026/10/20/catl-q3-2026-earnings/"
+      },
+      {
+        "name": "ESS News, CATL profit growth slows to 15% as storage share of sales rises, Oct 23, 2026",
+        "url": "https://www.ess-news.com/2026/10/23/catl-profit-growth-slows-to-15-as-storage-share-of-sales-rises/"
+      },
+      {
+        "name": "China EV Home, CATL Q3 revenue climbs 59% as net profit growth cools to 15%, Oct 21, 2026",
+        "url": "https://chinaevhome.com/2026/10/21/catl-q3-revenue-climbs-59-as-net-profit-growth-cools-to-15/"
+      },
+      {
+        "name": "Energy-Storage.news, CATL's Q3 2025 ESS battery shipments, Oct 23, 2025",
+        "url": "https://www.energy-storage.news/catls-q3-ess-battery-shipments-36gwh-market-share-capacity-constraints/"
+      }
+    ]
   }
 ]

@@ -2615,5 +2615,34 @@
         "url": "https://www.streetinsider.com/Corporate+News/X-energy,+Amazon,+and+Vistra+plan+960+MW+SMR+project+in+Pennsylvania/27498213.html"
       }
     ]
+  },
+  {
+    "id": "georevenue",
+    "m": "wealth",
+    "mod": "Stocks",
+    "title": "Revenue by geography: finding out where a company's sales really come from",
+    "added": "2026-12-22",
+    "layers": [
+      "Companies listed in the US must tell investors where their revenue comes from, in a footnote to the financial statements that splits sales by country or region. The split shows how exposed a company is to one economy, one currency or one government. On December 21, 2026, Congress passed a bill banning exports of the most advanced AI chips to China and tightening rules on chipmaking tools. The next morning, before the market opened, Lam Research, which got 35% of its September-quarter revenue from China, fell about 7%. Nvidia, where customers headquartered in China were 9.5% of revenue, fell about 5%. The footnote told investors in advance who had the most to lose.",
+      "The hard part is that 'China revenue' can mean three different things, and companies choose which one to report. The first is billing location: where the invoice is sent. If a Chinese buyer is invoiced through a subsidiary in Singapore, for example, its purchases show up as Singapore. The second is ship-to location: where the goods physically arrive. Lam's 35% includes Chinese factories owned by customers based in other countries, because that is where its tools are installed. The third is headquarters: where the customer's parent company is based. Nvidia reports this figure alongside its regional split, which is how investors could see the 9.5%. A company with 10% of sales billed to China may still depend on Chinese buyers for more, and one with 35% shipped there may be selling mostly to foreign companies' factories. Read the words next to the number: 'based on the location of the customer', 'billing location' or 'ship-to' tell you which one you are looking at.",
+      "Geography matters because each region carries its own risks: export controls, tariffs, sanctions, currency swings, a local recession or a homegrown competitor favored by its government. These risks arrive suddenly and do not show up in a growth rate. A business selling into a market it can be cut off from deserves a lower valuation than one with the same growth from customers who cannot be taken away. The effect also runs through the supply chain. A ban on selling chips to China hits the chip designer, then the toolmakers whose machines would have built Chinese chips, then the companies that service those machines. Index funds hold all of them, so a fund's exposure to one country is often larger than its list of holdings suggests.",
+      "Before you rely on any company's growth, find the geographic revenue note in its annual report (10-K) or quarterly report (10-Q) and write down three things: the share from its largest foreign market, whether that share has been rising or falling, and which definition the company uses. Then read the risk factors section for that country. Compare those with how much of the company's value depends on growth there. If a single law, tariff or sanction could remove a fifth of revenue, the stock price should already reflect that risk. If it does not, you are taking a risk the price is not paying you for.",
+      [
+        "Is this revenue split by billing location, ship-to location or customer headquarters, and how would the answer change under the others?",
+        "What share of revenue comes from a market a government could restrict, and is that share growing?",
+        "Which suppliers or customers of this company are exposed to the same country, so a single decision hits them all at once?",
+        "Does the company say anything in its risk factors about how quickly it could replace lost sales elsewhere?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "StockTitan, Stock Market Today, December 22, 2026: Congress Passes a Bill to Restrict AI Chip Sales to China",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+      },
+      {
+        "name": "Oninvest, U.S. stocks fell for the first time after four days of gains. Congress dealt a blow to chipmakers, Dec 22, 2026",
+        "url": "https://en.oninvest.com/article/u-s-stocks-fell-for-the-first-time-after-four-days-of-gains-congress-dealt-a-blow-to-chipmakers"
+      }
+    ]
   }
 ]

@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-22-congress-chip-ban-china",
+    "date": "2026-12-22",
+    "kind": "Signal",
+    "m": "world",
+    "title": "Congress votes 331-0 to ban top AI chip sales to China",
+    "stat": "331-0",
+    "statLabel": "House vote on the Export Controls Modernization Act (S. 6088), Dec 21, 2026",
+    "body": "The Senate passed the Export Controls Modernization Act on December 20, and the House passed it 331 to 0 on December 21; it now goes to President Trump. It would turn today's presumption of denial for the most powerful data center AI chips into an outright ban on export licenses to China and other countries under US arms embargoes. Less powerful chips such as Nvidia's H200 could still be licensed with at least 15 days' notice to Congress, and the existing cap of half a chip's US shipments stays. Commerce would also have to write rules within 60 days requiring licenses for remote cloud access to large amounts of computing power, and within 150 days for US chipmaking tools and their servicing in China.",
+    "why": "Chip stocks fell before the open on December 22: Lam Research about 7%, AMD about 6% and Nvidia about 5%, while the S&P 500 opened 0.5% lower. The size of the hit follows how much each company sells into China. Customers headquartered in China were 9.5% of Nvidia's revenue last quarter, while China was 35% of Lam Research's, because the tool rules reach the factories it sells to. Before owning a company or a fund full of them, find where its revenue comes from and how much of it a single government decision can switch off.",
+    "lessons": [
+      "georevenue",
+      "exportcontrols",
+      "uschina"
+    ],
+    "sources": [
+      {
+        "name": "StockTitan, Stock Market Today, December 22, 2026: Congress Passes a Bill to Restrict AI Chip Sales to China",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+      },
+      {
+        "name": "Oninvest, U.S. stocks fell for the first time after four days of gains. Congress dealt a blow to chipmakers, Dec 22, 2026",
+        "url": "https://en.oninvest.com/article/u-s-stocks-fell-for-the-first-time-after-four-days-of-gains-congress-dealt-a-blow-to-chipmakers"
+      },
+      {
+        "name": "Yahoo Finance, Stock market today: S&P 500 and Nasdaq slip as chip stock rally pauses, Dec 22, 2026",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-21-amazon-12-small-reactors",
     "date": "2026-12-21",
     "kind": "Signal",

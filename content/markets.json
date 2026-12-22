@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "assets": [
     {
       "id": "gold",
@@ -13,13 +13,17 @@
         "code": "XAU"
       },
       "context": {
-        "value": "about $3,655/oz",
-        "label": "Gold spot, Dec 18, 2026 (Reuters, via Eurasia Business News)",
-        "detail": "Gold fell 1.1% on the day and was headed for a second weekly drop, as the dollar firmed and the 10-year Treasury yield neared 5%. Higher yields and more expected Fed hikes raise the cost of holding a metal that pays nothing.",
+        "value": "about $3,615/oz",
+        "label": "Gold futures, early Dec 22, 2026",
+        "detail": "Gold futures fell 0.58%, extending a slide as the 10-year Treasury yield held above 5% and the dollar strengthened. Higher yields raise the cost of holding a metal that pays nothing.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market today, December 18, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/"
+            "name": "Yahoo Finance, Stock market today: S&P 500 and Nasdaq slip as chip stock rally pauses, Dec 22, 2026",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+          },
+          {
+            "name": "BNP Paribas, EcoNews of 21 December 2026",
+            "url": "https://economic-research.bnpparibas.com/en/articles/econews-of-21-december-2026"
           }
         ]
       }
@@ -147,17 +151,17 @@
       "unit": "Yield, %",
       "what": "The interest rate the US government pays to borrow for ten years. It sets the tone for mortgage rates and for how much investors pay for stocks.",
       "context": {
-        "value": "about 4.99%",
-        "label": "US 10-year Treasury yield, Dec 18, 2026",
-        "detail": "The yield rose about 10 basis points over the week (Tradeweb: 4.978% at 3pm) while the 2-year slipped to 4.82%. Markets priced more than two further Fed hikes through mid-2027 after Fed officials said more may be needed.",
+        "value": "about 5.01%",
+        "label": "US 10-year Treasury yield, early Dec 22, 2026",
+        "detail": "The yield was up about 3 basis points, holding just above 5% as Fed officials signal more rate hikes in 2027. November producer prices showed core inflation at 4.9% from a year earlier.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market today, December 18, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/"
+            "name": "Yahoo Finance, Stock market today: S&P 500 and Nasdaq slip as chip stock rally pauses, Dec 22, 2026",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
           },
           {
-            "name": "The Blye Sheet, After the Bell, week ending December 18, 2026",
-            "url": "https://theblyesheet.substack.com/p/the-blye-sheet-after-the-bell-week"
+            "name": "BNP Paribas, EcoNews of 21 December 2026",
+            "url": "https://economic-research.bnpparibas.com/en/articles/econews-of-21-december-2026"
           }
         ]
       }
@@ -250,17 +254,17 @@
       "unit": "Index points",
       "what": "500 large US companies weighted by size. The benchmark most US investors measure themselves against.",
       "context": {
-        "value": "up 3.3% for the week",
-        "label": "S&P 500, week ending Dec 18, 2026",
-        "detail": "The index rose about 1.5% on Friday to its highest close since Dec 3, its strongest three-day run since April 2025, with all 11 sectors up. A rebound in AI stocks, a record options expiry and year-end buying drove it; Micron fell about 8% despite beating forecasts.",
+        "value": "about -0.5% at the open",
+        "label": "S&P 500, open on Dec 22, 2026",
+        "detail": "The S&P 500 slipped as chip stocks sold off on the China export bill, while the Dow rose 0.2%. Investors were also waiting for November PCE inflation and third-quarter GDP data on December 23.",
         "sources": [
           {
-            "name": "The Blye Sheet, After the Bell, week ending December 18, 2026",
-            "url": "https://theblyesheet.substack.com/p/the-blye-sheet-after-the-bell-week"
+            "name": "Oninvest, U.S. stocks fell for the first time after four days of gains. Congress dealt a blow to chipmakers, Dec 22, 2026",
+            "url": "https://en.oninvest.com/article/u-s-stocks-fell-for-the-first-time-after-four-days-of-gains-congress-dealt-a-blow-to-chipmakers"
           },
           {
-            "name": "Eurasia Business News, Stock market today, December 18, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/"
+            "name": "StockTitan, Stock Market Today, December 22, 2026: Congress Passes a Bill to Restrict AI Chip Sales to China",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
           }
         ]
       }
@@ -273,17 +277,17 @@
       "unit": "Index points",
       "what": "Heavy in technology and AI companies, so it moves more than the S&P 500.",
       "context": {
-        "value": "up 5.5% for the week",
-        "label": "Nasdaq Composite, week ending Dec 18, 2026",
-        "detail": "The Nasdaq gained 7.7% in three sessions as AMD, Super Micro and other AI stocks rebounded, but it remains about 9.8% below its October record.",
+        "value": "about -1.1% at the open",
+        "label": "Nasdaq Composite, open on Dec 22, 2026",
+        "detail": "The Nasdaq fell after four days of gains when Congress passed a bill banning exports of the most advanced AI chips to China. Nvidia fell nearly 5%, AMD more than 7% and Micron about 6% early in the session.",
         "sources": [
           {
-            "name": "The Blye Sheet, After the Bell, week ending December 18, 2026",
-            "url": "https://theblyesheet.substack.com/p/the-blye-sheet-after-the-bell-week"
+            "name": "Oninvest, U.S. stocks fell for the first time after four days of gains. Congress dealt a blow to chipmakers, Dec 22, 2026",
+            "url": "https://en.oninvest.com/article/u-s-stocks-fell-for-the-first-time-after-four-days-of-gains-congress-dealt-a-blow-to-chipmakers"
           },
           {
-            "name": "Eurasia Business News, Stock market today, December 18, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/"
+            "name": "StockTitan, Stock Market Today, December 22, 2026: Congress Passes a Bill to Restrict AI Chip Sales to China",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
           }
         ]
       }
