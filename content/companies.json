@@ -3985,5 +3985,82 @@
         "url": "https://www.energy-storage.news/catls-q3-ess-battery-shipments-36gwh-market-share-capacity-constraints/"
       }
     ]
+  },
+  {
+    "ticker": "JBL",
+    "name": "Jabil",
+    "country": "United States",
+    "sector": "Technology",
+    "theme": "Contract manufacturing for AI data centers",
+    "what": "Jabil builds products for other companies under contract, from AI data center racks and cloud hardware to medical devices, car electronics and consumer goods.",
+    "past": {
+      "label": "Revenue, Q1 fiscal 2026 (Sept-Nov 2025)",
+      "value": "$8.31B",
+      "detail": "A year earlier Jabil had revenue of $8.305 billion, a GAAP operating margin of 3.4% and core earnings of $2.85 per share."
+    },
+    "current": {
+      "label": "Revenue, Q1 fiscal 2027 (Sept-Nov 2026)",
+      "value": "$12.55B",
+      "growth": 51.1,
+      "detail": "Revenue rose about 51% to $12.546 billion. Core operating margin widened to 5.9% from 5.5%, core earnings per share rose to $4.96 from $2.85 and GAAP earnings per share to $3.88 from $1.35. Seven of its eight end markets grew, operating cash flow nearly doubled to $609 million, and it spent $699 million buying back its own shares."
+    },
+    "future": {
+      "label": "Company outlook for fiscal 2027 (raised Dec 16, 2026)",
+      "value": "$50.4B revenue",
+      "detail": "Jabil raised its fiscal 2027 outlook to $50.4 billion in revenue, a 6.5% core operating margin, $22.25 in core earnings per share and more than $1.8 billion of adjusted free cash flow. It expects AI-related revenue of about $27.6 billion, up 92%. For December-February it guided to revenue of $11.5-12.5 billion and core earnings of $4.79-5.39 per share."
+    },
+    "drivers": [
+      "AI-related revenue expected to reach about $27.6 billion in fiscal 2027, up 92%",
+      "Core operating margin rising toward 6.5% as the mix shifts to data center work",
+      "Growth in seven of eight end markets",
+      "Large share buybacks: $699 million in one quarter"
+    ],
+    "risks": [
+      "Contract manufacturing margins are thin: 4.8% GAAP operating margin even in a strong quarter",
+      "Dependence on a small number of large customers and on a few suppliers of critical parts",
+      "AI data center spending could slow if hyperscalers' financing tightens",
+      "Paused manufacturing at its Pharmaceutics International unit after an FDA inspection",
+      "Geopolitical and energy cost risks across its global factories"
+    ],
+    "watch": [
+      "Whether AI revenue tracks toward the $27.6 billion target",
+      "Core margin progress toward 6.5%",
+      "Revenue for December-February against the $11.5-12.5 billion range",
+      "Customer concentration disclosures in its annual filing"
+    ],
+    "why": "Jabil has become a builder of the racks and systems that go into AI data centers, and that work is lifting both sales and margins: revenue rose about 51% and the core margin widened to 5.9%. It raised its full-year outlook after one quarter.",
+    "expect": {
+      "company": [
+        "Fiscal 2027 revenue of $50.4 billion, core operating margin of 6.5%, core EPS of $22.25 (Dec 16, 2026)",
+        "AI-related revenue of about $27.6 billion in fiscal 2027, up 92% (Dec 16, 2026)",
+        "Q2 fiscal 2027 revenue of $11.5-12.5 billion and core EPS of $4.79-5.39 (Dec 16, 2026)",
+        "Adjusted free cash flow of more than $1.8 billion in fiscal 2027 (Dec 16, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "AI customers keep expanding data center builds, Jabil wins more of the rack and system work, and margins keep rising toward its target.",
+      "base": "AI revenue grows roughly as guided while its other markets grow modestly, and thin margins edge up.",
+      "bear": "A big customer slows or moves orders elsewhere, AI spending cools, and with thin margins a small drop in volume cuts profit sharply."
+    },
+    "updated": "2026-12-23",
+    "radar": {
+      "added": "2026-12-23",
+      "why": "Jabil's revenue rose about 51% to $12.5 billion in September-November 2026 and it raised its fiscal 2027 outlook to $50.4 billion, expecting AI-related revenue of about $27.6 billion, up 92%. It is a quiet supply-chain name that assembles much of the hardware inside AI data centers."
+    },
+    "sources": [
+      {
+        "name": "Jabil, Jabil Posts First Quarter Results (Business Wire via FinancialContent), Dec 16, 2026",
+        "url": "https://markets.financialcontent.com/fourptsmedia.kutv/article/bizwire-2026-12-16-jabil-posts-first-quarter-results"
+      },
+      {
+        "name": "Grafa, Jabil (JBL) Q1 FY2027 results raise revenue outlook, Dec 2026",
+        "url": "https://grafa.com/en/news/united-states/jabil-jbl-q1-fy2027-results-raises-revenue-outlook"
+      },
+      {
+        "name": "Quiver Quantitative, Jabil Reports $12.5 Billion First-Quarter Revenue and Raises Fiscal 2027 Outlook, Dec 16, 2026",
+        "url": "https://www.quiverquant.com/news/Jabil+Reports+%2412.5+Billion+First-Quarter+Revenue+and+Raises+Fiscal+2027+Outlook"
+      }
+    ]
   }
 ]

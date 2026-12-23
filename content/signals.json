@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-23-gdp-income-grew-faster",
+    "date": "2026-12-23",
+    "kind": "Signal",
+    "m": "economy",
+    "title": "The US economy grew 4.3%, and incomes rose even faster",
+    "stat": "4.3%",
+    "statLabel": "US real GDP growth, annualized, July-September 2026 (third estimate, Dec 23, 2026)",
+    "body": "The government's final regular estimate confirmed that the US economy grew at a 4.3% annualized rate in the third quarter, the fastest in three years and up from 2.2% in the second; the first estimate had said 3.4%. Consumer spending was revised down to 3.9% from 4.2%, while equipment spending grew 22.0% and business investment posted a third straight quarter of double-digit growth on AI spending. Measured from the income side, the economy grew even faster: gross domestic income rose 4.6%, revised up from 4.4%, leaving the average of the two at 4.4%. Corporate profits from current production rose $200.9 billion, a little less than the $206.0 billion first reported, after a $384.0 billion jump in the second quarter.",
+    "why": "Strong growth came with firmer prices: core PCE inflation was revised up to 2.6% annualized, which gives the Fed less reason to stop raising rates, and the 10-year Treasury yield sat near 5.02% on December 22. A strong past quarter says little about the next one: economists' estimates for October-December range from 1.5% to 2.4%, and consumer confidence fell 10.2 points to 92.2 in December. When growth looks strong, check whether the income side and profits agree, and where the growth came from, before assuming it will last.",
+    "lessons": [
+      "gdi",
+      "gdpinside",
+      "nominalgdp"
+    ],
+    "sources": [
+      {
+        "name": "Reuters via Investing.com, US third-quarter GDP growth unrevised at 4.3%, Dec 23, 2026",
+        "url": "https://www.investing.com/news/economic-indicators/us-thirdquarter-gdp-growth-unrevised-at-43-5102496"
+      },
+      {
+        "name": "StockAnalysis, US GDP third estimate, Q3 2026, Dec 23, 2026",
+        "url": "https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026/"
+      },
+      {
+        "name": "Babypips, Daily financial and forex market recap, Dec 22, 2026",
+        "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "2026-12-22-congress-chip-ban-china",
     "date": "2026-12-22",
     "kind": "Signal",

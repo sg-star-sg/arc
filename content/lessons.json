@@ -2644,5 +2644,38 @@
         "url": "https://en.oninvest.com/article/u-s-stocks-fell-for-the-first-time-after-four-days-of-gains-congress-dealt-a-blow-to-chipmakers"
       }
     ]
+  },
+  {
+    "id": "gdi",
+    "m": "economy",
+    "mod": "Reading the economy",
+    "title": "GDP and GDI: measuring the economy twice, and what corporate profits reveal",
+    "added": "2026-12-23",
+    "layers": [
+      "Every dollar spent on something made in a country is also a dollar of income for someone: the worker who made it, the company that sold it, the landlord, the lender and the government that taxed it. So the economy can be measured two ways. Gross domestic product (GDP) adds up spending: consumers, business investment, government and exports minus imports. Gross domestic income (GDI) adds up the incomes earned producing the same output: pay and benefits, corporate profits, rent, interest, production taxes and the wear on equipment and buildings. In theory the two are equal. In practice they are built from different data, so they never match exactly, and the gap is called the statistical discrepancy.",
+      "GDP leans on retail sales, construction spending, shipments and trade data, which arrive quickly. GDI leans on payroll records, tax data and company reports, which arrive more slowly but cover what was actually earned. The US Bureau of Economic Analysis (BEA) publishes each quarter three times: an advance estimate about a month after the quarter ends, then a second and a third estimate as fuller data come in, and it revises again in annual updates. GDI and corporate profits first appear with the second estimate. For July-September 2026, GDP was first put at 3.4%, then raised to 4.3% and held there in the third estimate, while GDI was 4.4%, then 4.6%; BEA also publishes the average of the two, 4.4%, as a steadier reading. Corporate profits in these accounts are 'profits from current production': BEA strips out gains that come only from inventory prices changing and replaces tax-rule depreciation with an estimate of the real wear on equipment, so the figure tracks what businesses earned from making and selling things. It covers all US corporations, private ones included, so it is broader than the earnings of the S&P 500, and it excludes capital gains.",
+      "The two measures matter most when they disagree. If GDP is strong but incomes are not, spending may be running ahead of what people and companies earn, financed by savings or debt, or one of the estimates may be revised. If incomes run ahead, as in the third quarter of 2026, the spending figures may be the ones that later rise. Economists who study revisions have found that early income-side estimates sometimes signal where final GDP numbers end up, which is why many watch the average. Profits matter separately because they fund hiring and investment: when the economy-wide profit figure falls for several quarters, companies usually cut spending soon after, and when it rises fast, as it did by $384.0 billion in the second quarter of 2026 and $200.9 billion in the third, companies have the cash to keep building. Profit figures are also revised, as the third-quarter gain was trimmed from $206.0 billion to $200.9 billion.",
+      "Do not judge the economy by one headline number from one estimate. Check the income side, check the average, and check where the growth came from: in the third quarter of 2026 consumer spending contributed most, business investment almost as much, and inventories added a large share that tends to reverse. Treat first estimates as drafts, and ask whether profits are rising alongside growth, because profits decide whether companies keep hiring and investing.",
+      [
+        "Does the income side of the economy (GDI) agree with the spending side (GDP), and if not, which way is the gap?",
+        "How much of this quarter's growth came from inventories or trade, which often reverse, rather than from final spending?",
+        "Are economy-wide corporate profits rising or falling, and how much have they been revised?",
+        "Is this the advance, second or third estimate, and how large have revisions been this year?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Reuters via Investing.com, US third-quarter GDP growth unrevised at 4.3%, Dec 23, 2026",
+        "url": "https://www.investing.com/news/economic-indicators/us-thirdquarter-gdp-growth-unrevised-at-43-5102496"
+      },
+      {
+        "name": "StockAnalysis, US GDP third estimate, Q3 2026, Dec 23, 2026",
+        "url": "https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026/"
+      },
+      {
+        "name": "BEA, GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026, Nov 25, 2026",
+        "url": "https://bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+      }
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "assets": [
     {
       "id": "gold",
@@ -13,17 +13,13 @@
         "code": "XAU"
       },
       "context": {
-        "value": "about $3,615/oz",
-        "label": "Gold futures, early Dec 22, 2026",
-        "detail": "Gold futures fell 0.58%, extending a slide as the 10-year Treasury yield held above 5% and the dollar strengthened. Higher yields raise the cost of holding a metal that pays nothing.",
+        "value": "about $3,600/oz",
+        "label": "Gold, close on Dec 22, 2026 (-0.6%)",
+        "detail": "Gold fell about 0.6% as the 10-year Treasury yield held above 5%, raising the cost of owning a metal that pays no interest.",
         "sources": [
           {
-            "name": "Yahoo Finance, Stock market today: S&P 500 and Nasdaq slip as chip stock rally pauses, Dec 22, 2026",
-            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
-          },
-          {
-            "name": "BNP Paribas, EcoNews of 21 December 2026",
-            "url": "https://economic-research.bnpparibas.com/en/articles/econews-of-21-december-2026"
+            "name": "Babypips, Daily financial and forex market recap, Dec 22, 2026",
+            "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
           }
         ]
       }
@@ -151,17 +147,13 @@
       "unit": "Yield, %",
       "what": "The interest rate the US government pays to borrow for ten years. It sets the tone for mortgage rates and for how much investors pay for stocks.",
       "context": {
-        "value": "about 5.01%",
-        "label": "US 10-year Treasury yield, early Dec 22, 2026",
-        "detail": "The yield was up about 3 basis points, holding just above 5% as Fed officials signal more rate hikes in 2027. November producer prices showed core inflation at 4.9% from a year earlier.",
+        "value": "about 5.02%",
+        "label": "US 10-year Treasury yield, close on Dec 22, 2026",
+        "detail": "The yield closed flat just above 5%: worries that higher oil after attacks on Gulf shipping would keep inflation up outweighed a weak consumer confidence reading, which fell 10.2 points to 92.2.",
         "sources": [
           {
-            "name": "Yahoo Finance, Stock market today: S&P 500 and Nasdaq slip as chip stock rally pauses, Dec 22, 2026",
-            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
-          },
-          {
-            "name": "BNP Paribas, EcoNews of 21 December 2026",
-            "url": "https://economic-research.bnpparibas.com/en/articles/econews-of-21-december-2026"
+            "name": "Babypips, Daily financial and forex market recap, Dec 22, 2026",
+            "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
           }
         ]
       }
@@ -193,17 +185,17 @@
       "unit": "Index vs six major currencies",
       "what": "Measures the dollar against the euro, yen, pound and others. A stronger dollar makes imports cheaper for Americans and dollar debts heavier for other countries.",
       "context": {
-        "value": "about 106.3",
-        "label": "US dollar index, Dec 18, 2026",
-        "detail": "The dollar gained for an eighth straight week and touched a 21-month high of 106.65 on December 16. Markets expect the Fed to raise rates again, which makes holding dollars pay more.",
+        "value": "about 106.11",
+        "label": "US dollar index, close on Dec 22, 2026",
+        "detail": "The dollar slipped 0.04% after the weak consumer confidence report erased early gains; it remains near the 21-month high it reached in mid-December as markets expect more Fed hikes.",
         "sources": [
+          {
+            "name": "Babypips, Daily financial and forex market recap, Dec 22, 2026",
+            "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+          },
           {
             "name": "FXStreet, United States Dollar Index eyes eighth straight weekly gain, Dec 18, 2026",
             "url": "https://www.fxstreet.com/news/united-states-dollar-index-eyes-eighth-straight-weekly-gain-amid-hawkish-fed-outlook-202612181405"
-          },
-          {
-            "name": "Saxo, Asia Market Quick Take, Dec 21, 2026",
-            "url": "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
           }
         ]
       }
@@ -254,17 +246,17 @@
       "unit": "Index points",
       "what": "500 large US companies weighted by size. The benchmark most US investors measure themselves against.",
       "context": {
-        "value": "about -0.5% at the open",
-        "label": "S&P 500, open on Dec 22, 2026",
-        "detail": "The S&P 500 slipped as chip stocks sold off on the China export bill, while the Dow rose 0.2%. Investors were also waiting for November PCE inflation and third-quarter GDP data on December 23.",
+        "value": "7,318.07",
+        "label": "S&P 500 close, Dec 22, 2026 (-0.42%)",
+        "detail": "The S&P 500 fell 0.42% as chip stocks sold off after Congress passed the China AI chip export bill and S&P Global cut Nvidia's credit rating to AA- with a negative outlook; late buying trimmed the loss.",
         "sources": [
           {
-            "name": "Oninvest, U.S. stocks fell for the first time after four days of gains. Congress dealt a blow to chipmakers, Dec 22, 2026",
-            "url": "https://en.oninvest.com/article/u-s-stocks-fell-for-the-first-time-after-four-days-of-gains-congress-dealt-a-blow-to-chipmakers"
+            "name": "StockTitan, Stock Market Today, December 22, 2026",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
           },
           {
-            "name": "StockTitan, Stock Market Today, December 22, 2026: Congress Passes a Bill to Restrict AI Chip Sales to China",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+            "name": "Babypips, Daily financial and forex market recap, Dec 22, 2026",
+            "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
           }
         ]
       }
@@ -277,17 +269,17 @@
       "unit": "Index points",
       "what": "Heavy in technology and AI companies, so it moves more than the S&P 500.",
       "context": {
-        "value": "about -1.1% at the open",
-        "label": "Nasdaq Composite, open on Dec 22, 2026",
-        "detail": "The Nasdaq fell after four days of gains when Congress passed a bill banning exports of the most advanced AI chips to China. Nvidia fell nearly 5%, AMD more than 7% and Micron about 6% early in the session.",
+        "value": "24,745.98",
+        "label": "Nasdaq Composite close, Dec 22, 2026 (-1.08%)",
+        "detail": "The Nasdaq fell 1.08% as the semiconductor ETF SMH dropped 4.74% on the export bill and the Nvidia credit downgrade.",
         "sources": [
           {
-            "name": "Oninvest, U.S. stocks fell for the first time after four days of gains. Congress dealt a blow to chipmakers, Dec 22, 2026",
-            "url": "https://en.oninvest.com/article/u-s-stocks-fell-for-the-first-time-after-four-days-of-gains-congress-dealt-a-blow-to-chipmakers"
+            "name": "StockTitan, Stock Market Today, December 22, 2026",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
           },
           {
-            "name": "StockTitan, Stock Market Today, December 22, 2026: Congress Passes a Bill to Restrict AI Chip Sales to China",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+            "name": "Babypips, Daily financial and forex market recap, Dec 22, 2026",
+            "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
           }
         ]
       }
