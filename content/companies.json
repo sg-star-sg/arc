@@ -4062,5 +4062,87 @@
         "url": "https://www.quiverquant.com/news/Jabil+Reports+%2412.5+Billion+First-Quarter+Revenue+and+Raises+Fiscal+2027+Outlook"
       }
     ]
+  },
+  {
+    "ticker": "LT",
+    "yahoo": "LT.NS",
+    "name": "Larsen & Toubro",
+    "country": "India",
+    "sector": "Industrials",
+    "theme": "Building India's and the Gulf's power, grids, infrastructure and data centers",
+    "what": "Larsen & Toubro is India's largest engineering and construction group, building power plants, grids, oil and gas facilities, metros and airports in India and the Middle East, and making defense and heavy equipment.",
+    "past": {
+      "label": "Revenue, Q2 fiscal 2026 (July-Sept 2025)",
+      "value": "Rs 67,984 crore",
+      "detail": "A year earlier L&T earned net profit of Rs 3,926 crore on that revenue, with an EBITDA margin of about 10%, and won Rs 1,15,800 crore of new orders in the quarter."
+    },
+    "current": {
+      "label": "Revenue, Q2 fiscal 2027 (July-Sept 2026, reported Oct 27, 2026)",
+      "value": "Rs 78,750 crore",
+      "growth": 16,
+      "detail": "Revenue rose 16% and net profit 33% to Rs 5,202 crore, helped by lower finance costs, though the EBITDA margin slipped to 8.7% from 10%. New orders hit a record Rs 1,47,665 crore, up 28%, with 63% from outside India. Conventional energy revenue rose 29% and green energy 43%. Net working capital fell to a record low of 1.7% of revenue, and operating cash flow in the first half rose 70%."
+    },
+    "future": {
+      "label": "Order book and company guidance for fiscal 2027 (Oct 2026)",
+      "value": "Rs 8,53,514 crore order book",
+      "detail": "The order book, about 28% larger than a year earlier and 54% international, covers several years of work. Management guided to 10-12% revenue growth and a 7.8% EBITDA margin for fiscal 2027, and sees about Rs 10 trillion of order prospects in October-March, tilted slightly toward India, including airports, power transmission and data centers. It is also building an AI data center business targeting more than 100 MW over two years."
+    },
+    "drivers": [
+      "Record order inflow of Rs 1.48 lakh crore in one quarter, up 28%",
+      "Gulf oil, gas and power projects: conventional energy orders more than doubled",
+      "Indian spending on grids, renewables, airports and data centers",
+      "Much better cash discipline: working capital at a record low 1.7% of revenue"
+    ],
+    "risks": [
+      "Margins are thin and slipping: EBITDA margin fell to 8.7% from 10%",
+      "More than half the order book is international, much of it in a Middle East now facing attacks on energy sites and shipping",
+      "Logistics and insurance costs for Gulf renewable projects could delay some revenue",
+      "Fixed-price contracts can lose money if costs jump during multi-year builds",
+      "Big new bets in data centers and semiconductors need heavy spending before they pay"
+    ],
+    "watch": [
+      "Order inflow against the Rs 10 trillion prospect pipeline in October-March",
+      "Whether margins settle near the 7.8% guidance",
+      "Execution and payments on Middle East projects",
+      "Working capital staying well under the 10% target"
+    ],
+    "why": "L&T is winning more work than ever, a record Rs 1.48 lakh crore of orders in one quarter, from Gulf energy projects and India's build-out of grids and infrastructure, and it is turning that work into cash much faster. Profit rose 33% even as margins narrowed.",
+    "expect": {
+      "company": [
+        "Fiscal 2027 revenue growth of 10-12% and EBITDA margin of about 7.8% (Q2 call, Oct 2026)",
+        "About Rs 10 trillion of order prospects for October 2026-March 2027 (Q2 call, Oct 2026)",
+        "Net working capital below 10% of revenue for fiscal 2027 (Q2 call, Oct 2026)",
+        "AI data center capacity of more than 100 MW over two years (Q2 call, Oct 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "The Gulf keeps awarding energy projects, India's grid and infrastructure spending accelerates, L&T converts its pipeline into orders and margins stabilize.",
+      "base": "Revenue grows roughly as guided from the existing order book while margins hover near guidance and cash flow stays strong.",
+      "bear": "Conflict in the Gulf delays projects or payments, costs rise on fixed-price contracts, and margins keep sliding even as revenue grows."
+    },
+    "updated": "2026-12-24",
+    "radar": {
+      "added": "2026-12-24",
+      "why": "L&T won a record Rs 1,47,665 crore of new orders in July-September 2026, up 28%, while profit rose 33% and working capital fell to a record low. Its Rs 8.5 lakh crore order book ties it to two big build-outs at once: Gulf energy and India's grids, infrastructure and data centers."
+    },
+    "sources": [
+      {
+        "name": "Kotak Neo, L&T Q2 FY27 results: profit rises 33% as record order inflows reach Rs 1.48 lakh crore, Oct 27, 2026",
+        "url": "https://www.kotakneo.com/news/stocks/lt-q2-fy-27-results-share-price-in-focus/"
+      },
+      {
+        "name": "Equitybulls, L&T Q2 FY27 revenues at Rs 78,750 crore, up 16%, Oct 2026",
+        "url": "https://www.equitybulls.com/news/377860/l-t-q2-fy27-revenues-at-78-750-crore-up-16"
+      },
+      {
+        "name": "InvestyWise, Larsen & Toubro Q2/H1 FY27 earnings presentation, Oct 2026",
+        "url": "https://www.investywise.com/larsen-toubro-q2-h1-fy27-earnings-presentation/"
+      },
+      {
+        "name": "Sovrenn, Larsen & Toubro Q2 FY27 concall: Rs 10 trillion pipeline and outlook, updated Dec 22, 2026",
+        "url": "https://www.sovrenn.com/knowledge/larsen-toubro-q2-fy27-concall-rs-10-trillion-order-book-pipeline-outlook"
+      }
+    ]
   }
 ]

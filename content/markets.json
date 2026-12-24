@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "assets": [
     {
       "id": "gold",
@@ -36,13 +36,21 @@
         "code": "XAG"
       },
       "context": {
-        "value": "about $42.61/oz",
-        "label": "Silver spot, Dec 18, 2026",
-        "detail": "Silver fell 1.9%, more than gold, on the same pressure from a firmer dollar and rising yields.",
+        "value": "$42.10/oz",
+        "label": "Silver, Dec 21, 2026 (-1.7%)",
+        "detail": "Silver fell more than gold for a second straight session as the 10-year Treasury yield climbed back above 5% and traders priced in more Fed hikes, which raise the cost of holding metals that pay no interest.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market today, December 18, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/"
+            "name": "MetalCharts, Metals market report, December 21, 2026",
+            "url": "https://metalcharts.org/market-report/2026-12-21"
+          },
+          {
+            "name": "Babypips, Financial and forex market recap, Dec 21, 2026",
+            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
+          },
+          {
+            "name": "Newsquawk, US Market Wrap: stocks and yields climb in quiet holiday trade as attention turns to PCE, Dec 21, 2026",
+            "url": "https://www.newsquawk.com/headlines/us-market-wrap---stocks-and-yields-climb-in-quiet-holiday-trade-as-attention-turns-to-pce"
           }
         ]
       }
@@ -59,13 +67,13 @@
         "code": "XPT"
       },
       "context": {
-        "value": "$1,328.59/oz",
-        "label": "Platinum, close on Dec 18, 2026",
-        "detail": "Platinum rose 1.6% over the week as stocks rallied, but it is still about 37% lower than at the end of 2025, when it traded near $2,107.",
+        "value": "$1,323.89/oz",
+        "label": "Platinum, Dec 21, 2026 (-0.6%)",
+        "detail": "Platinum eased with the rest of the precious metals as yields rose, though it fell less than gold or silver; palladium slipped 0.8% to $918.74.",
         "sources": [
           {
-            "name": "MeltValue, Platinum price on December 18, 2026",
-            "url": "https://meltvalue.com/platinum-price-on/2026-12-18"
+            "name": "MetalCharts, Metals market report, December 21, 2026",
+            "url": "https://metalcharts.org/market-report/2026-12-21"
           }
         ]
       }
@@ -78,17 +86,21 @@
       "unit": "US$ per pound (futures)",
       "what": "The metal of wiring, grids, motors and data centers. Its price is read as a gauge of global industrial demand, especially China's.",
       "context": {
-        "value": "$5.45/lb",
-        "label": "US copper futures (March contract), settled Dec 18, 2026",
-        "detail": "Copper ended the week down 0.3%. Early on December 21 London copper slipped after a 3.1% rally, as traders weighed higher US interest rates and doubts about AI-linked spending.",
+        "value": "$12,125/t",
+        "label": "London (LME) three-month copper, early Dec 21, 2026 (+1.4%); US futures $5.43/lb that day",
+        "detail": "Copper climbed back above $12,000 after Chile ordered Anglo American's Los Bronces mine, which produced 164,600 tonnes last year, to halt for 10 days over wastewater spills into a river that supplies Santiago. The halt costs about 5,000 tonnes, and it could be extended because the discharges were not fully contained.",
         "sources": [
           {
-            "name": "The Edge, Weekly commodities summary, Dec 19, 2026",
-            "url": "https://edgeconsultancykw.com/weekly-commodities-summary-19-december-2026/"
+            "name": "Reuters via Business Recorder, Copper climbs above $12,000 as Chile orders halt at Los Bronces mine, Dec 21, 2026",
+            "url": "https://www.brecorder.com/news/40454604"
           },
           {
-            "name": "Saxo, Asia Market Quick Take, Dec 21, 2026",
-            "url": "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
+            "name": "SMM, Chile's Los Bronces copper mine ordered to suspend operations for 10 days, Dec 21, 2026",
+            "url": "https://news.metal.com/newscontent/MJ3FADVDKWJT5HNB2YTMSNLFYOJQCKFXE5MI5KQ-chiles-los-bronces-copper-mine-ordered-to-suspend-operations-for-10-days-estimated-copper-output-loss-of-5000-tonnes"
+          },
+          {
+            "name": "MetalCharts, Metals market report, December 21, 2026",
+            "url": "https://metalcharts.org/market-report/2026-12-21"
           }
         ]
       }
@@ -101,17 +113,17 @@
       "unit": "US$ per barrel (futures)",
       "what": "The global oil benchmark. Moves with supply decisions by OPEC+, conflict in the Gulf, and demand from China and the US.",
       "context": {
-        "value": "$90.02/bbl",
-        "label": "Brent crude settle (February contract), Dec 18, 2026",
-        "detail": "Brent rose about 6% over the week on attacks on Iranian tankers and an unexpected drop in US crude stocks, but it is still down more than 7% for the month and far below late-October highs near $118.",
+        "value": "$93.90/bbl",
+        "label": "Brent crude settle (February contract), Dec 22, 2026 (+$3.29)",
+        "detail": "Brent jumped about 3.6% to a three-week high after Yemen's Houthis said they struck Saudi energy sites, including the Uthmaniyah gas plant and Aramco facilities, and Iran said four tankers were burning after explosions in the Strait of Hormuz. US crude rose $2.67 to $84.34.",
         "sources": [
           {
-            "name": "Eurasia Business News, Stock market today, December 18, 2026",
-            "url": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/"
+            "name": "Sprague, Oil prices rally as attacks on Saudi energy facilities and Strait of Hormuz tankers escalate, Dec 23, 2026",
+            "url": "https://www.spragueenergy.com/oil-prices-rally-as-attacks-on-saudi-energy-facilities-and-strait-of-hormuz-tankers-escalate/"
           },
           {
-            "name": "The Blye Sheet, After the Bell, week ending December 18, 2026",
-            "url": "https://theblyesheet.substack.com/p/the-blye-sheet-after-the-bell-week"
+            "name": "Anadolu Agency, US stocks close lower as chipmakers tumble over export restrictions, Dec 23, 2026",
+            "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-as-chipmakers-tumble-over-export-restrictions/4167915"
           }
         ]
       }
@@ -124,17 +136,17 @@
       "unit": "US$ per million BTU (Henry Hub futures)",
       "what": "Heats homes and runs power plants. US prices depend on weather, storage levels and how much is exported as LNG.",
       "context": {
-        "value": "$3.57/mmBtu",
-        "label": "US natural gas futures (January contract), settled Dec 18, 2026",
-        "detail": "Gas fell about 10% over the week, from $3.97, the largest move of any major commodity. A mild start to winter means less gas burned for heating.",
+        "value": "$3.543/MMBtu",
+        "label": "US natural gas futures (January contract), settled Dec 23, 2026",
+        "detail": "Gas rose 2.3% on December 22 on colder forecasts, then slipped 1.0%. Storage fell by 101 billion cubic feet in the week to December 18, close to estimates, leaving 3,655 billion cubic feet in storage, 6.6% above the five-year average, which cushions winter prices.",
         "sources": [
           {
-            "name": "The Edge, Weekly commodities summary, Dec 19, 2026",
-            "url": "https://edgeconsultancykw.com/weekly-commodities-summary-19-december-2026/"
+            "name": "Sprague, January NYMEX natural gas futures closed at $3.543 on Wednesday, December 23rd, Dec 24, 2026",
+            "url": "https://www.spragueenergy.com/january-nymex-natural-gas-futures-contract-closed-at-3-543-on-wednesday-december-23rd/"
           },
           {
-            "name": "Saxo, Asia Market Quick Take, Dec 21, 2026",
-            "url": "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
+            "name": "Sprague, January NYMEX natural gas futures closed at $3.579 on Tuesday, December 22nd, Dec 23, 2026",
+            "url": "https://www.spragueenergy.com/january-nymex-natural-gas-futures-contract-closed-at-3-579-on-tuesday-december-22nd/"
           }
         ]
       }
@@ -292,21 +304,17 @@
       "unit": "Index points",
       "what": "Europe's best-known index of 40 large German companies, many of them exporters and industrial firms.",
       "context": {
-        "value": "643.73",
-        "label": "Stoxx Europe 600 close, Dec 18, 2026",
-        "detail": "The index rose 1.1% on Friday, led by technology and energy shares, but was little changed over a week in which the European Central Bank raised rates. It edged up again early on December 21 as defense shares gained.",
+        "value": "650.54",
+        "label": "Stoxx Europe 600 close, Dec 22, 2026 (+0.5%); DAX 25,939.93 (+0.6%)",
+        "detail": "European shares rose for a second day even as US chip stocks slumped on new export limits; the DAX gained 0.6%. Europe has drawn money for months: funds investing in European stocks had 23 straight weeks of inflows through December 9.",
         "sources": [
           {
-            "name": "Saxo, Asia Market Quick Take, Dec 21, 2026",
-            "url": "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
+            "name": "Anadolu Agency, US stocks close lower as chipmakers tumble over export restrictions, Dec 23, 2026",
+            "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-as-chipmakers-tumble-over-export-restrictions/4167915"
           },
           {
-            "name": "XTB, Morning Wrap, Dec 21, 2026",
-            "url": "https://www.xtb.com/en/market-analysis/morning-wrap-the-best-run-on-wall-street-since-april-2025-21-12-2026"
-          },
-          {
-            "name": "Reuters via Business Recorder, European shares edge up on strength in defence and tech, Dec 21, 2026",
-            "url": "https://www.brecorder.com/news/40454614/european-shares-edge-up-on-strength-in-defence-and-tech"
+            "name": "Reuters via Euronext, Global equity funds see renewed outflows on AI concerns and Fed rate hike bets, Dec 11, 2026",
+            "url": "https://live.euronext.com/en/financial-news/global-equity-funds-see-renewed-outflows-ai-concerns-fed-rate-hike-bets"
           }
         ]
       }

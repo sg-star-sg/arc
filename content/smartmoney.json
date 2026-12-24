@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -499,6 +499,48 @@
     }
   ],
   "insiders": [
+    {
+      "company": "Golar LNG",
+      "ticker": "GLNG",
+      "who": "Karl Fredrik Staubo, CEO",
+      "what": "Bought 15,000 shares on Dec 22, roughly $675,000 at about $45 a share",
+      "date": "2026-12-22",
+      "detail": "He now holds 47,000 shares. It is his only purchase in the past year, made as attacks on tankers near the Strait of Hormuz pushed up energy prices; Golar builds floating plants that turn natural gas into LNG.",
+      "sources": [
+        {
+          "name": "GuruFocus, Golar LNG (GLNG) CEO Karl Staubo buys 15,000 shares, Dec 23, 2026",
+          "url": "https://www.gurufocus.com/news/9269801/golar-lng-glng-ceo-karl-staubo-buys-15000-shares"
+        }
+      ]
+    },
+    {
+      "company": "Atlassian",
+      "ticker": "TEAM",
+      "who": "Mike Cannon-Brookes, CEO and co-founder",
+      "what": "Bought about 13,400 shares on Dec 21, about $1.73 million",
+      "date": "2026-12-21",
+      "detail": "It adds to the $5.88 million he bought from Nov 30 to Dec 2. Over the past year insiders still sold more than they bought, $91.7 million against $50.2 million.",
+      "sources": [
+        {
+          "name": "GuruFocus, TEAM CEO Cannon-Brookes buys $1.73M in Atlassian stock, Dec 22, 2026",
+          "url": "https://www.gurufocus.com/news/9268518/team-ceo-cannonbrookes-buys-173m-in-atlassian-stock"
+        }
+      ]
+    },
+    {
+      "company": "LexinFintech",
+      "ticker": "LX",
+      "who": "Jay Wenjie Xiao, CEO",
+      "what": "Bought about 397,800 shares at $0.96-$1.03 on Dec 17, 18 and 21, about $389,000",
+      "date": "2026-12-21",
+      "detail": "The Chinese consumer lender's CEO has been buying repeatedly through December as the share price hovered around $1; after the Dec 18 purchase he held 7,991,396 shares.",
+      "sources": [
+        {
+          "name": "MarketBeat, LexinFintech CEO buys 150,000 shares, Dec 22, 2026",
+          "url": "https://www.marketbeat.com/instant-alerts/insider-insider-buying-lexinfintech-nasdaq-lx-ceo-buys-150000-shares-of-stock-2026-12-22/"
+        }
+      ]
+    },
     {
       "company": "Delta Air Lines",
       "ticker": "DAL",

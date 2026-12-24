@@ -2677,5 +2677,54 @@
         "url": "https://bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
       }
     ]
+  },
+  {
+    "id": "confidencesurveys",
+    "m": "economy",
+    "mod": "Reading the economy",
+    "title": "Consumer confidence surveys: what mood tells you about spending, and what it doesn't",
+    "added": "2026-12-24",
+    "layers": [
+      "Consumer confidence surveys ask ordinary households how they feel about the economy now and over the next few months. Two dominate in the US. The Conference Board's Consumer Confidence Index, set so that 1985 equals 100, is built from an online sample run by the panel firm Toluna and splits into a Present Situation Index (how people judge business and job conditions today) and an Expectations Index (their short-term outlook for income, business and jobs). The University of Michigan's Surveys of Consumers produces the Index of Consumer Sentiment, which leans more on personal finances, prices and whether it is a good time to buy big items, and also publishes the most-watched household inflation expectations. Because the two ask different questions, they can move in opposite directions in the same month, as they did in December 2026: the Conference Board index fell 10.2 points to 92.2 while Michigan's rose to 56.4 from 51.5.",
+      "Each index is a balance of answers. People are asked whether conditions are good, bad or normal, and whether they expect them to improve, worsen or stay the same; the share of positive answers minus negative ones, compared with the base year, becomes the index. The Conference Board's 'labor differential', the share saying jobs are plentiful minus the share saying jobs are hard to get, is one of the most useful single lines: in December 2026 it narrowed 6.3 points to +5.9 as 'plentiful' fell to 26.3% and 'hard to get' rose to 20.4%. Economists watch it because it tends to track the unemployment rate. The board says an Expectations Index reading below 80 'often signals a forthcoming recession'; December's 73.8 crossed that line again. Michigan, by contrast, is best known for its inflation questions: in its December final, people expected prices to rise 3.5% over the next year and 3.2% a year over the longer run, while the Conference Board's own 12-month inflation expectation was 5.4%. Both surveys also ask about buying plans for cars, homes and appliances, and the Conference Board asks about vacations, which give a direct read on big-ticket demand.",
+      "Consumer spending is roughly two-thirds of US GDP, so how households feel matters, but feelings and spending often diverge. People can say they are gloomy and keep spending because they still have jobs, rising pay or savings; economists call this the gap between 'soft' data (surveys) and 'hard' data (actual sales, payrolls, card spending). The below-80 rule shows the limits: the Conference Board's Expectations Index sat below 80 from February 2025 for months, at 73.4 in September 2025, alongside other warnings, without the economy falling into recession. Surveys also respond to things that may not change behavior much, such as headlines, elections and stock prices; the board said November 2026's jump was likely lifted by post-election optimism among some groups, and December's drop was steepest among Independents. Where surveys earn their keep is at turning points and in the details: job perceptions that sour together with rising jobless claims, falling buying plans that line up with weaker orders, or inflation expectations that keep climbing, which central banks watch because expected inflation can feed into wages and prices.",
+      "Read confidence surveys as early, noisy hints and never as forecasts on their own. Look past the headline to the parts that tie to real behavior: the labor differential, the expectations index, buying plans and inflation expectations. Compare the two main surveys, and when they disagree, ask which questions moved. Then wait for hard data to confirm: jobless claims arrive weekly, retail sales and card data monthly. For a business, a sustained fall in buying plans for big items is an early warning to watch inventory, discounting and customer credit. For an investor, extreme gloom has often come near market lows and extreme cheer near highs, so a mood reading is more useful as context than as a signal to trade.",
+      [
+        "Did the drop come from views of today, or from expectations, and which questions inside them moved most?",
+        "Are the Conference Board and Michigan surveys telling the same story, and if not, why might their questions differ?",
+        "Do hard data such as jobless claims, retail sales and card spending confirm the change in mood?",
+        "Which of my products or investments depend on big-ticket purchases that people say they are putting off?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "The Conference Board, US Consumer Confidence press release and methodology notes, March 2024",
+        "url": "https://www.conference-board.org/topics/consumer-confidence/press/CCI-Mar-2024"
+      },
+      {
+        "name": "StockAnalysis, Conference Board consumer confidence falls from 102.4 to 92.2 in December, Dec 22, 2026",
+        "url": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/"
+      },
+      {
+        "name": "Advisor Perspectives, Consumer Confidence Drops Sharply in December, Dec 22, 2026",
+        "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026"
+      },
+      {
+        "name": "InvestmentNews, Consumer confidence tumbles 10 points in December as inflation and rate fears bite, Dec 2026",
+        "url": "https://www.investmentnews.com/practice-management/consumer-confidence-tumbles-10-points-in-december-as-inflation-and-rate-fears-bite/269590"
+      },
+      {
+        "name": "StockAnalysis, Michigan consumer sentiment rises from 51.5 to 56.4 in December's final reading, Dec 18, 2026",
+        "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
+      },
+      {
+        "name": "Xinhua via The Star, Overall U.S. consumer sentiment stays subdued despite Dec. lift, Dec 19, 2026",
+        "url": "https://www.thestar.com.my/news/world/2026/12/19/overall-us-consumer-sentiment-stays-subdued-despite-dec-lift"
+      },
+      {
+        "name": "Fortune, A recession indicator from the Conference Board's expectations index, Oct 1, 2025",
+        "url": "https://fortune.com/2025/10/01/recession-indicator-conference-board-expectation-index-jobs-inflation/"
+      }
+    ]
   }
 ]
