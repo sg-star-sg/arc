@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -499,6 +499,20 @@
     }
   ],
   "insiders": [
+    {
+      "company": "Prelude Therapeutics",
+      "ticker": "PRLD",
+      "who": "David P. Bonita, director",
+      "what": "Bought 2,000,000 shares at $4.00 on Dec 21, about $8.0 million",
+      "date": "2026-12-21",
+      "detail": "OrbiMed Advisors, a large healthcare investor also listed as a director, reported a purchase of the same size, price and date in its own filing, so the two filings may describe one block of shares rather than $16 million. Prelude is a clinical-stage cancer drug developer, and buying this size by a board member is rare.",
+      "sources": [
+        {
+          "name": "Finviz, Latest insider trading (Form 4 filings of Dec 23, 2026)",
+          "url": "https://finviz.com/insidertrading"
+        }
+      ]
+    },
     {
       "company": "Golar LNG",
       "ticker": "GLNG",

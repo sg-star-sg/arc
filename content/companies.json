@@ -4144,5 +4144,81 @@
         "url": "https://www.sovrenn.com/knowledge/larsen-toubro-q2-fy27-concall-rs-10-trillion-order-book-pipeline-outlook"
       }
     ]
+  },
+  {
+    "ticker": "MP",
+    "name": "MP Materials",
+    "country": "United States",
+    "sector": "Materials",
+    "theme": "Rebuilding a US supply of rare earths and the magnets inside cars, robots and weapons",
+    "what": "MP Materials mines and separates rare earths at Mountain Pass, California, the largest such operation in the Western Hemisphere, and makes rare earth magnets at its Independence plant in Fort Worth, Texas.",
+    "past": {
+      "label": "Revenue, Q3 2025 (July-Sept 2025)",
+      "value": "$53.6M",
+      "detail": "A year earlier MP lost $41.8 million and had negative adjusted EBITDA of $12.6 million, producing 721 metric tons of NdPr, the magnet metals that make up most of its value."
+    },
+    "current": {
+      "label": "Revenue, Q3 2026 (July-Sept 2026, reported Nov 5, 2026)",
+      "value": "$147.7M",
+      "growth": 176,
+      "detail": "Revenue rose 176%, and adjusted EBITDA swung to $41.1 million from a loss, though MP still posted a net loss of $20.7 million. NdPr production rose 41% to 1,018 metric tons and sales 94% to 1,020 tons. Materials revenue more than quadrupled, helped by a $31.6 million sale of heavy rare earth materials to a US aerospace and defense customer, while magnet-segment revenue fell 15% as the Fort Worth plant switched from precursor products to making magnets. It also booked $8.1 million of income under its agreements with the US Department of War."
+    },
+    "future": {
+      "label": "Company plans (Q3 2026 release)",
+      "value": "GM magnet revenue from Q4 2026",
+      "detail": "MP completed qualification of its magnets with General Motors and expects saleable deliveries and revenue to begin in the fourth quarter of 2026. It has a long-term agreement to supply US-made magnets to Apple, plans a second, larger magnet plant (the 10X facility) and wants to expand heavy rare earth separation. It held about $1.34 billion of cash and short-term investments at Sept 30, 2026, against about $936 million of long-term debt, after spending $420 million on equipment and construction in the first nine months of 2026."
+    },
+    "drivers": [
+      "NdPr output up 41% and sales up 94% year over year",
+      "First magnet sales to General Motors starting in Q4 2026, plus a long-term Apple supply agreement",
+      "US Department of War agreements that add income and make MP central to defense supply chains",
+      "China's on-again, off-again rare earth export controls push Western buyers toward non-Chinese supply"
+    ],
+    "risks": [
+      "Still loss-making: net loss of $20.7 million in Q3 2026 despite positive adjusted EBITDA",
+      "The renewed US-China truce keeps Chinese export controls paused, so cheaper Chinese supply keeps competing",
+      "Future phases of the Department of War agreements depend on Congress appropriating money",
+      "Heavy spending on the 10X plant before it earns anything; nine-month capex was $420 million",
+      "Rare earth prices are volatile, and the stock swings sharply on trade headlines"
+    ],
+    "watch": [
+      "Size of the first GM magnet revenue in Q4 2026 results",
+      "Whether NdPr volumes keep rising and the magnet segment returns to growth",
+      "Progress and timing of the 10X magnet plant",
+      "What happens to China's rare earth export pause as the truce nears July 10, 2027"
+    ],
+    "why": "MP is turning from a miner into a magnet maker just as governments and automakers want rare earth supply outside China. Revenue nearly tripled in Q3 2026 and adjusted EBITDA turned positive, and magnet sales to GM start this quarter.",
+    "expect": {
+      "company": [
+        "Saleable GM magnet deliveries and revenue beginning in Q4 2026 (Q3 release, Nov 5, 2026)",
+        "Development of the 10X magnet facility and expansion of heavy rare earth separation (Q3 release, Nov 5, 2026)",
+        "Supply of US-produced magnets to Apple under a long-term agreement (Q3 release, Nov 5, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "GM and Apple magnet volumes ramp quickly, the 10X plant stays on schedule, and buyers keep paying up for supply outside China even with the truce in place.",
+      "base": "Magnet revenue builds gradually while separated rare earth sales grow and losses narrow, with results still sensitive to rare earth prices.",
+      "bear": "Chinese supply stays plentiful and cheap under the truce, government support slows, and heavy spending on new plants outruns revenue."
+    },
+    "updated": "2026-12-25",
+    "radar": {
+      "added": "2026-12-25",
+      "why": "MP's Q3 2026 revenue rose 176% and adjusted EBITDA turned positive as NdPr sales nearly doubled, with GM magnet revenue starting in Q4. The US-China truce extension on Dec 23 put rare earth supply back in focus: its shares spiked then reversed on the news."
+    },
+    "sources": [
+      {
+        "name": "MP Materials, Reports Third Quarter 2026 Results (press release), Nov 5, 2026",
+        "url": "https://investors.mpmaterials.com/investor-news/news-details/2026/MP-Materials-Reports-Third-Quarter-2026-Results/default.aspx"
+      },
+      {
+        "name": "StockTitan, Stock Market Today, December 23, 2026: US and China agree to extend trade truce",
+        "url": "https://stocktitan.net/articles/stock-market-today-live-december-23-2026"
+      },
+      {
+        "name": "Al Jazeera, US and China extend trade truce by 6 months, Trump administration says, Dec 24, 2026",
+        "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+      }
+    ]
   }
 ]

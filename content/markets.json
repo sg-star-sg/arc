@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "assets": [
     {
       "id": "gold",
@@ -13,13 +13,13 @@
         "code": "XAU"
       },
       "context": {
-        "value": "about $3,600/oz",
-        "label": "Gold, close on Dec 22, 2026 (-0.6%)",
-        "detail": "Gold fell about 0.6% as the 10-year Treasury yield held above 5%, raising the cost of owning a metal that pays no interest.",
+        "value": "$3,577.59/oz",
+        "label": "Spot gold, Dec 23, 2026 (-0.6%)",
+        "detail": "Gold fell for a fourth straight day to its lowest since Nov 27 as traders kept betting on a Fed rate hike in January (about 85% odds) and jobless claims stayed low at 181,000. It is more than 36% below its late-January record of $5,594.82.",
         "sources": [
           {
-            "name": "Babypips, Daily financial and forex market recap, Dec 22, 2026",
-            "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+            "name": "Reuters via Khaleej Times, Gold falls as US rate-hike bets persist despite soft inflation data, Dec 23, 2026",
+            "url": "https://www.khaleejtimes.com/gold-falls-as-us-rate-hike-bets-persist-despite-soft-inflation-data"
           }
         ]
       }
@@ -113,17 +113,17 @@
       "unit": "US$ per barrel (futures)",
       "what": "The global oil benchmark. Moves with supply decisions by OPEC+, conflict in the Gulf, and demand from China and the US.",
       "context": {
-        "value": "$93.90/bbl",
-        "label": "Brent crude settle (February contract), Dec 22, 2026 (+$3.29)",
-        "detail": "Brent jumped about 3.6% to a three-week high after Yemen's Houthis said they struck Saudi energy sites, including the Uthmaniyah gas plant and Aramco facilities, and Iran said four tankers were burning after explosions in the Strait of Hormuz. US crude rose $2.67 to $84.34.",
+        "value": "about $90.80/bbl",
+        "label": "Brent crude (February contract), midday Dec 23, 2026 (-3.3%)",
+        "detail": "Brent gave back the previous day's jump after President Trump said there were no immediate plans for further military action in Iran, easing fears of supply disruption in the Gulf.",
         "sources": [
           {
-            "name": "Sprague, Oil prices rally as attacks on Saudi energy facilities and Strait of Hormuz tankers escalate, Dec 23, 2026",
-            "url": "https://www.spragueenergy.com/oil-prices-rally-as-attacks-on-saudi-energy-facilities-and-strait-of-hormuz-tankers-escalate/"
+            "name": "StockTitan, Stock Market Today, December 23, 2026: US and China agree to extend trade truce",
+            "url": "https://stocktitan.net/articles/stock-market-today-live-december-23-2026"
           },
           {
-            "name": "Anadolu Agency, US stocks close lower as chipmakers tumble over export restrictions, Dec 23, 2026",
-            "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-as-chipmakers-tumble-over-export-restrictions/4167915"
+            "name": "Free Press Journal, Sensex rises 134 points and Nifty crosses 25,500, Dec 23, 2026",
+            "url": "https://freepressjournal.in/business/christmas-cheer-returns-to-dalal-street-sensex-rises-134-points-nifty-crosses-25500"
           }
         ]
       }
@@ -258,17 +258,17 @@
       "unit": "Index points",
       "what": "500 large US companies weighted by size. The benchmark most US investors measure themselves against.",
       "context": {
-        "value": "7,318.07",
-        "label": "S&P 500 close, Dec 22, 2026 (-0.42%)",
-        "detail": "The S&P 500 fell 0.42% as chip stocks sold off after Congress passed the China AI chip export bill and S&P Global cut Nvidia's credit rating to AA- with a negative outlook; late buying trimmed the loss.",
+        "value": "about 7,430",
+        "label": "S&P 500, Dec 24, 2026 half-day session (+0.71%)",
+        "detail": "Stocks rose for a second day in a shortened Christmas Eve session after the US and China extended their trade truce to July 2027; the Dow gained 0.86% and the Nasdaq 0.63%, while chip stocks slipped 0.9% as Trump said he would sign the China AI chip export bill.",
         "sources": [
           {
-            "name": "StockTitan, Stock Market Today, December 22, 2026",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+            "name": "StockTitan, Stock Market Today, December 24, 2026: US stocks close higher on Christmas Eve",
+            "url": "https://stocktitan.net/articles/stock-market-today-live-december-24-2026"
           },
           {
-            "name": "Babypips, Daily financial and forex market recap, Dec 22, 2026",
-            "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+            "name": "StockTitan, Stock Market Today, December 23, 2026: US and China agree to extend trade truce",
+            "url": "https://stocktitan.net/articles/stock-market-today-live-december-23-2026"
           }
         ]
       }
@@ -346,13 +346,13 @@
       "unit": "Index points",
       "what": "30 large companies on the Bombay Stock Exchange, a gauge of India's fast-growing economy.",
       "context": {
-        "value": "83,654.40",
-        "label": "BSE Sensex close, Dec 18, 2026 (Nifty 50: 25,728.55)",
-        "detail": "Indian stocks fell for the week even as the Nasdaq gained 5.5%, while Brent crude rose about 5% in the week toward $90, a cost India imports.",
+        "value": "82,965.33",
+        "label": "BSE Sensex close, Dec 23, 2026 (+0.16%; Nifty 50: 25,526)",
+        "detail": "Indian stocks ended a two-day slide as crude oil eased and bond yields cooled, though foreign investors selling IT shares capped gains in a quiet holiday week. Small caps rose 1.22%.",
         "sources": [
           {
-            "name": "NiftyTrader, Global markets today, Dec 19: Nasdaq surges 5.51% this week, oil near $90",
-            "url": "https://www.niftytrader.in/markets/global-markets-today-dec-19-nasdaq-nifty/"
+            "name": "Free Press Journal, Sensex rises 134 points and Nifty crosses 25,500, Dec 23, 2026",
+            "url": "https://freepressjournal.in/business/christmas-cheer-returns-to-dalal-street-sensex-rises-134-points-nifty-crosses-25500"
           }
         ]
       }
@@ -388,13 +388,13 @@
         "code": "bitcoin"
       },
       "context": {
-        "value": "about $45,500",
-        "label": "Bitcoin, morning of Dec 21, 2026 (European time)",
-        "detail": "Bitcoin slipped 0.6% after briefly nearing $47,000 over the weekend. It has not matched the sharp rebound in technology stocks.",
+        "value": "about $49,090",
+        "label": "Bitcoin, 10 a.m. ET Dec 24, 2026 (Coinbase)",
+        "detail": "Bitcoin rose about 4% from the previous afternoon, recovering toward $50,000 as stocks rallied on the US-China truce extension, but it remains near two-year lows after the NSA encryption warning and heavy ETF outflows.",
         "sources": [
           {
-            "name": "XTB, Morning Wrap, Dec 21, 2026",
-            "url": "https://www.xtb.com/en/market-analysis/morning-wrap-the-best-run-on-wall-street-since-april-2025-21-12-2026"
+            "name": "StockTitan, Stock Market Today, December 24, 2026: US stocks close higher on Christmas Eve",
+            "url": "https://stocktitan.net/articles/stock-market-today-live-december-24-2026"
           }
         ]
       }

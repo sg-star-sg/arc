@@ -2726,5 +2726,42 @@
         "url": "https://fortune.com/2025/10/01/recession-indicator-conference-board-expectation-index-jobs-inflation/"
       }
     ]
+  },
+  {
+    "id": "cliffdates",
+    "m": "world",
+    "mod": "Money and power",
+    "title": "Cliff dates: how markets price a deadline, a truce and a temporary deal",
+    "added": "2026-12-25",
+    "layers": [
+      "A cliff date is the day a temporary rule runs out and something very different takes over unless someone acts. Trade truces, tariff suspensions, debt-ceiling deals, expiring tax cuts, sanctions waivers, government funding bills and a company's loan maturities all have one. The US-China trade truce is a clean example: agreed in Busan in October 2025 for one year, extended in September 2026, it was due to end on January 10, 2027, at which point suspended tariffs that had once reached 145% and China's paused rare earth export controls could have come back. On December 23, 2026 the two sides pushed the cliff out to July 10, 2027. Nothing about the underlying dispute was solved; the date simply moved.",
+      "Markets price a cliff the way insurers price a storm: probability times damage. Before the deadline, investors ask how likely an extension is and how bad the snap-back would be, and they bake that expected cost into prices of exposed assets, such as importers, retailers sourcing in Asia, chip companies, farm exporters and miners of the materials at stake. When a renewal is widely expected, as this one was, most of the good news is already in the price, so the announcement moves markets only a little: the S&P 500 rose 0.71% the next day, and rare earth stocks spiked and then reversed because a renewed pause on Chinese export controls also keeps cheap Chinese supply flowing to their customers. The surprise, in either direction, is what moves prices. Watch three things: how far away the new date is, what conditions are attached, and what else is happening that could break the deal early, such as the China AI chip bill passed by Congress the same week, which Beijing threatened to answer with countermeasures.",
+      "Cliff dates matter because businesses cannot plan around a coin flip. A company deciding whether to move a factory out of China, sign a three-year supply contract or build a US rare earth magnet plant needs to know what tariffs and supply will look like for the life of the investment. A six-month extension buys time but not certainty, so many firms keep hedging: holding extra inventory, signing with second suppliers, front-loading shipments before the deadline. That hedging has real costs that show up as higher working capital, thinner margins and delayed investment. Repeated short extensions also train both sides to use the next deadline as leverage, so the cliff becomes a recurring negotiating tool rather than a one-time risk. The same logic runs through US budget fights, where markets have learned that deals tend to arrive at the last minute, and through company debt, where a big loan maturing in a year can dominate a stock until it is refinanced.",
+      "Put cliff dates on your calendar the way you would a bill. For any investment or business decision, list the temporary rules it depends on and when each expires: a tariff truce, a tax break, a subsidy, a waiver, a loan coming due. Then ask what happens if the date passes with no deal, how likely that is, and whether the price you are paying already assumes the friendly outcome. A deal that is extended again and again is still temporary, and the risk returns each time the date approaches. Treat an extension as time to prepare, not as a permanent answer.",
+      [
+        "Which temporary rules or deadlines does this company, investment or my own business depend on, and when do they expire?",
+        "What would happen to costs, supply or sales if the deadline passed with no deal, and how much of that is already in the price?",
+        "Is an extension widely expected? If so, how much good news is left to be priced in?",
+        "What could break the deal before the deadline, and what would I do differently in the months before it?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera, US and China extend trade truce by 6 months, Trump administration says, Dec 24, 2026",
+        "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+      },
+      {
+        "name": "Bloomberg via Farm Progress, U.S., China to extend trade truce by six months, Bessent says, Dec 23, 2026",
+        "url": "https://www.farmprogress.com/farm-policy/u-s-china-to-extend-trade-truce-by-six-months-bessent-says"
+      },
+      {
+        "name": "Yahoo Finance, US, China agree to extend trade truce for another 6 months, Dec 23, 2026",
+        "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+      },
+      {
+        "name": "StockTitan, Stock Market Today, December 24, 2026: US stocks close higher on Christmas Eve",
+        "url": "https://stocktitan.net/articles/stock-market-today-live-december-24-2026"
+      }
+    ]
   }
 ]

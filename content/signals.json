@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-25-us-china-truce-extended",
+    "date": "2026-12-25",
+    "kind": "Signal",
+    "m": "world",
+    "title": "The US and China extend their trade truce to July 2027",
+    "stat": "30%",
+    "statLabel": "US tariffs on Chinese goods announced since January 2025, cut from 145% under the truce (Al Jazeera, Dec 24, 2026)",
+    "body": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said on Dec 23 that the US and China agreed a six-month extension of the Busan Agreement, the truce struck at the APEC summit in South Korea in October 2025, moving its end from January 10 to July 10, 2027. Under it, Washington keeps the steepest tariffs suspended, with tariffs announced since early 2025 cut from 145% to 30% while China cut its own from 125% to 10%, and Beijing keeps pausing its broad export controls on rare earth minerals and buys more American farm goods. China's Commerce Ministry confirmed the new date on Dec 24 and said implementing notices would follow. The deal came as Congress unanimously passed a bill to restrict sales of advanced AI chips and chipmaking tools to China, which Beijing threatened to answer with countermeasures.",
+    "why": "Two cliff dates are now gone for six months: the risk that tariffs snap back near 145% and that China chokes off the rare earth magnets inside cars, phones and weapons. Markets had largely expected a renewal, so stocks rose modestly (the S&P 500 gained 0.71% on Dec 24) and rare earth shares spiked and then gave back gains. A truce is a pause, not a settlement: if you run a business that imports from China or depends on its materials, plan around July 10, 2027 and the chip bill rather than assuming today's rates last.",
+    "lessons": [
+      "cliffdates",
+      "tariffs",
+      "minerals"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera, US and China extend trade truce by 6 months, Trump administration says, Dec 24, 2026",
+        "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+      },
+      {
+        "name": "Bloomberg via Farm Progress, U.S., China to extend trade truce by six months, Bessent says, Dec 23, 2026",
+        "url": "https://www.farmprogress.com/farm-policy/u-s-china-to-extend-trade-truce-by-six-months-bessent-says"
+      },
+      {
+        "name": "StockTitan, Stock Market Today, December 23, 2026: US and China agree to extend trade truce",
+        "url": "https://stocktitan.net/articles/stock-market-today-live-december-23-2026"
+      }
+    ]
+  },
+  {
     "id": "2026-12-24-consumer-confidence-plunges",
     "date": "2026-12-24",
     "kind": "Signal",
