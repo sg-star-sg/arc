@@ -2763,5 +2763,38 @@
         "url": "https://stocktitan.net/articles/stock-market-today-live-december-24-2026"
       }
     ]
+  },
+  {
+    "id": "joblessclaims",
+    "m": "economy",
+    "mod": "Cycles and crises",
+    "title": "Jobless claims: the weekly layoff gauge and the low-hire, low-fire economy",
+    "added": "2026-12-26",
+    "layers": [
+      "Every Thursday morning (Wednesday in a holiday week), the US Labor Department reports how many people filed a first application for unemployment benefits in the previous week. These are initial claims, and they are the fastest official reading of layoffs in the world's largest economy: a worker who loses a job usually files within days, and every state reports to Washington within a week. The same release gives continuing claims, the number of people still collecting benefits a week later, and the insured unemployment rate, the share of covered workers on benefits. In the week ending December 19, 2026 initial claims were 181,000, matching the lowest level since May 1969, the four-week average was 184,500, continuing claims were 1.652 million and the insured rate was 1.1%.",
+      "Read the two numbers together. Initial claims measure how many people are falling out of work; continuing claims measure how long they stay out, which is really a measure of hiring. If initial claims are low but continuing claims are rising, few people are being fired but those who are fired struggle to find a new job. If both rise together, as in early 2001, 2008 and 2020, layoffs are spreading and a recession is often under way. Three cautions apply. First, the weekly number is noisy, especially around holidays, when seasonal adjustment has to guess how many people would normally file; that is why analysts watch the four-week average, and why the raw count (218,957 that December week) differs so much from the adjusted one. Second, not everyone who loses a job is eligible: gig workers, the self-employed, new entrants and people who quit usually cannot claim, so claims understate job loss when work shifts to those groups. Third, the US workforce is far larger than it was in 1969, so 181,000 claims today is a much smaller share of workers than the same number was then.",
+      "Claims matter because layoffs are where a downturn becomes personal. Recessions rarely start with a collapse in spending; they start when businesses stop hiring, then start cutting, and laid-off workers spend less, which forces more cuts. Because claims arrive weekly and the monthly jobs report arrives with a lag and large revisions, investors, the Fed and economists use claims as an early warning: a steady, sustained climb in the four-week average from its low has often signaled trouble. The opposite also matters. In 2026, claims at multi-decade lows alongside job growth averaging only about 71,000 a month describe a low-hire, low-fire economy: companies hold on to the people they have, perhaps because finding skilled workers was so hard after 2021, but are cautious about adding more because of higher interest rates, uncertain demand and AI changing what work needs doing. That pattern keeps unemployment low and wages firm, which supports spending but also gives the Fed a reason to keep rates high to fight inflation.",
+      "Treat jobless claims as the smoke detector of the economy: cheap to check, quick to react and occasionally set off by burnt toast. Look at the four-week average, not one week; compare initial claims with continuing claims to see whether the problem is firing or a lack of hiring; and check whether other data, such as the jobs report, job openings and consumer surveys about job availability, point the same way before drawing a conclusion. For your own career, a low-hire, low-fire market rewards staying put and building skills inside your current employer more than job-hopping, and for a business it means good people are hard to poach, so retention matters more than recruiting.",
+      [
+        "Are initial claims and continuing claims moving in the same direction, and what does that say about firing versus hiring?",
+        "Is the four-week average rising steadily from its low, and by how much?",
+        "Which workers in my industry would not show up in claims if they lost work?",
+        "Do the jobs report and job openings data agree with what claims are saying?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "US Department of Labor, Unemployment Insurance Weekly Claims (USDL26-1898-NAT), Dec 23, 2026",
+        "url": "https://www.dol.gov/ui/data.pdf?os=vbkandrefapp"
+      },
+      {
+        "name": "RTTNews, U.S. weekly jobless claims unexpectedly hold at multi-decade low, Dec 23, 2026",
+        "url": "https://www.rttnews.com/3725291/u-s-weekly-jobless-claims-unexpectedly-hold-at-multi-decade-low.aspx?type=alleco"
+      },
+      {
+        "name": "AP via WSB-TV, US applications for jobless benefits fall to 181,000, matching a 2026 low, Dec 17, 2026",
+        "url": "https://www.wsbtv.com/news/business/us-applications/BX3G3FQWHEY5LKTJX7XRLKXJIY/?outputType=amp"
+      }
+    ]
   }
 ]

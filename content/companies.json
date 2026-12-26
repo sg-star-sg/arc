@@ -4220,5 +4220,77 @@
         "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
       }
     ]
+  },
+  {
+    "ticker": "FIX",
+    "name": "Comfort Systems USA",
+    "country": "United States",
+    "sector": "Industrials",
+    "theme": "The mechanical and electrical contractor behind data centers and chip plants",
+    "what": "Comfort Systems USA installs heating, cooling, plumbing, electrical and building-control systems in large buildings, increasingly data centers, chip and pharmaceutical plants, and builds some of them as prefabricated modules in its own factories.",
+    "past": {
+      "label": "Revenue, Q3 2025 (July-Sept 2025)",
+      "value": "$2.45B",
+      "detail": "Net income was $291.6 million, or $8.25 a share, and the operating margin 15.5%. Backlog stood at $9.38 billion on Sept 30, 2025."
+    },
+    "current": {
+      "label": "Revenue, Q3 2026 (July-Sept 2026, reported Oct 22, 2026)",
+      "value": "$3.77B",
+      "growth": 54,
+      "detail": "Revenue rose about 54% to $3,766 million, net income 68% to $489.0 million and diluted EPS to $13.91 from $8.25. Operating margin widened to 16.6%, but gross margin was 24.8%, flat on a year earlier and down from 25.9% in Q2 and 26.3% in Q1. Operating cash flow was $1.01 billion and free cash flow $805.6 million, flattered by about $166 million of taxes deferred into Q4. Technology customers, mostly data centers, made up 59% of revenue, up from 42% a year earlier."
+    },
+    "future": {
+      "label": "Backlog, Sept 30, 2026",
+      "value": "$17.81B",
+      "detail": "Up from $14.06 billion three months earlier and $9.38 billion a year earlier; same-store backlog was $17.39 billion, nearly double. On its call, management raised its 2026 same-store revenue growth outlook to the mid-40% range, the fourth increase this year, and gave a first target of mid-20% same-store growth for 2027, as reported by Earnings Whispers. It aims for about 6 million square feet of modular building capacity by the end of 2027."
+    },
+    "drivers": [
+      "Backlog up 90% in a year to $17.81 billion, driven by data center and chip plant work",
+      "Technology customers rose to 59% of revenue from 42%",
+      "Prefabricated modular construction lets it build faster with scarce skilled labor",
+      "Strong cash generation: $2.05 billion of free cash flow in the first nine months of 2026"
+    ],
+    "risks": [
+      "Heavy dependence on data center spending, which could slow if AI investment cools",
+      "Gross margin slipped for two quarters on a heavier equipment mix and contingencies on early-stage jobs",
+      "Management is tightening credit checks on newer data center customers, a sign of counterparty risk",
+      "Billings ahead of work nearly doubled to $3.87 billion, cash that will be used up as projects are built",
+      "CFO Bill George retires after the 2026 results"
+    ],
+    "watch": [
+      "Whether backlog keeps growing or starts to plateau",
+      "Gross margin versus the 24.8% of Q3 2026",
+      "Share of revenue from technology customers",
+      "Cash flow once deferred taxes are paid in Q4"
+    ],
+    "why": "Every data center and chip plant needs enormous cooling, power and piping systems, and Comfort Systems is one of the largest contractors that can build them. Its backlog nearly doubled in a year to $17.81 billion and profit grew faster than sales, as more work came from technology customers and its own modular factories.",
+    "expect": {
+      "company": [
+        "2026 same-store revenue growth in the mid-40% range, raised for the fourth time (Q3 call, Oct 2026, via Earnings Whispers)",
+        "Mid-20% same-store revenue growth targeted for 2027 (Q3 call, Oct 2026, via Earnings Whispers)",
+        "CEO Brian Lane: well positioned to grow organically through year end and 2027 with high profitability and solid cash flow (Q3 release, Oct 22, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "Data center and chip plant construction keeps expanding, backlog converts to revenue on schedule and margins hold near recent levels.",
+      "base": "Revenue growth slows from 2026's pace toward management's 2027 target as the backlog is worked through, with margins drifting within recent ranges.",
+      "bear": "A pullback in AI spending delays or cancels projects, a data center customer runs into financial trouble, and margins fall on cost overruns."
+    },
+    "updated": "2026-12-26",
+    "radar": {
+      "added": "2026-12-26",
+      "why": "Comfort Systems' backlog jumped to a record $17.81 billion at Sept 30, 2026, from $9.38 billion a year earlier, and Q3 revenue rose about 54% as technology customers grew to 59% of sales. It is a quiet way to see AI infrastructure spending reach the contractors who build data centers."
+    },
+    "sources": [
+      {
+        "name": "Comfort Systems USA, Third quarter 2026 results (Form 8-K, Exhibit 99.1), Oct 22, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001035983/000110465926118156/fix-ex99d1.htm"
+      },
+      {
+        "name": "Earnings Whispers via Finviz, Comfort Systems posts a record $17.8 billion backlog and raises guidance again as margins slip, Oct 24, 2026",
+        "url": "https://finviz.com/news/407457/comfort-systems-posts-a-record-178-billion-backlog-and-raises-guidance-again-as-margins-slip-and-shares-sit-near-30-lower"
+      }
+    ]
   }
 ]

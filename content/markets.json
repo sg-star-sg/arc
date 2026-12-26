@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "assets": [
     {
       "id": "gold",
@@ -13,13 +13,13 @@
         "code": "XAU"
       },
       "context": {
-        "value": "$3,577.59/oz",
-        "label": "Spot gold, Dec 23, 2026 (-0.6%)",
-        "detail": "Gold fell for a fourth straight day to its lowest since Nov 27 as traders kept betting on a Fed rate hike in January (about 85% odds) and jobless claims stayed low at 181,000. It is more than 36% below its late-January record of $5,594.82.",
+        "value": "about $3,648/oz",
+        "label": "Gold, Dec 24, 2026 (about +0.8%)",
+        "detail": "Gold bounced late in the holiday week but is still down roughly 15.5% to 16.5% for 2026, depending on the benchmark, on course for its weakest year since 2013. Fed rate hikes, a 10-year Treasury yield near 5.03% and futures pricing about an 83% chance of another hike in January have made a metal that pays no interest less attractive.",
         "sources": [
           {
-            "name": "Reuters via Khaleej Times, Gold falls as US rate-hike bets persist despite soft inflation data, Dec 23, 2026",
-            "url": "https://www.khaleejtimes.com/gold-falls-as-us-rate-hike-bets-persist-despite-soft-inflation-data"
+            "name": "Kalkine, Is gold heading for its weakest year in over a decade, down about 16% in 2026? Dec 24, 2026",
+            "url": "https://www.kalkine.com/news/general-news/is-gold-heading-for-its-weakest-year-in-over-a-decade-down-about-16-in-2026"
           }
         ]
       }
@@ -159,13 +159,17 @@
       "unit": "Yield, %",
       "what": "The interest rate the US government pays to borrow for ten years. It sets the tone for mortgage rates and for how much investors pay for stocks.",
       "context": {
-        "value": "about 5.02%",
-        "label": "US 10-year Treasury yield, close on Dec 22, 2026",
-        "detail": "The yield closed flat just above 5%: worries that higher oil after attacks on Gulf shipping would keep inflation up outweighed a weak consumer confidence reading, which fell 10.2 points to 92.2.",
+        "value": "about 5.03%",
+        "label": "US 10-year Treasury yield, midday Dec 24, 2026",
+        "detail": "The yield held just above 5%, below its 2026 high of 5.31% in early October. Oil-driven inflation, two Fed rate hikes since September and very low layoffs, with jobless claims at 181,000, keep investors expecting rates to stay high.",
         "sources": [
           {
-            "name": "Babypips, Daily financial and forex market recap, Dec 22, 2026",
-            "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+            "name": "AP via Washington Times, Average US 30-year mortgage rate inching up to 7.21%, Dec 24, 2026",
+            "url": "https://www.washingtontimes.com/news/2026/dec/24/average-us-30-year-mortgage-rate-inching-721-week-remaining-hurdle/"
+          },
+          {
+            "name": "US Department of Labor, Unemployment Insurance Weekly Claims (USDL26-1898-NAT), Dec 23, 2026",
+            "url": "https://www.dol.gov/ui/data.pdf?os=vbkandrefapp"
           }
         ]
       }
@@ -178,13 +182,13 @@
       "unit": "Average rate, % (Freddie Mac, weekly)",
       "what": "What a typical buyer pays on a 30-year fixed loan. It follows the 10-year Treasury yield plus a spread for risk and lender costs.",
       "context": {
-        "value": "7.15%",
-        "label": "Freddie Mac 30-year fixed average (PMMS), week of Dec 17, 2026",
-        "detail": "The average 30-year rate fell to 7.15% from 7.23%, its lowest in over a month, though still well above 6.21% a year earlier. The 15-year rate rose slightly to 6.55%.",
+        "value": "7.21%",
+        "label": "Freddie Mac 30-year fixed average (PMMS), week of Dec 24, 2026",
+        "detail": "The average 30-year rate rose to 7.21% from 7.15% and has been above 7% for 14 straight weeks, against 6.18% a year earlier; the 15-year rate rose to 6.59%. Rates track the 10-year Treasury yield, which was 5.03% on Dec 24, pushed up by oil-driven inflation and Fed hikes; November existing home sales were the slowest in more than 16 years.",
         "sources": [
           {
-            "name": "Freddie Mac via GlobeNewswire, Mortgage rates fall to 7.15%, Dec 17, 2026",
-            "url": "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html"
+            "name": "AP via Washington Times, Average US 30-year mortgage rate inching up to 7.21%, Dec 24, 2026",
+            "url": "https://www.washingtontimes.com/news/2026/dec/24/average-us-30-year-mortgage-rate-inching-721-week-remaining-hurdle/"
           }
         ]
       }
@@ -327,13 +331,13 @@
       "unit": "Index points",
       "what": "225 large Japanese companies. Moves with the yen, exports and chip stocks.",
       "context": {
-        "value": "about 61,440",
-        "label": "Nikkei 225, Dec 21, 2026",
-        "detail": "The Nikkei rose about 1.6%, led by technology and defense shares after Japan published a new national security strategy. SoftBank gained 8.8%.",
+        "value": "60,196.63",
+        "label": "Nikkei 225 close, Dec 23, 2026 (-1.34%)",
+        "detail": "Japanese chip shares fell after a rout in US semiconductor stocks and the US House vote to ban advanced AI chip sales to China; Advantest dropped 5.99%. The index is well below its June record of 72,366.34 but still on course for about a 20% gain in 2026.",
         "sources": [
           {
-            "name": "AP via KSAT, World shares advance after US stocks rallied, Dec 21, 2026",
-            "url": "https://www.ksat.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/"
+            "name": "Reuters via Business Recorder, Markets print edition, Dec 24, 2026",
+            "url": "https://www.brecorder.com/news/40455125"
           }
         ]
       }
@@ -346,13 +350,17 @@
       "unit": "Index points",
       "what": "30 large companies on the Bombay Stock Exchange, a gauge of India's fast-growing economy.",
       "context": {
-        "value": "82,965.33",
-        "label": "BSE Sensex close, Dec 23, 2026 (+0.16%; Nifty 50: 25,526)",
-        "detail": "Indian stocks ended a two-day slide as crude oil eased and bond yields cooled, though foreign investors selling IT shares capped gains in a quiet holiday week. Small caps rose 1.22%.",
+        "value": "82,179.20",
+        "label": "BSE Sensex close, Dec 24, 2026 (-0.95%; Nifty 50: 25,280.40)",
+        "detail": "Indian stocks fell nearly 1% as hopes of a year-end rally faded, led by IT and consumer staples shares. Brokers cited US Treasury yields above 5%, expectations of tighter Fed policy, Brent near $90, a weaker rupee and thin foreign participation over the holidays.",
         "sources": [
           {
-            "name": "Free Press Journal, Sensex rises 134 points and Nifty crosses 25,500, Dec 23, 2026",
-            "url": "https://freepressjournal.in/business/christmas-cheer-returns-to-dalal-street-sensex-rises-134-points-nifty-crosses-25500"
+            "name": "Business Today, Sensex, Nifty tumble nearly 1% as Santa rally hopes fade, Dec 24, 2026",
+            "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-tumble-nearly-1-as-santa-rally-hopes-fade-whats-weighing-on-d-street-575575-2026-12-24"
+          },
+          {
+            "name": "PTI via Deccan Herald, Markets tank on selling in IT, FMCG stocks; Sensex crashes 786 pts, Dec 24, 2026",
+            "url": "https://deccanherald.com/business/markets-tank-on-selling-in-it-fmcg-stocks-sensex-crashes-786-pts-4266343"
           }
         ]
       }

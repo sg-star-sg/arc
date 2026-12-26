@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -499,6 +499,20 @@
     }
   ],
   "insiders": [
+    {
+      "company": "Yatsen Holding",
+      "ticker": "YSG",
+      "who": "Yang Donghao, CFO",
+      "what": "Bought 706,640 shares on each of Dec 18, 21 and 22 at $2.43-$2.46, about $5.2 million in all",
+      "date": "2026-12-22",
+      "detail": "Three equal purchases on three trading days are a steady, deliberate build rather than a one-off. Yatsen is a Chinese beauty company; a CFO buying with this much money is notable, though a low share price means a large share count.",
+      "sources": [
+        {
+          "name": "StockCircle, Insider buying (Form 4 purchases, Dec 18-22, 2026)",
+          "url": "https://stockcircle.com/insider-trades/buying"
+        }
+      ]
+    },
     {
       "company": "Prelude Therapeutics",
       "ticker": "PRLD",
@@ -1296,24 +1310,6 @@
         {
           "name": "Investing.com, Top insider buys and sells disclosed for Monday, Nov 17, 2026",
           "url": "https://za.investing.com/news/stock-market-news/top-insider-buys-and-sells-disclosed-for-monday-93CH-4581087"
-        }
-      ]
-    },
-    {
-      "company": "HubSpot",
-      "ticker": "HUBS",
-      "who": "Brian Halligan, co-founder, who returned as CEO on Nov 12, 2026",
-      "what": "Bought 22,985 shares at an average of $217.44, just under $5 million",
-      "date": "2026-11-13",
-      "detail": "He bought the day after returning as CEO, which he called a refounding. The stock closed at $216.30 on Nov 17, 47% below its 52-week high, after the company guided to slower growth.",
-      "sources": [
-        {
-          "name": "TIKR, HubSpot Is 47% Below Its High. Its Co-Founder Is Back for a Refounding and Bought $5 Million, Nov 18, 2026",
-          "url": "https://www.tikr.com/blog/hubspot-is-47-below-its-high-its-co-founder-is-back-for-a-refounding-and-bought-5-million"
-        },
-        {
-          "name": "Quiver Quantitative, Insider Stock Purchases: November 16, 2026",
-          "url": "https://www.quiverquant.com/news/Insider+Stock+Purchases%3A+November+16%2C+2026"
         }
       ]
     }

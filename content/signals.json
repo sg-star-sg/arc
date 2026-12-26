@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-26-layoffs-57-year-low",
+    "date": "2026-12-26",
+    "kind": "Signal",
+    "m": "economy",
+    "title": "Layoff claims hold near a 57-year low while hiring stays slow",
+    "stat": "184,500",
+    "statLabel": "Four-week average of new US jobless claims, week ending Dec 19, 2026 (Labor Department, released Dec 23)",
+    "body": "New applications for unemployment benefits were 181,000 in the week ending December 19, unchanged from the week before and below the 190,000 economists expected. That matches the week ending November 28 as the lowest level since 180,000 in May 1969, and the four-week average, which smooths out holiday noise, fell 2,500 to 184,500. The number of people still collecting benefits, called continuing claims, fell 19,000 to 1.652 million in the week ending December 12, leaving 1.1% of insured workers on benefits. Before seasonal adjustment, 218,957 people filed, far fewer than the 264,566 in the same week of 2025.",
+    "why": "Very few people are being laid off, but hiring is thin too: employers added an average of 71,000 jobs a month in 2026 through November, then cut 6,000 in November, with unemployment at 4%. Economists call this a low-hire, low-fire market, which is good news if you have a job and harder news if you want a new one, because openings fill slowly. Low layoffs also keep the Fed worried that a tight labor market will hold up inflation, which is one reason rate-hike bets, mortgage rates above 7% and bond yields near 5% have stayed high.",
+    "lessons": [
+      "joblessclaims",
+      "jobsreport",
+      "breakevenjobs"
+    ],
+    "sources": [
+      {
+        "name": "US Department of Labor, Unemployment Insurance Weekly Claims (USDL26-1898-NAT), Dec 23, 2026",
+        "url": "https://www.dol.gov/ui/data.pdf?os=vbkandrefapp"
+      },
+      {
+        "name": "RTTNews, U.S. weekly jobless claims unexpectedly hold at multi-decade low, Dec 23, 2026",
+        "url": "https://www.rttnews.com/3725291/u-s-weekly-jobless-claims-unexpectedly-hold-at-multi-decade-low.aspx?type=alleco"
+      },
+      {
+        "name": "AP via WSB-TV, US applications for jobless benefits fall to 181,000, matching a 2026 low, Dec 17, 2026",
+        "url": "https://www.wsbtv.com/news/business/us-applications/BX3G3FQWHEY5LKTJX7XRLKXJIY/?outputType=amp"
+      }
+    ]
+  },
+  {
     "id": "2026-12-25-us-china-truce-extended",
     "date": "2026-12-25",
     "kind": "Signal",
