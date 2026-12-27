@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -322,6 +322,22 @@
   ],
   "flows": [
     {
+      "title": "Bitcoin ETFs ended a rough week flat after a Christmas Eve rebound",
+      "stat": "+$7.6M",
+      "statLabel": "Net flows into US spot bitcoin ETFs, four trading days Dec 21-24, 2026 (Farside data)",
+      "detail": "The funds lost $293.9 million on Monday and Tuesday, then took in $19.8 million on Wednesday and $281.7 million on Christmas Eve, led by Fidelity's FBTC ($140.8 million) and BlackRock's IBIT ($135.7 million). They had still lost about $1.7 billion in December, after a record $6.2 billion outflow in November.",
+      "sources": [
+        {
+          "name": "Cointelegraph, Bitcoin ETFs draw $282M on Christmas Eve, reverse weekly outflows, Dec 25, 2026",
+          "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
+        },
+        {
+          "name": "FinanceFeeds, Crypto ETFs attract $326.7 million in Christmas Eve inflows as bitcoin leads recovery, Dec 25, 2026",
+          "url": "https://financefeeds.com/crypto-etfs-attract-326-7-million-in-christmas-eve-inflows-as-bitcoin-leads-recovery/"
+        }
+      ]
+    },
+    {
       "title": "Investors went bargain hunting in tech funds as Europe kept drawing money",
       "stat": "+$12.54B",
       "statLabel": "Net flows into global equity funds, week to Dec 16, 2026 (LSEG Lipper)",
@@ -499,6 +515,38 @@
     }
   ],
   "insiders": [
+    {
+      "company": "Bluerock Private Real Estate Fund",
+      "ticker": "BPRE",
+      "who": "Ramin Kamfar, director",
+      "what": "Bought 215,000 shares at $11.51-$11.59 on Dec 21, 22 and 23, about $2.48 million",
+      "date": "2026-12-23",
+      "detail": "He bought on three straight trading days and now holds 4,637,986 shares. The fund owns real estate; repeated buying by its founder is a strong statement of confidence, though real estate funds can trade away from the value of their properties.",
+      "sources": [
+        {
+          "name": "Finviz, Latest insider trading (Form 4 filings, Dec 23, 2026)",
+          "url": "https://finviz.com/insidertrading"
+        },
+        {
+          "name": "InsiderStock, Insider buying and selling on Dec 23: the day's biggest trades, Dec 23, 2026",
+          "url": "https://insiderstock.io/news/2026/12/23/insider-roundup-insider-buying-and-selling-on-dec-23-the-day-s-biggest-trades-785091"
+        }
+      ]
+    },
+    {
+      "company": "Golar LNG",
+      "ticker": "GLNG",
+      "who": "Tor Olav Trøim, director",
+      "what": "Bought about $4.52 million of shares (Form 4 filed Dec 23)",
+      "date": "2026-12-23",
+      "detail": "Reported as his first open-market purchase in 12 months. It follows CEO Karl Fredrik Staubo's purchase of 15,000 shares on Dec 22, so two insiders bought the floating LNG company within days.",
+      "sources": [
+        {
+          "name": "InsiderStock, Insider buying and selling on Dec 23: the day's biggest trades, Dec 23, 2026",
+          "url": "https://insiderstock.io/news/2026/12/23/insider-roundup-insider-buying-and-selling-on-dec-23-the-day-s-biggest-trades-785091"
+        }
+      ]
+    },
     {
       "company": "Yatsen Holding",
       "ticker": "YSG",

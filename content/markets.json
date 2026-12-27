@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "assets": [
     {
       "id": "gold",
@@ -36,21 +36,13 @@
         "code": "XAG"
       },
       "context": {
-        "value": "$42.10/oz",
-        "label": "Silver, Dec 21, 2026 (-1.7%)",
-        "detail": "Silver fell more than gold for a second straight session as the 10-year Treasury yield climbed back above 5% and traders priced in more Fed hikes, which raise the cost of holding metals that pay no interest.",
+        "value": "$42.50/oz",
+        "label": "Spot silver, afternoon Dec 24, 2026 (+1.23%)",
+        "detail": "Silver rose alongside gold as the dollar eased and stocks rallied in thin Christmas Eve trading, even though November core PCE inflation hit 3.4%, its highest in three years, and markets priced about an 85% chance of another Fed hike in January.",
         "sources": [
           {
-            "name": "MetalCharts, Metals market report, December 21, 2026",
-            "url": "https://metalcharts.org/market-report/2026-12-21"
-          },
-          {
-            "name": "Babypips, Financial and forex market recap, Dec 21, 2026",
-            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
-          },
-          {
-            "name": "Newsquawk, US Market Wrap: stocks and yields climb in quiet holiday trade as attention turns to PCE, Dec 21, 2026",
-            "url": "https://www.newsquawk.com/headlines/us-market-wrap---stocks-and-yields-climb-in-quiet-holiday-trade-as-attention-turns-to-pce"
+            "name": "Kitco, Gold and silver gain, US dollar eases, equities rally in Christmas Eve trading, Dec 24, 2026",
+            "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"
           }
         ]
       }
@@ -285,17 +277,17 @@
       "unit": "Index points",
       "what": "Heavy in technology and AI companies, so it moves more than the S&P 500.",
       "context": {
-        "value": "24,745.98",
-        "label": "Nasdaq Composite close, Dec 22, 2026 (-1.08%)",
-        "detail": "The Nasdaq fell 1.08% as the semiconductor ETF SMH dropped 4.74% on the export bill and the Nvidia credit downgrade.",
+        "value": "25,187.15",
+        "label": "Nasdaq Composite close, Dec 24, 2026 half-day session (+0.63%)",
+        "detail": "The Nasdaq rose 158.19 points as stocks rallied on the extended US-China trade truce, recovering from the Dec 22 chip sell-off; the S&P 500 gained 1.8% for the holiday-shortened week. Markets reopen Monday, Dec 28.",
         "sources": [
           {
-            "name": "StockTitan, Stock Market Today, December 22, 2026",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+            "name": "Kitco, Gold and silver gain, US dollar eases, equities rally in Christmas Eve trading, Dec 24, 2026",
+            "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"
           },
           {
-            "name": "Babypips, Daily financial and forex market recap, Dec 22, 2026",
-            "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+            "name": "AP via ClickOnDetroit, Shares fall in Japan and China after US stocks finish a second straight winning week, Dec 25, 2026",
+            "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
           }
         ]
       }
@@ -308,17 +300,17 @@
       "unit": "Index points",
       "what": "Europe's best-known index of 40 large German companies, many of them exporters and industrial firms.",
       "context": {
-        "value": "650.54",
-        "label": "Stoxx Europe 600 close, Dec 22, 2026 (+0.5%); DAX 25,939.93 (+0.6%)",
-        "detail": "European shares rose for a second day even as US chip stocks slumped on new export limits; the DAX gained 0.6%. Europe has drawn money for months: funds investing in European stocks had 23 straight weeks of inflows through December 9.",
+        "value": "658.29",
+        "label": "Stoxx Europe 600 close, Dec 24, 2026 (+0.19%)",
+        "detail": "European stocks edged higher in a shortened Christmas Eve session after the US and China extended their trade truce through July 2027.",
         "sources": [
           {
-            "name": "Anadolu Agency, US stocks close lower as chipmakers tumble over export restrictions, Dec 23, 2026",
-            "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-as-chipmakers-tumble-over-export-restrictions/4167915"
+            "name": "Kitco, Gold and silver gain, US dollar eases, equities rally in Christmas Eve trading, Dec 24, 2026",
+            "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"
           },
           {
-            "name": "Reuters via Euronext, Global equity funds see renewed outflows on AI concerns and Fed rate hike bets, Dec 11, 2026",
-            "url": "https://live.euronext.com/en/financial-news/global-equity-funds-see-renewed-outflows-ai-concerns-fed-rate-hike-bets"
+            "name": "AP via ClickOnDetroit, Shares fall in Japan and China after US stocks finish a second straight winning week, Dec 25, 2026",
+            "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
           }
         ]
       }
@@ -331,13 +323,13 @@
       "unit": "Index points",
       "what": "225 large Japanese companies. Moves with the yen, exports and chip stocks.",
       "context": {
-        "value": "60,196.63",
-        "label": "Nikkei 225 close, Dec 23, 2026 (-1.34%)",
-        "detail": "Japanese chip shares fell after a rout in US semiconductor stocks and the US House vote to ban advanced AI chip sales to China; Advantest dropped 5.99%. The index is well below its June record of 72,366.34 but still on course for about a 20% gain in 2026.",
+        "value": "60,245.04",
+        "label": "Nikkei 225 close, Dec 25, 2026 (-0.6%)",
+        "detail": "Japanese shares slipped as Asian chip stocks weighed on markets after Washington moved to tighten curbs on Chinese access to advanced chip technology, with the yen weak near 161.8 per dollar.",
         "sources": [
           {
-            "name": "Reuters via Business Recorder, Markets print edition, Dec 24, 2026",
-            "url": "https://www.brecorder.com/news/40455125"
+            "name": "AP via ClickOnDetroit, Shares fall in Japan and China after US stocks finish a second straight winning week, Dec 25, 2026",
+            "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
           }
         ]
       }
@@ -373,13 +365,17 @@
       "unit": "Index points",
       "what": "Korea's main index, dominated by chipmakers such as Samsung and SK Hynix, so it swings with the AI chip cycle.",
       "context": {
-        "value": "5,290.34",
-        "label": "KOSPI, Dec 21, 2026",
-        "detail": "The Kospi rose 2.7% as Asian markets followed the best three-day run for US stocks since April 2025.",
+        "value": "5,246",
+        "label": "KOSPI close, Dec 24, 2026 (+0.44%)",
+        "detail": "Korean stocks edged up before the Christmas break. SK hynix said on Dec 26 that it had begun mass production of its next-generation HBM4E memory for AI chips, a key driver of Korean exports and earnings.",
         "sources": [
           {
-            "name": "AP via KSAT, World shares advance after US stocks rallied, Dec 21, 2026",
-            "url": "https://www.ksat.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/"
+            "name": "Rio Times, Global economy briefing, Dec 26, 2026 (market close Dec 24)",
+            "url": "https://www.riotimesonline.com/global-economy-briefing-december-26-2026"
+          },
+          {
+            "name": "StockTitan, Stock market news for Dec 26, 2026",
+            "url": "https://www.stocktitan.net/news/2026-12-26/"
           }
         ]
       }
@@ -396,13 +392,13 @@
         "code": "bitcoin"
       },
       "context": {
-        "value": "about $49,090",
-        "label": "Bitcoin, 10 a.m. ET Dec 24, 2026 (Coinbase)",
-        "detail": "Bitcoin rose about 4% from the previous afternoon, recovering toward $50,000 as stocks rallied on the US-China truce extension, but it remains near two-year lows after the NSA encryption warning and heavy ETF outflows.",
+        "value": "$49,714",
+        "label": "Bitcoin, 06:59 UTC Dec 25, 2026 (CoinMarketCap, +4.5% in 24 hours)",
+        "detail": "Bitcoin climbed back toward $50,000 as US spot bitcoin ETFs drew $281.7 million on Christmas Eve, their best day in more than two weeks. It was still down about 16.5% for December, and the funds had lost about $1.7 billion month to date.",
         "sources": [
           {
-            "name": "StockTitan, Stock Market Today, December 24, 2026: US stocks close higher on Christmas Eve",
-            "url": "https://stocktitan.net/articles/stock-market-today-live-december-24-2026"
+            "name": "Cointelegraph, Bitcoin ETFs draw $282M on Christmas Eve, reverse weekly outflows, Dec 25, 2026",
+            "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
           }
         ]
       }

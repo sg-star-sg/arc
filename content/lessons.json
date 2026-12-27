@@ -2796,5 +2796,38 @@
         "url": "https://www.wsbtv.com/news/business/us-applications/BX3G3FQWHEY5LKTJX7XRLKXJIY/?outputType=amp"
       }
     ]
+  },
+  {
+    "id": "operatingleverage",
+    "m": "business",
+    "mod": "Money",
+    "title": "Operating leverage: why profits swing much harder than sales",
+    "added": "2026-12-27",
+    "layers": [
+      "Operating leverage is the way fixed costs magnify changes in revenue into much bigger changes in profit. Every business has two kinds of costs. Variable costs rise and fall with each unit sold: materials, shipping, sales commissions, card fees. Fixed costs stay the same whether you sell a little or a lot over the next year: rent, equipment, salaried staff, software, interest, depreciation on a factory. A company with heavy fixed costs and light variable costs has high operating leverage. A chip plant, an airline, a hotel or a software firm sits at that end; a staffing agency or a reseller, which pays for most of what it sells only when it sells it, sits at the other. China's industrial data for 2026 shows the effect at the scale of a whole economy: companies spent 85.08 yuan on costs for every 100 yuan of revenue, 0.36 yuan less than a year before, and that small saving was enough to lift the profit margin 0.41 points to 5.68%, even as profit growth fell from 20.1% in October to just 4.9% in November.",
+      "Work through a simple illustration. A workshop sells 100 units at $10, so revenue is $1,000. Variable costs are $4 a unit ($400) and fixed costs are $500, leaving $100 of operating profit. Now sales rise 10% to 110 units: revenue becomes $1,100, variable costs $440, fixed costs still $500, and profit $160. A 10% rise in sales produced a 60% rise in profit. Run it the other way: a 10% fall to 90 units leaves revenue of $900, variable costs of $360, fixed costs of $500 and profit of $40, a 60% drop. Analysts express this as the degree of operating leverage: the percentage change in operating profit divided by the percentage change in sales, here 6. A quick way to estimate it is contribution margin divided by operating profit. The contribution margin is revenue minus variable costs ($600 in the example), the money left over each period to cover fixed costs and then become profit. The closer a business runs to its break-even point (where contribution exactly covers fixed costs), the larger the multiplier, which is why companies that barely earn a profit can see earnings double, or vanish, on a modest change in sales. The same logic explains why thin-margin industries feel small cost changes so strongly: on a 5.68% margin, cutting costs by 0.36% of revenue lifts profit by more than 6%.",
+      "Operating leverage is why profits are the most volatile line in any economy. It explains the pattern in cyclical industries: in a boom, factories run near capacity, every extra order drops mostly to profit, and earnings explode, as China's electronics makers saw when their profits rose 103.1% in eleven months of 2026; in a slump, revenue falls a little and profits collapse, which is what happened to Chinese carmakers (profits down 28.5%) and furniture makers (down 41.7%) as demand at home weakened. It explains why companies cut costs so fast when sales slow: turning fixed costs into variable ones through outsourcing, leasing instead of owning, or contractors instead of staff lowers the multiplier and makes the downside survivable, at the price of a smaller upside. It also explains a large part of how stocks are valued. Investors pay up for scalable businesses, such as software or platforms, where the next customer costs almost nothing to serve and margins can widen for years, and they mark down businesses whose earnings can disappear in a downturn. Finally, it is why aggregate numbers can mislead: when one high-leverage sector is booming, it can lift a whole country's profit total even while most industries are shrinking, as electronics alone supplied 10.0 of China's 14.8 points of profit growth.",
+      "Before judging a company's profit growth, ask how much of it came from more sales and how much from spreading fixed costs over those sales, because the second kind reverses just as quickly. A company with high operating leverage is a bet on volume: wonderful when demand rises, painful when it falls, and dangerous if it also carries a lot of debt, since interest is one more fixed cost. When you read results, compare the growth rates of revenue and operating profit; a profit line growing several times faster than sales means the multiplier is at work, and you should ask what happens if sales simply stop growing. The same thinking applies to your own business: every fixed commitment you add, such as a lease, a full-time hire or equipment, raises your break-even point and makes each good month better and each bad month worse.",
+      [
+        "What share of this company's costs are fixed, and how close is it running to its break-even point?",
+        "Is operating profit growing much faster than revenue, and what would profit look like if sales were flat next year?",
+        "Could the company turn fixed costs into variable ones quickly if demand fell?",
+        "Is one booming segment hiding weakness elsewhere in the total?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Xinhua, New growth drivers lift China's industrial profits 14.8 pct in first 11 months, Dec 27, 2026",
+        "url": "https://english.news.cn/20261227/2f43929b76a84e3583f09df94fb11d4f/c.html"
+      },
+      {
+        "name": "Reuters via Free Malaysia Today, China's industrial profit growth slows to 3-month low in November, Dec 27, 2026",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
+      },
+      {
+        "name": "CGTN, China's industrial profits rise 14.8% year on year, Dec 27, 2026",
+        "url": "https://news.cgtn.com/news/2026-12-27/China-s-industrial-profits-rise-14-8-year-on-year--1Td5PoZE0ec/p.html"
+      }
+    ]
   }
 ]

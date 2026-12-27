@@ -4292,5 +4292,84 @@
         "url": "https://finviz.com/news/407457/comfort-systems-posts-a-record-178-billion-backlog-and-raises-guidance-again-as-margins-slip-and-shares-sit-near-30-lower"
       }
     ]
+  },
+  {
+    "ticker": "KOG",
+    "yahoo": "KOG.OL",
+    "name": "Kongsberg Gruppen",
+    "country": "Norway",
+    "sector": "Industrials",
+    "theme": "Europe's air-defense and missile maker for a rearming NATO",
+    "what": "Kongsberg is a Norwegian technology group that makes the NASAMS air-defense system, the NSM and JSM anti-ship and strike missiles, remote weapon stations and underwater systems.",
+    "past": {
+      "label": "Order backlog, Sept 30, 2025",
+      "value": "NOK 142.3B",
+      "detail": "In Q3 2025 Kongsberg reported revenue of NOK 13.3 billion, up 12%, an operating profit (EBIT) of NOK 2.02 billion at a 15.2% margin and orders of NOK 16.9 billion. Its defense unit's backlog was a then-record NOK 110.7 billion. Those figures were reported under the group structure of the time."
+    },
+    "current": {
+      "label": "Revenue, Q3 2026 (July-Sept 2026, reported Oct 29, 2026)",
+      "value": "NOK 11.3B",
+      "growth": 50,
+      "detail": "Kongsberg said revenue rose 50% to NOK 11.3 billion and EBIT 66% to NOK 1.9 billion, a margin of roughly 17%. New orders were NOK 23.3 billion against NOK 9.5 billion a year earlier, a book-to-bill ratio of 2.06, and orders for the first nine months reached NOK 67 billion. The company's year-earlier comparisons differ from the figures it reported in 2025, so the reported growth rates are on its restated basis."
+    },
+    "future": {
+      "label": "Order backlog, Sept 30, 2026 (record)",
+      "value": "NOK 174.2B",
+      "detail": "The backlog rose NOK 16.7 billion in the quarter. Large orders included a NOK 10 billion NASAMS contract from Belgium, its 18th NASAMS customer, more JSM missiles for US Air Force F-35s, a US Marine Corps NSM framework worth up to $404 million, and Denmark as the seventh JSM nation. It opened the Horten Horizon site in Norway, adding 45,000 square metres of offices, labs and production, and announced a factory in Poland."
+    },
+    "drivers": [
+      "European and NATO rearmament, with air defense a top priority",
+      "Record backlog of NOK 174.2 billion, with orders more than double revenue in Q3",
+      "Missiles bought by the US as well as Europe (JSM, NSM)",
+      "New capacity in Norway and Poland to deliver faster"
+    ],
+    "risks": [
+      "Results depend on government budgets and political decisions that can change",
+      "Delivering on time at higher volumes; the CEO says execution is now the focus",
+      "Reported comparisons are on a restated basis that differs from earlier reports, which makes trends harder to read",
+      "A ceasefire or lower urgency in Europe could slow new orders"
+    ],
+    "watch": [
+      "Whether revenue growth keeps pace with the backlog",
+      "EBIT margin versus about 17% in Q3 2026",
+      "New NASAMS and missile customers",
+      "Progress on the Poland factory"
+    ],
+    "why": "Europe is rebuilding its air defenses and missile stocks, and Kongsberg makes some of the systems most in demand. It took in more than twice as many orders as it delivered in Q3 2026, lifting its backlog to a record NOK 174.2 billion, and profit grew faster than revenue.",
+    "expect": {
+      "company": [
+        "CEO Eirik Lie: focus is on executing the strong order backlog, which gives a solid foundation for continued growth (Q3 release, Oct 29, 2026)",
+        "Expanding capacity, including in Poland, to meet growing demand (Q3 release, Oct 29, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "European and US governments keep ordering air defense and missiles, Kongsberg ramps production on schedule, and margins widen as volume rises.",
+      "base": "The backlog converts steadily to revenue over several years, with growth slowing from 2026's pace as large contracts are delivered.",
+      "bear": "Defense budgets are squeezed or urgency fades, deliveries slip, and new capacity runs below plan."
+    },
+    "updated": "2026-12-27",
+    "radar": {
+      "added": "2026-12-27",
+      "why": "Kongsberg's order backlog hit a record NOK 174.2 billion at the end of September 2026 after Q3 orders of NOK 23.3 billion, more than double its NOK 11.3 billion of revenue, led by NASAMS air defense and NSM and JSM missiles. It is one of the clearest ways to see Europe's rearmament turning into contracts."
+    },
+    "sources": [
+      {
+        "name": "Kongsberg Gruppen, Q3 2026: KONGSBERG delivers a strong third quarter with a record-high order backlog (via Inderes), Oct 29, 2026",
+        "url": "https://www.inderes.dk/releases/q3-2026-kongsberg-delivers-a-strong-third-quarter-with-a-record-high-order-backlog"
+      },
+      {
+        "name": "Naval Technology, Kongsberg Q3 result and orders, Oct 29, 2026",
+        "url": "https://www.naval-technology.com/news/kongsberg-q3-result-order/"
+      },
+      {
+        "name": "Defence Industry Europe, Kongsberg CEO puts deliveries first as NASAMS and missile demand lift quarterly orders and backlog to record levels, Oct 30, 2026",
+        "url": "https://defence-industry.eu/kongsberg-ceo-puts-deliveries-first-as-nasams-and-missile-demand-lift-quarterly-orders-and-backlog-to-record-levels/"
+      },
+      {
+        "name": "Kongsberg, Financial Results Q3 2025: Strong growth driven by defence and robust order intake",
+        "url": "https://www.kongsberg.com/news/news-archive/2025/q3-2025/"
+      }
+    ]
   }
 ]

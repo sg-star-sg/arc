@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-27-china-profits-ride-ai-chips",
+    "date": "2026-12-27",
+    "kind": "Signal",
+    "m": "world",
+    "title": "China's factory profits slow sharply, and AI electronics carry the year",
+    "stat": "+4.9%",
+    "statLabel": "Growth in profits at China's large industrial firms, November 2026 vs a year earlier (National Bureau of Statistics, released Dec 27)",
+    "body": "Profits at China's large industrial companies rose 4.9% in November from a year earlier, a three-month low and far slower than October's 20.1%. For January to November they reached 7.45 trillion yuan (about $1.12 trillion), up 14.8%, but the gains were lopsided: profits at computer, communication and electronics makers rose 103.1% and alone added 10.0 percentage points of the 14.8, while carmakers' profits fell 28.5% and furniture makers' 41.7% on weak demand at home. Companies earned 5.68 yuan of profit on every 100 yuan of revenue, 0.41 points more than a year earlier, as costs fell to 85.08 yuan per 100 yuan of sales. A statistics bureau official said rapid advances in AI continued to unlock demand for computing chips.",
+    "why": "When one sector supplies two-thirds of a country's profit growth, the headline number tells you more about that sector than about the economy: China's earnings boom is really an AI hardware boom, much of it sold abroad, while industries tied to Chinese households are shrinking. Small changes in revenue can swing profits hard because factories carry large fixed costs, which is why a slowdown in orders shows up first and biggest in profits. If you own emerging-market or Asian funds, or a business that buys from or sells into China, it is worth knowing which part of the economy your money actually depends on.",
+    "lessons": [
+      "operatingleverage",
+      "cyclicals",
+      "uschina"
+    ],
+    "sources": [
+      {
+        "name": "Reuters via Free Malaysia Today, China's industrial profit growth slows to 3-month low in November, Dec 27, 2026",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
+      },
+      {
+        "name": "Xinhua, New growth drivers lift China's industrial profits 14.8 pct in first 11 months, Dec 27, 2026",
+        "url": "https://english.news.cn/20261227/2f43929b76a84e3583f09df94fb11d4f/c.html"
+      },
+      {
+        "name": "CGTN, China's industrial profits rise 14.8% year on year, Dec 27, 2026",
+        "url": "https://news.cgtn.com/news/2026-12-27/China-s-industrial-profits-rise-14-8-year-on-year--1Td5PoZE0ec/p.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-layoffs-57-year-low",
     "date": "2026-12-26",
     "kind": "Signal",
