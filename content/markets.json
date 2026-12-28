@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "assets": [
     {
       "id": "gold",
@@ -13,13 +13,17 @@
         "code": "XAU"
       },
       "context": {
-        "value": "about $3,648/oz",
-        "label": "Gold, Dec 24, 2026 (about +0.8%)",
-        "detail": "Gold bounced late in the holiday week but is still down roughly 15.5% to 16.5% for 2026, depending on the benchmark, on course for its weakest year since 2013. Fed rate hikes, a 10-year Treasury yield near 5.03% and futures pricing about an 83% chance of another hike in January have made a metal that pays no interest less attractive.",
+        "value": "about $3,615/oz",
+        "label": "Gold, early Dec 28, 2026 (-0.9%)",
+        "detail": "Gold slipped at the start of the final week of 2026 and is near $3,600, more than a third below its January record above $5,500 and on course for its worst year since 2013. Fed hikes to 4.00%-4.25% and a 10-year yield around 5% have raised the cost of holding a metal that pays no interest.",
         "sources": [
           {
-            "name": "Kalkine, Is gold heading for its weakest year in over a decade, down about 16% in 2026? Dec 24, 2026",
-            "url": "https://www.kalkine.com/news/general-news/is-gold-heading-for-its-weakest-year-in-over-a-decade-down-about-16-in-2026"
+            "name": "Morgan Downey's Commodity News, Monday, December 28, 2026",
+            "url": "https://commoditynews.morgandowney.com/news"
+          },
+          {
+            "name": "Mitrade (BeInCrypto), Why Wall Street's gold prediction went wrong in 2026, Dec 28, 2026",
+            "url": "https://www.mitrade.com/au/insights/commodity-analysis/precious-metal/beincrypto-XAUUSD-202612280954"
           }
         ]
       }
@@ -36,13 +40,17 @@
         "code": "XAG"
       },
       "context": {
-        "value": "$42.50/oz",
-        "label": "Spot silver, afternoon Dec 24, 2026 (+1.23%)",
-        "detail": "Silver rose alongside gold as the dollar eased and stocks rallied in thin Christmas Eve trading, even though November core PCE inflation hit 3.4%, its highest in three years, and markets priced about an 85% chance of another Fed hike in January.",
+        "value": "about $41.98/oz",
+        "label": "Silver, early Dec 28, 2026 (-1.8%)",
+        "detail": "Silver fell further than gold as the holiday bounce faded. It traded about $42 in late December after highs of $121 in January, as rising rates weighed on precious metals.",
         "sources": [
           {
-            "name": "Kitco, Gold and silver gain, US dollar eases, equities rally in Christmas Eve trading, Dec 24, 2026",
-            "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"
+            "name": "Morgan Downey's Commodity News, Monday, December 28, 2026",
+            "url": "https://commoditynews.morgandowney.com/news"
+          },
+          {
+            "name": "Mutual Fund Investor Guide, Market perspective for December 27, 2026",
+            "url": "https://www.mutualfundinvestorguide.com/market-perspective-for-december-27-2026/"
           }
         ]
       }
@@ -59,13 +67,17 @@
         "code": "XPT"
       },
       "context": {
-        "value": "$1,323.89/oz",
-        "label": "Platinum, Dec 21, 2026 (-0.6%)",
-        "detail": "Platinum eased with the rest of the precious metals as yields rose, though it fell less than gold or silver; palladium slipped 0.8% to $918.74.",
+        "value": "$1,355.31/oz",
+        "label": "Platinum, Dec 23, 2026 (+2.5%)",
+        "detail": "Platinum jumped 2.5% on December 23, the biggest move among the precious metals that day, while palladium rose 1.98% to $926.65. Earlier in December it traded near $1,300, close to its lowest since June 2025, after the Fed's hike and a larger 2026 supply surplus forecast of 468,000 ounces from the World Platinum Investment Council.",
         "sources": [
           {
-            "name": "MetalCharts, Metals market report, December 21, 2026",
-            "url": "https://metalcharts.org/market-report/2026-12-21"
+            "name": "MetalCharts, Metals market report, December 23, 2026",
+            "url": "https://metalcharts.org/market-report/2026-12-23"
+          },
+          {
+            "name": "Trading Economics, Platinum pressured near 16-month lows, Dec 10, 2026",
+            "url": "https://tradingeconomics.com/commodity/platinum/news/608476"
           }
         ]
       }
@@ -78,21 +90,13 @@
       "unit": "US$ per pound (futures)",
       "what": "The metal of wiring, grids, motors and data centers. Its price is read as a gauge of global industrial demand, especially China's.",
       "context": {
-        "value": "$12,125/t",
-        "label": "London (LME) three-month copper, early Dec 21, 2026 (+1.4%); US futures $5.43/lb that day",
-        "detail": "Copper climbed back above $12,000 after Chile ordered Anglo American's Los Bronces mine, which produced 164,600 tonnes last year, to halt for 10 days over wastewater spills into a river that supplies Santiago. The halt costs about 5,000 tonnes, and it could be extended because the discharges were not fully contained.",
+        "value": "about $12,084/t",
+        "label": "London (LME) copper, early Dec 28, 2026 (-0.6%)",
+        "detail": "Copper eased 0.6% in thin holiday trade at the start of the week but still holds above $12,000 a tonne.",
         "sources": [
           {
-            "name": "Reuters via Business Recorder, Copper climbs above $12,000 as Chile orders halt at Los Bronces mine, Dec 21, 2026",
-            "url": "https://www.brecorder.com/news/40454604"
-          },
-          {
-            "name": "SMM, Chile's Los Bronces copper mine ordered to suspend operations for 10 days, Dec 21, 2026",
-            "url": "https://news.metal.com/newscontent/MJ3FADVDKWJT5HNB2YTMSNLFYOJQCKFXE5MI5KQ-chiles-los-bronces-copper-mine-ordered-to-suspend-operations-for-10-days-estimated-copper-output-loss-of-5000-tonnes"
-          },
-          {
-            "name": "MetalCharts, Metals market report, December 21, 2026",
-            "url": "https://metalcharts.org/market-report/2026-12-21"
+            "name": "Morgan Downey's Commodity News, Monday, December 28, 2026",
+            "url": "https://commoditynews.morgandowney.com/news"
           }
         ]
       }
@@ -105,17 +109,17 @@
       "unit": "US$ per barrel (futures)",
       "what": "The global oil benchmark. Moves with supply decisions by OPEC+, conflict in the Gulf, and demand from China and the US.",
       "context": {
-        "value": "about $90.80/bbl",
-        "label": "Brent crude (February contract), midday Dec 23, 2026 (-3.3%)",
-        "detail": "Brent gave back the previous day's jump after President Trump said there were no immediate plans for further military action in Iran, easing fears of supply disruption in the Gulf.",
+        "value": "about $91.12/bbl",
+        "label": "Brent crude (February contract), early Dec 28, 2026 (+0.4%)",
+        "detail": "Brent edged up at the start of the final week of 2026, holding around $91, as markets weighed Middle East energy supply risks and trade policy. US WTI was about $81.20.",
         "sources": [
           {
-            "name": "StockTitan, Stock Market Today, December 23, 2026: US and China agree to extend trade truce",
-            "url": "https://stocktitan.net/articles/stock-market-today-live-december-23-2026"
+            "name": "Morgan Downey's Commodity News, Monday, December 28, 2026",
+            "url": "https://commoditynews.morgandowney.com/news"
           },
           {
-            "name": "Free Press Journal, Sensex rises 134 points and Nifty crosses 25,500, Dec 23, 2026",
-            "url": "https://freepressjournal.in/business/christmas-cheer-returns-to-dalal-street-sensex-rises-134-points-nifty-crosses-25500"
+            "name": "Trading Economics, Week ahead - Dec 28th, Dec 24, 2026",
+            "url": "https://tradingeconomics.com/articles/12242026175241.htm"
           }
         ]
       }
@@ -128,17 +132,17 @@
       "unit": "US$ per million BTU (Henry Hub futures)",
       "what": "Heats homes and runs power plants. US prices depend on weather, storage levels and how much is exported as LNG.",
       "context": {
-        "value": "$3.543/MMBtu",
-        "label": "US natural gas futures (January contract), settled Dec 23, 2026",
-        "detail": "Gas rose 2.3% on December 22 on colder forecasts, then slipped 1.0%. Storage fell by 101 billion cubic feet in the week to December 18, close to estimates, leaving 3,655 billion cubic feet in storage, 6.6% above the five-year average, which cushions winter prices.",
+        "value": "about $3.19/MMBtu",
+        "label": "US natural gas futures (Henry Hub), early Dec 28, 2026 (-7.4%)",
+        "detail": "US gas fell about 7% to its lowest since November 17 as the market looked past the holiday cold. Storage was 6.6% above its five-year average in mid-December, which cushions winter prices.",
         "sources": [
+          {
+            "name": "Morgan Downey's Commodity News, Monday, December 28, 2026",
+            "url": "https://commoditynews.morgandowney.com/news"
+          },
           {
             "name": "Sprague, January NYMEX natural gas futures closed at $3.543 on Wednesday, December 23rd, Dec 24, 2026",
             "url": "https://www.spragueenergy.com/january-nymex-natural-gas-futures-contract-closed-at-3-543-on-wednesday-december-23rd/"
-          },
-          {
-            "name": "Sprague, January NYMEX natural gas futures closed at $3.579 on Tuesday, December 22nd, Dec 23, 2026",
-            "url": "https://www.spragueenergy.com/january-nymex-natural-gas-futures-contract-closed-at-3-579-on-tuesday-december-22nd/"
           }
         ]
       }

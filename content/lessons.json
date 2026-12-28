@@ -2829,5 +2829,42 @@
         "url": "https://news.cgtn.com/news/2026-12-27/China-s-industrial-profits-rise-14-8-year-on-year--1Td5PoZE0ec/p.html"
       }
     ]
+  },
+  {
+    "id": "forecasts",
+    "m": "wealth",
+    "mod": "Portfolio",
+    "title": "Market forecasts: how to read a Wall Street prediction without being misled by it",
+    "added": "2026-12-28",
+    "layers": [
+      "A market forecast is a number a bank, fund or economist publishes for where a price, rate or index will be at a future date: gold at year-end, the S&P 500 in twelve months, the Fed's rate in 2027. Some are point forecasts, a single number. Some are price targets on one stock. Some are conditional, saying what happens if something else happens. The most useful ones come with a range and the assumptions behind them. Gold in 2026 is a clean case study. Going into the year, Goldman Sachs forecast $5,400 an ounce for year-end and JPMorgan $6,300. Gold did reach a record above $5,500 in January, then fell to around $3,600 by late December, about a third below even the lower forecast, its worst year since 2013. The forecasters were not careless; they were confident in a story (central-bank buying, a weaker dollar, falling rates) and the one assumption that broke, the path of interest rates, mattered most.",
+      "Most forecasts are built the same way: take today's price, assume a handful of drivers (for gold: interest rates, the dollar, central-bank and fund buying), and project how those drivers move. That makes every forecast a chain of assumptions, and the final number inherits the weakness of the weakest link. In 2026 the Fed raised rates in September and December to 4.00%-4.25%, and the 10-year Treasury yield rose to about 5%. Because gold pays no interest, higher safe yields raise the cost of holding it, and that single change overwhelmed the parts of the story that did come true: central banks still bought a net 321 tonnes in the third quarter, and hedge funds bought $6.4 billion of gold in the first half of December while the price rose only 1.7%. Watch, too, how forecasts move. UBS cut its year-end target to $4,250 from $4,500 in early December, with gold already far below both. Revisions tend to follow the price rather than lead it, because forecasters update their inputs after the market has moved. The 2027 numbers published since then (UBS, Bank of America and Deutsche Bank at $5,000, Standard Chartered at $5,100, Goldman trimmed to $4,650, and a Financial Times survey median of $4,500) all sit well above the current price, which tells you as much about where forecasters anchor as about where gold will go.",
+      "Forecasts matter because they move money and shape headlines, but they are produced inside incentives. A bank strategist who is wrong with everyone else keeps their job; one who is wrong alone may not. That pushes published forecasts to cluster together and to extrapolate the recent trend, so the crowd tends to be most bullish near tops and most bearish near bottoms. Forecasts also sell research and trading, so a bold, quotable number is more valuable to the publisher than a wide, honest range. And single-number forecasts hide uncertainty: '$5,400' sounds precise, but the real message was 'higher, if rates fall and the dollar weakens.' The better practice is scenario thinking. The World Gold Council's outlook does this: it described a further fall of about 10% as possible and a fall of more than 15% as unlikely without a major shock, which tells you what would have to happen for each outcome. The Fed does something similar with its dot plot, whose median of 4.6% for the end of 2027 is a projection that changes every quarter as data arrive, not a commitment.",
+      "Use forecasts as a map of what other people believe, never as a plan. When you read one, ask five questions: What are the two or three assumptions that drive the number? What is the range, and how bad is the bad case? What would make the forecaster change their mind? What is their record on this asset over several years, not just the last call? And what do they gain if you act on it? Then build your own decisions so they do not depend on any forecast being right: hold a mix of assets, size anything volatile (gold, a single stock, crypto) so that a one-third fall would hurt but not derail your plan, and rebalance on a schedule rather than on predictions. The forecasts that are most useful are the ones that tell you what to watch, such as real interest rates for gold, rather than where the price will land.",
+      [
+        "What assumptions does this forecast depend on, and which one is most likely to be wrong?",
+        "Is there a range or bad case, and could my plan survive it?",
+        "Has this forecaster been revised to follow the price, and what is their record over several years?",
+        "What would I do differently if the forecast were completely wrong, and should I build that in now?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Mitrade (BeInCrypto), Why Wall Street's gold prediction went wrong in 2026, Dec 28, 2026",
+        "url": "https://www.mitrade.com/au/insights/commodity-analysis/precious-metal/beincrypto-XAUUSD-202612280954"
+      },
+      {
+        "name": "Kalkine, Is gold heading for its weakest year in over a decade, down about 16% in 2026? Dec 24, 2026",
+        "url": "https://www.kalkine.com/news/general-news/is-gold-heading-for-its-weakest-year-in-over-a-decade-down-about-16-in-2026"
+      },
+      {
+        "name": "BeInCrypto via Yahoo Finance, Gold crashes toward its worst year since 2013, Dec 10, 2026",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-crashes-toward-worst-since-170000155.html"
+      },
+      {
+        "name": "Reuters via Khaleej Times, Gold slips to near three-week low as rate-hike bets lift yields, Dec 21, 2026",
+        "url": "https://www.khaleejtimes.com/business/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields"
+      }
+    ]
   }
 ]

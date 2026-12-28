@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026-12-28-gold-worst-year-since-2013",
+    "date": "2026-12-28",
+    "kind": "Signal",
+    "m": "wealth",
+    "title": "Gold heads for its worst year since 2013 as rate hikes bite",
+    "stat": "-16.9%",
+    "statLabel": "Gold's change in 2026 on the London PM benchmark, as of Dec 18, 2026 (Kalkine)",
+    "body": "Gold traded near $3,600 an ounce going into the last week of 2026, more than a third below its January record above $5,500, and is on course for its biggest annual fall since 2013, when it dropped roughly 28%. On the London PM benchmark it was down 16.9% for the year as of December 18, and the GLD gold fund has lost 33% since January 29. The Fed raised rates in September and December to 4.00%-4.25%, the 10-year Treasury yield sits around 5%, and futures put about an 85% chance on another hike in January; because gold pays no interest, every rise in safe yields makes it more expensive to hold. Goldman Sachs and JPMorgan had forecast year-end prices of $5,400 and $6,300, and central banks bought a net 321 tonnes in the third quarter, yet the price fell anyway.",
+    "why": "Gold competes with every asset that pays you to own it: when a Treasury pays about 5% with little risk, money that sits in a metal gives that up each year, so rising real rates are gold's main enemy. The year also shows how far confident forecasts can miss, since the price ended about a third below even the lower of the two big-bank targets, and banks are now publishing new 2027 numbers. If you hold gold as insurance, judge it by whether a one-third fall is something your plan can live through, and treat any price forecast as one scenario with its assumptions spelled out, not a promise.",
+    "lessons": [
+      "forecasts",
+      "realrates",
+      "alts"
+    ],
+    "sources": [
+      {
+        "name": "Mitrade (BeInCrypto), Why Wall Street's gold prediction went wrong in 2026, Dec 28, 2026",
+        "url": "https://www.mitrade.com/au/insights/commodity-analysis/precious-metal/beincrypto-XAUUSD-202612280954"
+      },
+      {
+        "name": "Kalkine, Is gold heading for its weakest year in over a decade, down about 16% in 2026? Dec 24, 2026",
+        "url": "https://www.kalkine.com/news/general-news/is-gold-heading-for-its-weakest-year-in-over-a-decade-down-about-16-in-2026"
+      },
+      {
+        "name": "Reuters via Khaleej Times, Gold slips to near three-week low as rate-hike bets lift yields, Dec 21, 2026",
+        "url": "https://www.khaleejtimes.com/business/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields"
+      },
+      {
+        "name": "BeInCrypto via Yahoo Finance, Gold crashes toward its worst year since 2013, Dec 10, 2026",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-crashes-toward-worst-since-170000155.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-china-profits-ride-ai-chips",
     "date": "2026-12-27",
     "kind": "Signal",

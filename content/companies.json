@@ -4371,5 +4371,91 @@
         "url": "https://www.kongsberg.com/news/news-archive/2025/q3-2025/"
       }
     ]
+  },
+  {
+    "ticker": "2383",
+    "yahoo": "2383.TW",
+    "name": "Elite Material Co.",
+    "country": "Taiwan",
+    "sector": "Technology",
+    "theme": "The laminate inside AI server circuit boards",
+    "what": "Elite Material makes copper clad laminates, the layered sheets of glass fiber, resin and copper foil that circuit boards are built on, including the high-speed grades used in AI servers and network switches.",
+    "past": {
+      "label": "Revenue, Q3 2025",
+      "value": "NT$25.1B",
+      "detail": "In Q3 2025 revenue rose 44% to NT$25.1 billion, net income 58% to NT$3.96 billion and earnings per share to NT$11.19, with a gross margin of 30.1%. Full-year 2025 revenue was NT$94.3 billion, up 46%."
+    },
+    "current": {
+      "label": "Revenue, Q3 2026 (July-Sept 2026, reported Oct 28, 2026)",
+      "value": "NT$60.9B",
+      "growth": 142,
+      "detail": "Revenue rose 142% from a year earlier and 28.8% from the previous quarter. Gross margin widened to 37.7%, net income rose 266% to NT$14.5 billion and earnings per share were NT$40.46. For the first nine months revenue was NT$141.2 billion. Operating cash flow over the nine months was NT$12.3 billion, much less than profit, because customers' unpaid bills (receivables) absorbed NT$44.1 billion."
+    },
+    "future": {
+      "label": "Planned monthly laminate capacity, 2030",
+      "value": "15.25M sheets",
+      "detail": "The company plans to lift monthly capacity from 5.85 million sheets in 2026 to 8.70 million in 2027, 10.45 million in 2028, 11.95 million in 2029 and 15.25 million in 2030, about 2.6 times today. Its board approved NT$98.6 billion of capital spending for 2027-2030 across Taoyuan in Taiwan, Kunshan, Zhongshan and Huangshi in mainland China, and Penang in Malaysia."
+    },
+    "drivers": [
+      "Faster AI servers and switches need higher-grade, low-loss laminates",
+      "Gross margin up from 30.1% to 37.7% in a year as the mix shifts to high-end grades",
+      "Capacity set to rise about 2.6 times by 2030",
+      "A new Malaysian base for customers who want supply outside China"
+    ],
+    "risks": [
+      "About 79% of 2025 revenue came from mainland China, where much of the world's board assembly happens, which exposes it to US-China trade policy",
+      "Receivables have grown much faster than cash: operating cash flow was well below profit in the first nine months of 2026",
+      "Supply bottlenecks in specialty glass cloth, resins and copper foil could cap output",
+      "Spending NT$98.6 billion assumes AI data center demand holds through 2030; a slowdown would leave costly capacity idle",
+      "The shares are volatile: they fell 9.96% in a day and 24% in five days in November 2026"
+    ],
+    "watch": [
+      "Monthly revenue reports, which Taiwanese companies publish around the 10th",
+      "Gross margin versus 37.7% in Q3 2026",
+      "Whether cash flow catches up with profit as receivables are collected",
+      "Progress on the Penang and Taoyuan expansions"
+    ],
+    "why": "AI servers move data so fast that ordinary circuit board material loses too much signal, and Elite Material is a leading maker of the high-speed laminates that replace it. Its Q3 2026 revenue rose 142% and its gross margin widened to 37.7%, showing both more volume and a richer product mix.",
+    "expect": {
+      "company": [
+        "Plans monthly capacity of 8.70 million sheets in 2027, rising to 15.25 million by 2030 (Q3 2026 results, Oct 28, 2026)",
+        "Board-approved capital spending of NT$98.6 billion for 2027-2030 (reported Nov 21, 2026)"
+      ],
+      "analysts": [
+        "18 analysts covering the stock had a consensus Buy rating as of Nov 19, 2026 (MarketScreener)"
+      ]
+    },
+    "scenarios": {
+      "bull": "AI server and switch makers keep moving to faster, higher-grade boards, new capacity fills as it opens, and margins hold near Q3 2026 levels.",
+      "base": "Demand stays strong but growth slows from 2026's pace as rivals add capacity, and margins settle somewhat below their peak.",
+      "bear": "AI data center spending pauses, trade rules hit its China plants, or optical connections reduce the need for premium laminates, leaving new factories underused."
+    },
+    "updated": "2026-12-28",
+    "radar": {
+      "added": "2026-12-28",
+      "why": "Elite Material's revenue rose 142% to NT$60.9 billion in Q3 2026 and its gross margin widened to 37.7% from 30.1%, as AI servers pushed circuit board makers toward its high-speed laminates. Its board then approved NT$98.6 billion of spending to lift capacity about 2.6 times by 2030."
+    },
+    "sources": [
+      {
+        "name": "Quartr, Elite Material Co (2383) Q3 2026 earnings summary, Oct 28, 2026",
+        "url": "https://quartr.com/events/elite-material-co-ltd-2383-q3-2026_F9DN8HYR"
+      },
+      {
+        "name": "Quartr, Elite Material (2383) Q3 2025 earnings summary",
+        "url": "https://quartr.com/events/elite-material-co-ltd-2383-q3-2025_F9DNckUb"
+      },
+      {
+        "name": "AI Post, Elite Material (2383) posts quarterly EPS of NT$40.46; board approves NT$98.6 billion expansion for M9/M10 high-speed copper clad laminates, Nov 21, 2026",
+        "url": "https://www.aiposthub.com/en/elite-material-2383-posts-quarterly-eps-of-nt-40-46-board-approves-nt-98-6-billion-expansion-for-m9-m10-high-speed-copper-clad-laminates-cap-en-e1c5c2/"
+      },
+      {
+        "name": "StockAnalysis, Elite Material Co. (TPE:2383) revenue",
+        "url": "https://stockanalysis.com/quote/tpe/2383/revenue/"
+      },
+      {
+        "name": "MarketScreener, Elite Material Co., Ltd. quote and news, Nov 2026",
+        "url": "https://www.marketscreener.com/quote/stock/ELITE-MATERIAL-CO-LTD-6496470/news/Elite-Material-Logs-Higher-Profit-in-Q3-on-Higher-Revenue-48214942/"
+      }
+    ]
   }
 ]

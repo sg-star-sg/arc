@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -322,6 +322,18 @@
   ],
   "flows": [
     {
+      "title": "Money market funds rose to about $8.08 trillion as savers added cash",
+      "stat": "$8.08T",
+      "statLabel": "US money market fund assets, week ended Dec 23, 2026 (ICI)",
+      "detail": "Assets rose $13.45 billion in the week to about $8.08 trillion. Retail funds added $28.84 billion while institutional funds lost $15.39 billion, so individual savers kept adding cash as the Fed's rate range sits at 4.00%-4.25%.",
+      "sources": [
+        {
+          "name": "Investment Company Institute, Money Market Fund Assets, Dec 24, 2026",
+          "url": "https://www.ici.org/research/stats/mmf"
+        }
+      ]
+    },
+    {
       "title": "Bitcoin ETFs ended a rough week flat after a Christmas Eve rebound",
       "stat": "+$7.6M",
       "statLabel": "Net flows into US spot bitcoin ETFs, four trading days Dec 21-24, 2026 (Farside data)",
@@ -515,6 +527,20 @@
     }
   ],
   "insiders": [
+    {
+      "company": "Jushi Holdings",
+      "ticker": "JUSH",
+      "who": "James Cacioppo, CEO",
+      "what": "Bought 500,000 shares on Dec 23, about $123,000",
+      "date": "2026-12-23",
+      "detail": "It was his ninth open-market purchase in six months, totaling about 26.3 million shares for roughly $11.1 million, and company insiders made 25 purchases and no sales over that time. Jushi is a US cannabis company whose shares trade well under $1, so steady buying by the CEO signals confidence but not lower risk.",
+      "sources": [
+        {
+          "name": "Quiver Quantitative, Insider stock purchases: December 24, 2026",
+          "url": "https://www.quiverquant.com/news/Insider+Stock+Purchases:+December+24,+2026"
+        }
+      ]
+    },
     {
       "company": "Bluerock Private Real Estate Fund",
       "ticker": "BPRE",
