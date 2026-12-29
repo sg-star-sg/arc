@@ -4457,5 +4457,88 @@
         "url": "https://www.marketscreener.com/quote/stock/ELITE-MATERIAL-CO-LTD-6496470/news/Elite-Material-Logs-Higher-Profit-in-Q3-on-Higher-Revenue-48214942/"
       }
     ]
+  },
+  {
+    "ticker": "009150",
+    "yahoo": "009150.KS",
+    "name": "Samsung Electro-Mechanics",
+    "country": "South Korea",
+    "sector": "Technology",
+    "theme": "The tiny capacitors and chip substrates inside AI servers",
+    "what": "Samsung Electro-Mechanics makes multilayer ceramic capacitors (MLCCs), the tiny parts that steady the power flowing to chips, along with the package substrates that AI processors sit on and camera modules for phones and cars.",
+    "past": {
+      "label": "Revenue, Q3 2025",
+      "value": "KRW 2.89T",
+      "detail": "In Q3 2025 revenue was KRW 2.889 trillion, operating profit KRW 260.3 billion and net income KRW 219.8 billion."
+    },
+    "current": {
+      "label": "Revenue, Q3 2026 (July-Sept 2026, reported Oct 28, 2026)",
+      "value": "KRW 3.76T",
+      "growth": 30,
+      "detail": "Revenue rose 30% from a year earlier and 9% from the previous quarter to a record KRW 3.763 trillion, and operating profit rose 165% to a record KRW 691.0 billion, an 18.4% margin. Capacitors (components) brought in KRW 1.883 trillion, up 36%; package substrates KRW 939.0 billion, up 58%; camera modules KRW 941.3 billion, up only 3% and down 9% from the prior quarter. For the first nine months revenue was KRW 10.43 trillion, up 24%, and operating profit KRW 1.41 trillion, up 109.5%."
+    },
+    "future": {
+      "label": "Company outlook for Q4 2026",
+      "value": "AI demand to continue",
+      "detail": "The company said strong demand for high-end products for AI data centers is expected to continue in Q4, with automotive demand steady. It plans to keep long-term supply agreements with major big-tech customers, supply new FC-BGA substrates for server CPUs and AI accelerators, and is \"promptly expanding production capacity at each site.\" It gave no capital spending figure."
+    },
+    "drivers": [
+      "Each new AI chip needs far more capacitance; the company says MLCC capacitance per GPU or ASIC doubles every year",
+      "Substrate sales up 58% on server CPUs, AI accelerators and network chips",
+      "Operating margin up to 18.4% as the mix shifts to AI and automotive parts",
+      "Long-term supply agreements with big-tech customers"
+    ],
+    "risks": [
+      "Camera modules, about a quarter of revenue, depend on smartphone demand and fell 9% from the prior quarter",
+      "Results came despite negative currency effects; a stronger won would cut the value of overseas sales",
+      "Heavy reliance on AI data center spending, which could slow",
+      "Competition from Japanese capacitor makers and other substrate suppliers when capacity catches up with demand"
+    ],
+    "watch": [
+      "Q4 2026 results in late January 2027",
+      "Whether the operating margin holds near 18.4%",
+      "Package substrate growth versus 58% in Q3",
+      "Any capacity or capital spending figures for 2027"
+    ],
+    "why": "AI servers draw huge, fast-changing amounts of power, and every accelerator needs many more of the tiny capacitors that smooth it, plus advanced substrates to mount the chip. Samsung Electro-Mechanics' Q3 2026 operating profit rose 165% on record sales, led by those two businesses.",
+    "expect": {
+      "company": [
+        "Strong demand for AI data center components expected to continue in Q4 2026; automotive demand steady (Q3 2026 results, Oct 28, 2026)",
+        "Expanding production capacity at each site for FC-BGA substrates (Oct 28, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "AI server builds keep growing, capacitor and substrate supply stays tight into 2027, and the margin keeps rising as AI parts become a larger share of sales.",
+      "base": "AI demand stays firm but phone camera sales stay flat, so growth slows from 2026's pace while margins hold.",
+      "bear": "AI data center spending pauses, rivals add capacity and prices fall, or a stronger won and weak phone demand squeeze profits."
+    },
+    "updated": "2026-12-29",
+    "radar": {
+      "added": "2026-12-29",
+      "why": "Samsung Electro-Mechanics' Q3 2026 operating profit rose 165% to a record KRW 691.0 billion on 30% higher sales, as AI servers drove capacitor sales up 36% and chip substrate sales up 58%. The company expects strong AI data center demand to continue and is expanding capacity at each site."
+    },
+    "sources": [
+      {
+        "name": "Samsung Electro-Mechanics, Q3 2026 earnings press release, Oct 28, 2026",
+        "url": "https://m.samsungsem.com/global/newsroom/news/view.do?id=10628"
+      },
+      {
+        "name": "Digital Today, Samsung Electro-Mechanics Q3 operating profit up 165% year on year, Oct 28, 2026",
+        "url": "https://www.digitaltoday.co.kr/jp/view/120731/samsung-electro-mechanics-q3-operating-profit-up-165-percent-year-on-year"
+      },
+      {
+        "name": "MoneyToday, Samsung Electro-Mechanics Q3 2026 results, Oct 28, 2026",
+        "url": "https://www.mt.co.kr/en/industry/2026/10/28/2026102811552838741"
+      },
+      {
+        "name": "Quartr, Samsung Electro-Mechanics (009150) Q3 2026 earnings summary",
+        "url": "https://quartr.com/events/samsung-electro-mechanics-co-ltd-009150-q3-2026_F6g6xb2R"
+      },
+      {
+        "name": "RTTNews via Nasdaq, Samsung Electro-Mechanics Q3 profit surges, Oct 30, 2025",
+        "url": "https://www.nasdaq.com/articles/samsung-electro-mechanics-q3-profit-surges"
+      }
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "assets": [
     {
       "id": "gold",
@@ -155,17 +155,17 @@
       "unit": "Yield, %",
       "what": "The interest rate the US government pays to borrow for ten years. It sets the tone for mortgage rates and for how much investors pay for stocks.",
       "context": {
-        "value": "about 5.03%",
-        "label": "US 10-year Treasury yield, midday Dec 24, 2026",
-        "detail": "The yield held just above 5%, below its 2026 high of 5.31% in early October. Oil-driven inflation, two Fed rate hikes since September and very low layoffs, with jobless claims at 181,000, keep investors expecting rates to stay high.",
+        "value": "about 5.04%",
+        "label": "US 10-year Treasury yield, close Dec 28, 2026",
+        "detail": "Yields barely moved on the Cuba strike, then rose toward 5.1% early Dec 29 after weak demand at Monday's $69 billion 2-year and $70 billion 5-year note auctions, before easing to about 5.06%. The Fed's December meeting minutes are due Dec 30.",
         "sources": [
           {
-            "name": "AP via Washington Times, Average US 30-year mortgage rate inching up to 7.21%, Dec 24, 2026",
-            "url": "https://www.washingtontimes.com/news/2026/dec/24/average-us-30-year-mortgage-rate-inching-721-week-remaining-hurdle/"
+            "name": "Motley Fool, Stock market today, Dec. 28: stocks slip as tensions with Cuba and new AI chip export curbs weigh on tech",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
           },
           {
-            "name": "US Department of Labor, Unemployment Insurance Weekly Claims (USDL26-1898-NAT), Dec 23, 2026",
-            "url": "https://www.dol.gov/ui/data.pdf?os=vbkandrefapp"
+            "name": "StockTitan, Stock Market Today Live, December 29, 2026",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
           }
         ]
       }
@@ -197,17 +197,13 @@
       "unit": "Index vs six major currencies",
       "what": "Measures the dollar against the euro, yen, pound and others. A stronger dollar makes imports cheaper for Americans and dollar debts heavier for other countries.",
       "context": {
-        "value": "about 106.11",
-        "label": "US dollar index, close on Dec 22, 2026",
-        "detail": "The dollar slipped 0.04% after the weak consumer confidence report erased early gains; it remains near the 21-month high it reached in mid-December as markets expect more Fed hikes.",
+        "value": "about 106.44",
+        "label": "US dollar index, Dec 28, 2026 (+0.27%)",
+        "detail": "The dollar rose against every major currency as investors sought safety after the US strikes on Cuba, with the yen weakening to about 162.7 per dollar. It remains near December's 21-month high on expectations of more Fed hikes.",
         "sources": [
           {
-            "name": "Babypips, Daily financial and forex market recap, Dec 22, 2026",
-            "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
-          },
-          {
-            "name": "FXStreet, United States Dollar Index eyes eighth straight weekly gain, Dec 18, 2026",
-            "url": "https://www.fxstreet.com/news/united-states-dollar-index-eyes-eighth-straight-weekly-gain-amid-hawkish-fed-outlook-202612181405"
+            "name": "Babypips, Daily financial and forex market recap, Dec 28, 2026",
+            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
           }
         ]
       }
@@ -220,13 +216,13 @@
       "unit": "Case-Shiller national index, % change from a year earlier (monthly)",
       "what": "The broadest measure of what US homes sell for, released with a two-month lag. Compare it with inflation to see whether homes gained real value.",
       "context": {
-        "value": "+2.1%",
-        "label": "S&P Cotality Case-Shiller US National Home Price Index, year over year, September 2026 (released Nov 24, 2026)",
-        "detail": "National home prices rose 2.1% from a year earlier, the same as in August, while consumer prices rose 3.7%. That makes September the 16th straight month in which home prices fell after inflation; Chicago led at +6.9% and Seattle fell most at -1.9%.",
+        "value": "+1.9%",
+        "label": "S&P Cotality Case-Shiller US National Home Price Index, year over year, October 2026 (released Dec 29, 2026)",
+        "detail": "National home price growth slowed to 1.9% from 2.1% in September, and prices fell 0.4% in the month before seasonal adjustment. Chicago led at +6.5% and Seattle fell most at -2.8%, while 30-year mortgage rates were about 7.2% at the end of October.",
         "sources": [
           {
-            "name": "S&P Dow Jones Indices, S&P Cotality Case-Shiller Index Reports Annual Gain in September 2026, Nov 24, 2026",
-            "url": "https://press.spglobal.com/2026-11-24-S-P-Cotality-Case-Shiller-Index-Reports-Annual-Gain-in-September-2026"
+            "name": "Trend and Ticker, Case-Shiller home prices rise 1.9% in October, Dec 29, 2026",
+            "url": "https://trendandticker.com/news/markets/real-estate/2026-12-29/case-shiller-home-prices-october-1-9-percent-seattle"
           }
         ]
       }
@@ -258,17 +254,21 @@
       "unit": "Index points",
       "what": "500 large US companies weighted by size. The benchmark most US investors measure themselves against.",
       "context": {
-        "value": "about 7,430",
-        "label": "S&P 500, Dec 24, 2026 half-day session (+0.71%)",
-        "detail": "Stocks rose for a second day in a shortened Christmas Eve session after the US and China extended their trade truce to July 2027; the Dow gained 0.86% and the Nasdaq 0.63%, while chip stocks slipped 0.9% as Trump said he would sign the China AI chip export bill.",
+        "value": "7,418.97",
+        "label": "S&P 500 close, Dec 28, 2026 (-0.16%)",
+        "detail": "Stocks dipped only slightly after US strikes on Cuba and a new law tightening AI chip exports to China; chip stocks recovered from early losses. The index is up about 8.4% for 2026 with three trading days left.",
         "sources": [
           {
-            "name": "StockTitan, Stock Market Today, December 24, 2026: US stocks close higher on Christmas Eve",
-            "url": "https://stocktitan.net/articles/stock-market-today-live-december-24-2026"
+            "name": "AP via Yahoo Finance, How major US stock indexes fared Monday 12/28/2026",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
           },
           {
-            "name": "StockTitan, Stock Market Today, December 23, 2026: US and China agree to extend trade truce",
-            "url": "https://stocktitan.net/articles/stock-market-today-live-december-23-2026"
+            "name": "Motley Fool, Stock market today, Dec. 28: stocks slip as tensions with Cuba and new AI chip export curbs weigh on tech",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+          },
+          {
+            "name": "Babypips, Daily financial and forex market recap, Dec 28, 2026",
+            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
           }
         ]
       }
@@ -281,17 +281,21 @@
       "unit": "Index points",
       "what": "Heavy in technology and AI companies, so it moves more than the S&P 500.",
       "context": {
-        "value": "25,187.15",
-        "label": "Nasdaq Composite close, Dec 24, 2026 half-day session (+0.63%)",
-        "detail": "The Nasdaq rose 158.19 points as stocks rallied on the extended US-China trade truce, recovering from the Dec 22 chip sell-off; the S&P 500 gained 1.8% for the holiday-shortened week. Markets reopen Monday, Dec 28.",
+        "value": "25,090.63",
+        "label": "Nasdaq Composite close, Dec 28, 2026 (-0.38%)",
+        "detail": "Tech led the decline after Trump said he would let the Export Controls Modernization Act become law without his signature and China threatened countermeasures; Nvidia fell early but chip funds ended slightly higher. The Nasdaq is up about 8% for the year.",
         "sources": [
           {
-            "name": "Kitco, Gold and silver gain, US dollar eases, equities rally in Christmas Eve trading, Dec 24, 2026",
-            "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"
+            "name": "AP via Yahoo Finance, How major US stock indexes fared Monday 12/28/2026",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
           },
           {
-            "name": "AP via ClickOnDetroit, Shares fall in Japan and China after US stocks finish a second straight winning week, Dec 25, 2026",
-            "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+            "name": "Motley Fool, Stock market today, Dec. 28: stocks slip as tensions with Cuba and new AI chip export curbs weigh on tech",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+          },
+          {
+            "name": "Babypips, Daily financial and forex market recap, Dec 28, 2026",
+            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
           }
         ]
       }
@@ -327,13 +331,17 @@
       "unit": "Index points",
       "what": "225 large Japanese companies. Moves with the yen, exports and chip stocks.",
       "context": {
-        "value": "60,245.04",
-        "label": "Nikkei 225 close, Dec 25, 2026 (-0.6%)",
-        "detail": "Japanese shares slipped as Asian chip stocks weighed on markets after Washington moved to tighten curbs on Chinese access to advanced chip technology, with the yen weak near 161.8 per dollar.",
+        "value": "60,755.81",
+        "label": "Nikkei 225 close, Dec 29, 2026 (+1.35%)",
+        "detail": "Japanese shares rose 808.54 points, recovering from the previous week's chip-led slip, with the yen weak near 162.7 per dollar, which flatters exporters' overseas earnings.",
         "sources": [
           {
-            "name": "AP via ClickOnDetroit, Shares fall in Japan and China after US stocks finish a second straight winning week, Dec 25, 2026",
-            "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+            "name": "KuCoin News (Jinshi), Japan and South Korea stock markets rise on December 29, 2026",
+            "url": "https://www.kucoin.com/news/flash/japan-and-south-korea-stock-markets-rise-on-december-29"
+          },
+          {
+            "name": "Babypips, Daily financial and forex market recap, Dec 28, 2026",
+            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
           }
         ]
       }
@@ -346,17 +354,13 @@
       "unit": "Index points",
       "what": "30 large companies on the Bombay Stock Exchange, a gauge of India's fast-growing economy.",
       "context": {
-        "value": "82,179.20",
-        "label": "BSE Sensex close, Dec 24, 2026 (-0.95%; Nifty 50: 25,280.40)",
-        "detail": "Indian stocks fell nearly 1% as hopes of a year-end rally faded, led by IT and consumer staples shares. Brokers cited US Treasury yields above 5%, expectations of tighter Fed policy, Brent near $90, a weaker rupee and thin foreign participation over the holidays.",
+        "value": "82,181.98",
+        "label": "BSE Sensex close, Dec 29, 2026 (-0.41%; Nifty 50: 25,274.85)",
+        "detail": "Indian stocks slipped on monthly derivatives expiry as attacks on tankers near the Strait of Hormuz lifted crude, raising worries about India's import bill and inflation; the rupee weakened to 93.57 per dollar.",
         "sources": [
           {
-            "name": "Business Today, Sensex, Nifty tumble nearly 1% as Santa rally hopes fade, Dec 24, 2026",
-            "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-tumble-nearly-1-as-santa-rally-hopes-fade-whats-weighing-on-d-street-575575-2026-12-24"
-          },
-          {
-            "name": "PTI via Deccan Herald, Markets tank on selling in IT, FMCG stocks; Sensex crashes 786 pts, Dec 24, 2026",
-            "url": "https://deccanherald.com/business/markets-tank-on-selling-in-it-fmcg-stocks-sensex-crashes-786-pts-4266343"
+            "name": "HDFC Sky, Market close report, Dec 29, 2026",
+            "url": "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"
           }
         ]
       }
@@ -369,17 +373,13 @@
       "unit": "Index points",
       "what": "Korea's main index, dominated by chipmakers such as Samsung and SK Hynix, so it swings with the AI chip cycle.",
       "context": {
-        "value": "5,246",
-        "label": "KOSPI close, Dec 24, 2026 (+0.44%)",
-        "detail": "Korean stocks edged up before the Christmas break. SK hynix said on Dec 26 that it had begun mass production of its next-generation HBM4E memory for AI chips, a key driver of Korean exports and earnings.",
+        "value": "5,238.44",
+        "label": "KOSPI close, Dec 29, 2026 (+1.93%)",
+        "detail": "Korean stocks rose 99.35 points, joining a rebound in Japan after the US AI chip export law and the Cuba strike unsettled markets on Monday.",
         "sources": [
           {
-            "name": "Rio Times, Global economy briefing, Dec 26, 2026 (market close Dec 24)",
-            "url": "https://www.riotimesonline.com/global-economy-briefing-december-26-2026"
-          },
-          {
-            "name": "StockTitan, Stock market news for Dec 26, 2026",
-            "url": "https://www.stocktitan.net/news/2026-12-26/"
+            "name": "Seoul Economic Daily, KOSPI closes up 1.93% at 5,238.44, Dec 29, 2026",
+            "url": "https://en.sedaily.com/market/2026/12/29/kospi-closes-up-193-percent-at-523844"
           }
         ]
       }
@@ -396,13 +396,17 @@
         "code": "bitcoin"
       },
       "context": {
-        "value": "$49,714",
-        "label": "Bitcoin, 06:59 UTC Dec 25, 2026 (CoinMarketCap, +4.5% in 24 hours)",
-        "detail": "Bitcoin climbed back toward $50,000 as US spot bitcoin ETFs drew $281.7 million on Christmas Eve, their best day in more than two weeks. It was still down about 16.5% for December, and the funds had lost about $1.7 billion month to date.",
+        "value": "about $48,620",
+        "label": "Bitcoin, Dec 28, 2026 (-1.9%)",
+        "detail": "Bitcoin slipped below $49,000 as risk appetite cooled after the Cuba strike, and a Mt. Gox wallet moved 34,358 bitcoin, about $1.66 billion, raising fears of more coins being sold. Strategy and Coinbase shares fell about 4% early.",
         "sources": [
           {
-            "name": "Cointelegraph, Bitcoin ETFs draw $282M on Christmas Eve, reverse weekly outflows, Dec 25, 2026",
-            "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
+            "name": "Babypips, Daily financial and forex market recap, Dec 28, 2026",
+            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+          },
+          {
+            "name": "Motley Fool, Stock market today, Dec. 28: stocks slip as tensions with Cuba and new AI chip export curbs weigh on tech",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
           }
         ]
       }

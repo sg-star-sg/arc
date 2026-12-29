@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -527,6 +527,34 @@
     }
   ],
   "insiders": [
+    {
+      "company": "Under Armour",
+      "ticker": "UA",
+      "who": "Prem Watsa, CEO of Fairfax Financial, through Fairfax subsidiaries",
+      "what": "Bought about $23.3 million of shares at $4.20-$4.25 (disclosed Dec 28)",
+      "date": "2026-12-28",
+      "detail": "Fairfax, often called Canada's Berkshire Hathaway, kept adding to its Under Armour stake at around $4 a share. A large holder buying more signals confidence in a turnaround, but it is one investor's bet on a company whose sales have been shrinking.",
+      "sources": [
+        {
+          "name": "Investing.com, Monday insider buys and sells: value plays and profit-taking, Dec 29, 2026",
+          "url": "https://www.investing.com/news/stock-market-news/monday-insider-buys-and-sells-value-plays-and-profittaking-93CH-5106087"
+        }
+      ]
+    },
+    {
+      "company": "TPG Mortgage Investment Trust",
+      "ticker": "MITT",
+      "who": "Nicholas P. Smith, Chief Investment Officer and director",
+      "what": "Bought 183,000 shares at a weighted average of $4.33 on Dec 24, about $792,800",
+      "date": "2026-12-24",
+      "detail": "The executive who runs the trust's investments bought shares himself on Christmas Eve. Mortgage REITs borrow short-term to hold mortgage bonds, so their value swings with interest rates, which are near 5% on the 10-year Treasury.",
+      "sources": [
+        {
+          "name": "Investing.com, Monday insider buys and sells: value plays and profit-taking, Dec 29, 2026",
+          "url": "https://www.investing.com/news/stock-market-news/monday-insider-buys-and-sells-value-plays-and-profittaking-93CH-5106087"
+        }
+      ]
+    },
     {
       "company": "Jushi Holdings",
       "ticker": "JUSH",

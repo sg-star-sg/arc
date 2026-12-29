@@ -2866,5 +2866,46 @@
         "url": "https://www.khaleejtimes.com/business/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields"
       }
     ]
+  },
+  {
+    "id": "safehavens",
+    "m": "wealth",
+    "mod": "Portfolio",
+    "title": "Safe havens: what holds up in a crisis, and why the answer keeps changing",
+    "added": "2026-12-29",
+    "layers": [
+      "A safe haven is an asset people rush into when something frightening happens, because they expect it to keep its value or rise while riskier assets fall. The usual list is short: US Treasury bonds, the US dollar, gold, and sometimes the Japanese yen or Swiss franc. Cash in an insured bank account or a money market fund is the plainest haven of all. The idea sounds simple, but the morning of December 28, 2026 shows its limits. After US jets struck targets in Havana, the dollar index rose 0.27% to about 106.44, which fits the textbook. Gold, the most famous crisis asset, fell about 1% to near $3,600, and the 10-year Treasury yield barely moved, ending around 5.04%. Two of the three classic havens did not behave the way the old story says.",
+      "A haven works through a few channels. The first is flight to safety: when investors sell stocks, the money has to go somewhere, and the deepest, easiest market to park it in is short- and long-term US government debt, priced in dollars. That buying pushes Treasury prices up, yields down and the dollar up. The second is the insurance motive: gold has no issuer that can default and has held value across centuries, so some buyers hold it against wars, currency debasement or a loss of trust in governments. The third is the funding effect: in a panic, investors around the world who borrowed in dollars scramble to repay, which lifts the dollar even when the crisis starts in America. But each channel competes with other forces. Gold pays no interest, so when safe Treasuries yield about 5%, holding gold costs a lot in lost income, and a strong dollar makes gold more expensive for everyone paying in other currencies. LPL Research notes that a surging dollar can pressure precious metals, as it did on March 3, 2026. Treasuries can also fail as a haven when the shock itself raises inflation: LPL points out that if an oil shock lifts inflation expectations, yields may rise first, so bond prices fall exactly when you wanted them to rise. That is why the best haven depends on what kind of crisis it is: a growth scare usually favors bonds, an inflation or oil shock can hurt bonds and help commodities, and a crisis of trust in a currency favors gold.",
+      "This matters because most people build their safety net once and assume it will work. History shows that stocks themselves usually recover from geopolitical shocks faster than people expect. In LPL's table of events from Pearl Harbor onward, the S&P 500 fell an average of about 1% on the first day and 4.4% to the bottom, which came after about 18 days, and it recovered in under 39 days on average. The Cuban Missile Crisis took the index down 6.6% and it recovered in 18 days; the killing of Iran's General Soleimani in 2020 produced a 0.7% drop that was gone in five days. The exceptions are the ones to study. Pearl Harbor led to a 19.8% fall and 307 days to recover; Iraq's invasion of Kuwait in 1990 led to a 16.9% fall and 189 days, because it pushed up oil and arrived as the US slid into recession. AAII notes that the market was down 40.9% a year after the 1973 Yom Kippur War, as the oil embargo and inflation followed. The pattern is that the event rarely does the lasting damage; what it does to energy prices, inflation, interest rates and growth does. A haven that only works in a growth scare will let you down in an inflation shock.",
+      "Think of havens as tools for specific jobs, not as a single safe pile. Ask three questions before relying on one. First, what is it protecting you from: falling stocks, rising prices, a weak currency, or simply needing cash soon? Short-term Treasuries and insured cash protect against needing money at a bad time; they do not protect against inflation. Long Treasuries protect best against a recession and worst against an inflation shock. Gold protects against loss of trust in money but can fall for a year when real interest rates rise, as it did in 2026. Second, what does it cost to hold in calm years: lost interest, storage, volatility? Third, has it actually worked in the kind of crisis you fear most? A mix that covers different shocks, sized so you never have to sell stocks at the bottom, does more than any single hedge. And the evidence on geopolitical events is a strong argument against selling in a panic: the first move is usually the smallest part of the story.",
+      [
+        "If the next crisis raised inflation instead of lowering growth, which of my safe assets would still hold up?",
+        "How many months of spending do I hold in cash or short-term government debt, so I never have to sell stocks after a shock?",
+        "Does this event change oil supply, inflation or growth, or is it mainly a frightening headline?",
+        "What does my hedge cost me to hold in a calm year, and is that price worth the protection?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "LPL Research, How markets behave during moments of uncertainty (updated Mar 4, 2026)",
+        "url": "https://www.lpl.com/research/blog/iran-escalation-how-markets-have-reacted-to-geopolitical-events.html"
+      },
+      {
+        "name": "AAII, Stock market returns following military conflicts, Feb 24, 2022",
+        "url": "https://www.aaii.com/investor-update/article/16252-stock-market-returns-following-military-conflicts"
+      },
+      {
+        "name": "Babypips, Daily financial and forex market recap, Dec 28, 2026",
+        "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+      },
+      {
+        "name": "Motley Fool, Stock market today, Dec. 28: stocks slip as tensions with Cuba and new AI chip export curbs weigh on tech",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+      },
+      {
+        "name": "RankiaPro, US strikes Cuba: what we know and market reaction, Dec 28, 2026",
+        "url": "https://rankiapro.com/en/news/us-strikes-cuba-markets/"
+      }
+    ]
   }
 ]

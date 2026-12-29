@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026-12-29-us-strikes-cuba-markets-shrug",
+    "date": "2026-12-29",
+    "kind": "Signal",
+    "m": "world",
+    "title": "The US strikes Cuba, and markets barely flinch",
+    "stat": "-0.16%",
+    "statLabel": "S&P 500 change on Dec 28, 2026, the trading day after the strike",
+    "body": "In the early hours of Monday, December 28, US F-35 jets struck what Washington called a drone facility and naval shipyard in the Port of Havana, the most direct US military action against Cuba since the 1961 Bay of Pigs invasion. US officials called it limited, while Trump warned of a much more severe attack if Cuba retaliates. Markets moved less than the headlines: S&P 500 futures fell about 0.6% early, but the index closed down just 0.16% at about 7,419, the Nasdaq lost 0.38% partly on a new AI chip export law, and oil gave back an early jump of nearly 2% because Cuba imports fuel rather than exporting it. The dollar rose 0.27% while gold fell about 1% to near $3,600, a reminder that the classic crisis hedges do not always move together.",
+    "why": "History says the first reaction to a geopolitical shock is usually small and short: across decades of events LPL counts, the S&P 500 fell an average of 4.4% from the event to the bottom and recovered in about 39 days. The cases that hurt for longer, like Iraq's invasion of Kuwait in 1990, came when the shock hit oil and an economy already near recession. So the useful question is not how scary the news feels but whether it changes energy supply, inflation or growth, and whether your safe assets are really the ones that hold up now.",
+    "lessons": [
+      "safehavens",
+      "riskpremium",
+      "bestdays"
+    ],
+    "sources": [
+      {
+        "name": "RankiaPro, US strikes Cuba: what we know and market reaction, Dec 28, 2026",
+        "url": "https://rankiapro.com/en/news/us-strikes-cuba-markets/"
+      },
+      {
+        "name": "Motley Fool, Stock market today, Dec. 28: stocks slip as tensions with Cuba and new AI chip export curbs weigh on tech",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+      },
+      {
+        "name": "Babypips, Daily financial and forex market recap, Dec 28, 2026",
+        "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+      },
+      {
+        "name": "LPL Research, How markets behave during moments of uncertainty (updated Mar 4, 2026)",
+        "url": "https://www.lpl.com/research/blog/iran-escalation-how-markets-have-reacted-to-geopolitical-events.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-28-gold-worst-year-since-2013",
     "date": "2026-12-28",
     "kind": "Signal",
