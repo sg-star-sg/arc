@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026-12-30-record-goods-trade-deficit",
+    "date": "2026-12-30",
+    "kind": "Signal",
+    "m": "economy",
+    "title": "America's goods trade gap hits a record as AI imports surge",
+    "stat": "$162.7B",
+    "statLabel": "US goods trade deficit, November 2026 (Census advance report, Dec 28, 2026)",
+    "body": "The US bought $162.7 billion more goods from abroad than it sold in November, up $13.0 billion from October and the widest monthly goods gap in records going back to 1989. Imports rose 1.8% to $373.6 billion while exports fell 3.0% to $210.9 billion. The driver was capital goods: imports of machinery and equipment reached $181.5 billion, up 5.2% in a month and 76.9% from a year earlier, as companies kept bringing in servers, chips and computer parts for AI data centers. In October's full report, computer accessories, semiconductors and computers led the rise, and the deficit with Taiwan widened to $25.3 billion.",
+    "why": "A trade deficit is not a scorecard of winning and losing: here it mostly reflects American companies investing heavily, with much of the hardware made in Asia and Mexico. But imports are subtracted when GDP is counted, so the gap can make growth look weaker, and it makes the US more dependent on foreign suppliers and foreign money. When you read a trade number, ask what is being imported and why before deciding whether it is good or bad news.",
+    "lessons": [
+      "tradebalance",
+      "gdpinside",
+      "tariffs"
+    ],
+    "sources": [
+      {
+        "name": "US Census Bureau, Advance economic indicators report, November 2026 (Dec 28, 2026)",
+        "url": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf"
+      },
+      {
+        "name": "StockAnalysis, US goods trade deficit widens to $162.7B in November, the widest on record",
+        "url": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
+      },
+      {
+        "name": "TMC Insight, AI imports fuel record $162.7B US goods trade gap, Dec 2026",
+        "url": "https://insight.tmcnet.com/insight/ai-imports-help-push-us-goods-trade-deficit-to-record-162-7b-my8uaeeg"
+      },
+      {
+        "name": "BEA, US international trade in goods and services, October 2026 (Dec 8, 2026)",
+        "url": "https://bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+      }
+    ]
+  },
+  {
     "id": "2026-12-29-us-strikes-cuba-markets-shrug",
     "date": "2026-12-29",
     "kind": "Signal",

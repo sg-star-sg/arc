@@ -4540,5 +4540,85 @@
         "url": "https://www.nasdaq.com/articles/samsung-electro-mechanics-q3-profit-surges"
       }
     ]
+  },
+  {
+    "ticker": "6501",
+    "yahoo": "6501.T",
+    "name": "Hitachi",
+    "country": "Japan",
+    "sector": "Industrials",
+    "theme": "Power grids, transformers and industrial software for the AI era",
+    "what": "Hitachi has reshaped itself from a sprawling electronics group into a company built around Hitachi Energy (grid equipment such as transformers and high-voltage links), IT and software services, railway systems and industrial equipment.",
+    "past": {
+      "label": "Revenue, first half FY2025 (Apr-Sept 2025)",
+      "value": "¥4.79T",
+      "detail": "In the six months to Sept 30, 2025, revenue was ¥4,787.4 billion and adjusted EBITA (segment profit) ¥561.8 billion."
+    },
+    "current": {
+      "label": "Revenue, Q2 FY2026 (July-Sept 2026, reported Oct 28, 2026)",
+      "value": "¥2.90T",
+      "growth": 15,
+      "detail": "Revenue rose 15% (10% excluding currency) to a record ¥2,904.4 billion and adjusted EBITA rose ¥51.8 billion to ¥376.1 billion, a 12.9% margin. Orders jumped 32% to ¥3,792.9 billion. Hitachi Energy led: Q2 revenue up 28% to ¥960.4 billion with a 15.2% margin, and orders up 47% to ¥1,566.2 billion on European high-voltage links and data center demand. Net income fell to ¥227.1 billion only because a year earlier included a ¥91.7 billion gain from selling an air-conditioning venture. For the half year, revenue was ¥5,614.0 billion, up 17%."
+    },
+    "future": {
+      "label": "Company guidance for FY2026 (year to March 2027), raised Oct 28, 2026",
+      "value": "¥12.0T revenue",
+      "detail": "Hitachi raised its forecast for the second time this year: revenue ¥12.0 trillion (from ¥11.7 trillion), adjusted EBITA ¥1.56 trillion (from ¥1.52 trillion), net income ¥920 billion and core free cash flow ¥920 billion. Hitachi Energy's order backlog stands at ¥10.5 trillion, up 14% since March, and the company plans ¥670 billion of capital spending, mainly to expand energy capacity and AI-related infrastructure. It also plans ¥814 billion of shareholder returns, including buybacks, and raised the interim dividend to ¥32."
+    },
+    "drivers": [
+      "Grid orders from data centers, renewables and long-distance power links; Hitachi Energy orders up 66% in the first half",
+      "A ¥10.5 trillion energy backlog that turns into revenue over several years",
+      "Lumada digital and software businesses at 44% of revenue, with higher margins",
+      "Large buybacks and a higher dividend funded by asset sales and cash flow"
+    ],
+    "risks": [
+      "Long delivery times for transformers mean capacity limits can cap growth, and big projects can run over budget, as a ¥9 billion loss on one IT project showed in Q2",
+      "About two-thirds of revenue is overseas, so a stronger yen would shrink reported results",
+      "China's rare-earth export limits have already lengthened delivery times for some products",
+      "Data centers are only around a tenth of Hitachi Energy's sales, but a pause in AI and grid spending would slow orders"
+    ],
+    "watch": [
+      "Q3 FY2026 results in late January 2027",
+      "Hitachi Energy orders and margin versus 15.2% in Q2",
+      "Whether the backlog keeps growing above ¥10.5 trillion",
+      "Progress on the ¥670 billion capital spending plan"
+    ],
+    "why": "Hitachi Energy is one of the few companies that can build the large transformers and high-voltage links that power grids and AI data centers now need, and its orders rose 47% in Q2 FY2026. Together with growing software sales, that lifted Hitachi to record quarterly revenue and a second guidance raise in 2026.",
+    "expect": {
+      "company": [
+        "FY2026 revenue ¥12.0 trillion, adjusted EBITA ¥1.56 trillion, net income ¥920 billion (raised Oct 28, 2026)",
+        "Power grid growth expected to continue well into the 2030s, moderating gradually (management, Oct 28, 2026)",
+        "Capital spending of ¥670 billion in FY2026, focused on energy capacity and AI infrastructure (Oct 28, 2026)"
+      ],
+      "analysts": []
+    },
+    "scenarios": {
+      "bull": "Grid and data center orders keep rising, new capacity lets Hitachi Energy convert its backlog faster, and margins keep widening.",
+      "base": "Energy keeps growing at a slower pace as the backlog is delivered, software grows modestly, and buybacks continue.",
+      "bear": "AI and grid spending slows, big projects run into cost overruns, or a sharply stronger yen and supply limits cut profits."
+    },
+    "updated": "2026-12-30",
+    "radar": {
+      "added": "2026-12-30",
+      "why": "Hitachi posted record Q2 FY2026 revenue of ¥2.90 trillion, up 15%, as Hitachi Energy's orders jumped 47% on high-voltage grid projects and data center demand, lifting its energy backlog to ¥10.5 trillion. It raised its full-year forecast for the second time this year."
+    },
+    "sources": [
+      {
+        "name": "Hitachi, Consolidated financial results for the six months ended Sept 30, 2026 (Oct 28, 2026)",
+        "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Q.pdf"
+      },
+      {
+        "name": "Investing.com, Hitachi Q2 FY2026 slides: record results drive second guidance raise",
+        "url": "https://za.investing.com/news/stock-market-news/hitachi-q2-fy2026-slides-record-results-drive-second-guidance-raise-93CH-4530337"
+      },
+      {
+        "name": "BigGo Finance, Hitachi FY2026 Q2 earnings call: record Q2 revenue, full-year forecast raised to ¥12 trillion, Oct 28, 2026",
+        "url": "https://finance.biggo.com/news/JP_6501.T_2026-10-28"
+      },
+      {
+        "name": "Investing.com, Earnings call transcript: Hitachi lifts FY2026 outlook after record Q2",
+        "url": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-hitachi-lifts-fy2026-outlook-after-record-q2-93CH-4936487"
+      }
+    ]
   }
 ]

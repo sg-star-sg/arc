@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -528,6 +528,42 @@
   ],
   "insiders": [
     {
+      "company": "Borr Drilling",
+      "ticker": "BORR",
+      "who": "Tor Olav Trøim, director",
+      "what": "Bought about $18.2 million of shares at $4.55 (reported trade date Dec 30)",
+      "date": "2026-12-30",
+      "detail": "Trøim, a Norwegian shipping and drilling investor, has now made several large purchases in the offshore rig company in five weeks, after buying about $34.4 million in late November. Repeated buying by a director is a strong signal of conviction, but offshore drilling profits swing with oil prices and rig demand.",
+      "sources": [
+        {
+          "name": "OptimistFi, Insider buying tracker, filings Dec 24-30, 2026",
+          "url": "https://optimistfi.com/insider-buying"
+        },
+        {
+          "name": "SEC Form 4, Borr Drilling, Tor Olav Trøim",
+          "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026081463/0001628280-26-081463-index.htm"
+        }
+      ]
+    },
+    {
+      "company": "TPG Mortgage Investment Trust",
+      "ticker": "MITT",
+      "who": "Thomas Durkin, CEO and President",
+      "what": "Bought 100,000 shares at $4.48 on Dec 29, about $448,000",
+      "date": "2026-12-29",
+      "detail": "He now holds 472,832 shares. It came days after the trust's chief investment officer bought 183,000 shares, so two top officers have bought in the same week; mortgage trusts are sensitive to interest rates and the gap between borrowing costs and mortgage yields.",
+      "sources": [
+        {
+          "name": "GuruFocus, Insider trading summary, Dec 30, 2026",
+          "url": "https://www.gurufocus.com/insider/summary"
+        },
+        {
+          "name": "SEC Form 4, TPG Mortgage Investment Trust, Thomas Durkin",
+          "url": "https://www.sec.gov/Archives/edgar/data/1514281/000162828026081421/0001628280-26-081421-index.htm"
+        }
+      ]
+    },
+    {
       "company": "Under Armour",
       "ticker": "UA",
       "who": "Prem Watsa, CEO of Fairfax Financial, through Fairfax subsidiaries",
@@ -538,6 +574,24 @@
         {
           "name": "Investing.com, Monday insider buys and sells: value plays and profit-taking, Dec 29, 2026",
           "url": "https://www.investing.com/news/stock-market-news/monday-insider-buys-and-sells-value-plays-and-profittaking-93CH-5106087"
+        }
+      ]
+    },
+    {
+      "company": "MiMedx Group",
+      "ticker": "MDXG",
+      "who": "Joseph H. Capper, CEO",
+      "what": "Bought about $958,000 of shares at $3.35 on Dec 24",
+      "date": "2026-12-24",
+      "detail": "A CEO buying close to $1 million of stock with his own money is one of the clearer insider signals, though one purchase does not say whether the business will improve.",
+      "sources": [
+        {
+          "name": "OptimistFi, Insider buying tracker, filings Dec 24-30, 2026",
+          "url": "https://optimistfi.com/insider-buying"
+        },
+        {
+          "name": "SEC Form 4, MiMedx Group, Joseph H. Capper",
+          "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000101/0001376339-26-000101-index.htm"
         }
       ]
     },
@@ -616,20 +670,6 @@
       ]
     },
     {
-      "company": "Prelude Therapeutics",
-      "ticker": "PRLD",
-      "who": "David P. Bonita, director",
-      "what": "Bought 2,000,000 shares at $4.00 on Dec 21, about $8.0 million",
-      "date": "2026-12-21",
-      "detail": "OrbiMed Advisors, a large healthcare investor also listed as a director, reported a purchase of the same size, price and date in its own filing, so the two filings may describe one block of shares rather than $16 million. It is by far the largest director purchase in that day's filings.",
-      "sources": [
-        {
-          "name": "Finviz, Latest insider trading (Form 4 filings of Dec 23, 2026)",
-          "url": "https://finviz.com/insidertrading"
-        }
-      ]
-    },
-    {
       "company": "Golar LNG",
       "ticker": "GLNG",
       "who": "Karl Fredrik Staubo, CEO",
@@ -640,6 +680,20 @@
         {
           "name": "GuruFocus, Golar LNG (GLNG) CEO Karl Staubo buys 15,000 shares, Dec 23, 2026",
           "url": "https://www.gurufocus.com/news/9269801/golar-lng-glng-ceo-karl-staubo-buys-15000-shares"
+        }
+      ]
+    },
+    {
+      "company": "Prelude Therapeutics",
+      "ticker": "PRLD",
+      "who": "David P. Bonita, director",
+      "what": "Bought 2,000,000 shares at $4.00 on Dec 21, about $8.0 million",
+      "date": "2026-12-21",
+      "detail": "OrbiMed Advisors, a large healthcare investor also listed as a director, reported a purchase of the same size, price and date in its own filing, so the two filings may describe one block of shares rather than $16 million. It is by far the largest director purchase in that day's filings.",
+      "sources": [
+        {
+          "name": "Finviz, Latest insider trading (Form 4 filings of Dec 23, 2026)",
+          "url": "https://finviz.com/insidertrading"
         }
       ]
     },
@@ -1398,20 +1452,6 @@
         {
           "name": "ShareSEER, The Insider Brief, Nov 24, 2026",
           "url": "https://shareseer.substack.com/p/copy-the-insider-brief-transactions-8a8"
-        }
-      ]
-    },
-    {
-      "company": "BrightSpire Capital",
-      "ticker": "BRSP",
-      "who": "Michael Mazzei, CEO",
-      "what": "Bought 309,113 shares at about $3.11-$3.28, about $1.0 million",
-      "date": "2026-11-16",
-      "detail": "He bought 80,650 shares on Nov 13 and 228,463 on Nov 16, according to an SEC Form 4. The commercial real estate lender's stock was at $3.27, near its 52-week low of $3.05 and down 38% over six months.",
-      "sources": [
-        {
-          "name": "Investing.com, Top insider buys and sells disclosed for Monday, Nov 17, 2026",
-          "url": "https://za.investing.com/news/stock-market-news/top-insider-buys-and-sells-disclosed-for-monday-93CH-4581087"
         }
       ]
     }

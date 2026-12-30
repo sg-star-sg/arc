@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "assets": [
     {
       "id": "gold",
@@ -13,17 +13,17 @@
         "code": "XAU"
       },
       "context": {
-        "value": "about $3,615/oz",
-        "label": "Gold, early Dec 28, 2026 (-0.9%)",
-        "detail": "Gold slipped at the start of the final week of 2026 and is near $3,600, more than a third below its January record above $5,500 and on course for its worst year since 2013. Fed hikes to 4.00%-4.25% and a 10-year yield around 5% have raised the cost of holding a metal that pays no interest.",
+        "value": "$3,553.50/oz",
+        "label": "Gold, Dec 29, 2026 (-1.38%)",
+        "detail": "Gold slipped again as Treasury yields above 5% and a firm dollar raised the cost of holding a metal that pays no interest. Quotes differed during the day; Kitco's morning price was about $3,598.",
         "sources": [
           {
-            "name": "Morgan Downey's Commodity News, Monday, December 28, 2026",
-            "url": "https://commoditynews.morgandowney.com/news"
+            "name": "Motley Fool, Stock market today, Dec. 29: Nasdaq slides as Micron leads tech sell-off and Treasury yields rise",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
           },
           {
-            "name": "Mitrade (BeInCrypto), Why Wall Street's gold prediction went wrong in 2026, Dec 28, 2026",
-            "url": "https://www.mitrade.com/au/insights/commodity-analysis/precious-metal/beincrypto-XAUUSD-202612280954"
+            "name": "Eurasia Business News, Stock market today, Dec 29, 2026: Treasury yields rise and stocks slip as the Santa rally stalls",
+            "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/"
           }
         ]
       }
@@ -155,17 +155,17 @@
       "unit": "Yield, %",
       "what": "The interest rate the US government pays to borrow for ten years. It sets the tone for mortgage rates and for how much investors pay for stocks.",
       "context": {
-        "value": "about 5.04%",
-        "label": "US 10-year Treasury yield, close Dec 28, 2026",
-        "detail": "Yields barely moved on the Cuba strike, then rose toward 5.1% early Dec 29 after weak demand at Monday's $69 billion 2-year and $70 billion 5-year note auctions, before easing to about 5.06%. The Fed's December meeting minutes are due Dec 30.",
+        "value": "about 5.06%",
+        "label": "US 10-year Treasury yield, Dec 29, 2026",
+        "detail": "Yields briefly topped 5.1%, the highest since Nov 19, after weak demand at this week's 2-year and 5-year note sales; Tuesday's $44 billion 7-year note sold at 4.985%, well above November's 4.708%. The Fed's minutes from its December rate hike are due Dec 30.",
         "sources": [
           {
-            "name": "Motley Fool, Stock market today, Dec. 28: stocks slip as tensions with Cuba and new AI chip export curbs weigh on tech",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+            "name": "Motley Fool, Stock market today, Dec. 29: Nasdaq slides as Micron leads tech sell-off and Treasury yields rise",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
           },
           {
-            "name": "StockTitan, Stock Market Today Live, December 29, 2026",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+            "name": "Eurasia Business News, Stock market today, Dec 29, 2026: Treasury yields rise and stocks slip as the Santa rally stalls",
+            "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/"
           }
         ]
       }
@@ -254,21 +254,17 @@
       "unit": "Index points",
       "what": "500 large US companies weighted by size. The benchmark most US investors measure themselves against.",
       "context": {
-        "value": "7,418.97",
-        "label": "S&P 500 close, Dec 28, 2026 (-0.16%)",
-        "detail": "Stocks dipped only slightly after US strikes on Cuba and a new law tightening AI chip exports to China; chip stocks recovered from early losses. The index is up about 8.4% for 2026 with three trading days left.",
+        "value": "7,393.40",
+        "label": "S&P 500 close, Dec 29, 2026 (-0.35%)",
+        "detail": "Stocks fell for a second day in thin holiday trading as chip stocks sold off and the 10-year Treasury yield rose to about 5.06%. Utilities and industrials held up best; communication services lagged.",
         "sources": [
           {
-            "name": "AP via Yahoo Finance, How major US stock indexes fared Monday 12/28/2026",
-            "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+            "name": "Motley Fool, Stock market today, Dec. 29: Nasdaq slides as Micron leads tech sell-off and Treasury yields rise",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
           },
           {
-            "name": "Motley Fool, Stock market today, Dec. 28: stocks slip as tensions with Cuba and new AI chip export curbs weigh on tech",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
-          },
-          {
-            "name": "Babypips, Daily financial and forex market recap, Dec 28, 2026",
-            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+            "name": "Eurasia Business News, Stock market today, Dec 29, 2026: Treasury yields rise and stocks slip as the Santa rally stalls",
+            "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/"
           }
         ]
       }
@@ -281,21 +277,17 @@
       "unit": "Index points",
       "what": "Heavy in technology and AI companies, so it moves more than the S&P 500.",
       "context": {
-        "value": "25,090.63",
-        "label": "Nasdaq Composite close, Dec 28, 2026 (-0.38%)",
-        "detail": "Tech led the decline after Trump said he would let the Export Controls Modernization Act become law without his signature and China threatened countermeasures; Nvidia fell early but chip funds ended slightly higher. The Nasdaq is up about 8% for the year.",
+        "value": "24,936.33",
+        "label": "Nasdaq Composite close, Dec 29, 2026 (-0.61%)",
+        "detail": "Micron fell 4.54% to $712.35 on concerns that memory chip price increases are slowing, pulling down other AI chip stocks such as Nvidia, AMD and Astera Labs. Cisco rose 2.08% to a record on AI networking demand.",
         "sources": [
           {
-            "name": "AP via Yahoo Finance, How major US stock indexes fared Monday 12/28/2026",
-            "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+            "name": "Motley Fool, Stock market today, Dec. 29: Nasdaq slides as Micron leads tech sell-off and Treasury yields rise",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
           },
           {
-            "name": "Motley Fool, Stock market today, Dec. 28: stocks slip as tensions with Cuba and new AI chip export curbs weigh on tech",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
-          },
-          {
-            "name": "Babypips, Daily financial and forex market recap, Dec 28, 2026",
-            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+            "name": "Eurasia Business News, Stock market today, Dec 29, 2026: Treasury yields rise and stocks slip as the Santa rally stalls",
+            "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/"
           }
         ]
       }
@@ -308,17 +300,13 @@
       "unit": "Index points",
       "what": "Europe's best-known index of 40 large German companies, many of them exporters and industrial firms.",
       "context": {
-        "value": "658.29",
-        "label": "Stoxx Europe 600 close, Dec 24, 2026 (+0.19%)",
-        "detail": "European stocks edged higher in a shortened Christmas Eve session after the US and China extended their trade truce through July 2027.",
+        "value": "26,454.58",
+        "label": "DAX close, Dec 28, 2026 (+0.57%; Stoxx Europe 600 661.52, +0.44%)",
+        "detail": "European stocks rose as investors returned from the Christmas break despite US strikes on Cuba and new US limits on AI chip exports. German markets are closed Dec 30 and Dec 31 and reopen in January.",
         "sources": [
           {
-            "name": "Kitco, Gold and silver gain, US dollar eases, equities rally in Christmas Eve trading, Dec 24, 2026",
-            "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"
-          },
-          {
-            "name": "AP via ClickOnDetroit, Shares fall in Japan and China after US stocks finish a second straight winning week, Dec 25, 2026",
-            "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+            "name": "Anadolu Agency, European stocks close higher despite mounting geopolitical tensions, Dec 28, 2026",
+            "url": "https://aa.com.tr/en/europe/european-stocks-close-higher-despite-mounting-geopolitical-tensions/4173950"
           }
         ]
       }
