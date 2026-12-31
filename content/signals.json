@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-31-fed-minutes-neutral-rate",
+    "date": "2026-12-31",
+    "kind": "Signal",
+    "m": "economy",
+    "title": "Almost every Fed official expects more rate hikes, minutes show",
+    "stat": "3.4%",
+    "statLabel": "Fed officials' median estimate of the long-run interest rate, Dec 2026 (3.0% a year earlier)",
+    "body": "Minutes of the Fed's Dec 8-9 meeting, released Dec 30, show that almost all officials judged further increases in rates would likely be appropriate after they raised the range to 4.00%-4.25%, and a couple saw some merit in a half-point move instead of a quarter point. Most said progress toward the 2% inflation goal had stalled; the Fed's preferred core gauge was running at 3.4% in November. Several officials said they had raised their estimates of the neutral rate, and the median long-run rate in their projections is now 3.4%, up from 3.2% in September and 3.0% a year ago. The S&P 500 fell almost 1% on the day, the 10-year Treasury yield held near 5.06%, and futures still put about an 85% chance on another hike at the Jan 26-27 meeting.",
+    "why": "The neutral rate is the level where interest rates neither push the economy forward nor hold it back. If officials think it has risen, they believe today's rates are less of a brake than they look, and that rates may need to stay higher for longer, which keeps mortgages, car loans and business credit expensive and pays savers more on cash. When you plan a home purchase, a loan or a bond ladder, assume borrowing costs may not fall back to the levels of the 2010s.",
+    "lessons": [
+      "neutralrate",
+      "fomcvote",
+      "fedfutures"
+    ],
+    "sources": [
+      {
+        "name": "TheStreet Pro, Fed minutes: 'almost all' see more hikes, but they don't say when, Dec 30, 2026",
+        "url": "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when"
+      },
+      {
+        "name": "Reuters via Yahoo Finance, Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern, Dec 30, 2026",
+        "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-detail-debate-over-110136021.html"
+      },
+      {
+        "name": "StockAnalysis, Fed minutes show almost all officials saw more rate hikes ahead, with a couple open to larger moves, Dec 30, 2026",
+        "url": "https://stockanalysis.com/news/fed-minutes-december-2026/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-30-record-goods-trade-deficit",
     "date": "2026-12-30",
     "kind": "Signal",

@@ -4620,5 +4620,84 @@
         "url": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-hitachi-lifts-fy2026-outlook-after-record-q2-93CH-4936487"
       }
     ]
+  },
+  {
+    "ticker": "KTOS",
+    "name": "Kratos Defense & Security Solutions",
+    "country": "United States",
+    "sector": "Industrials",
+    "theme": "Drones, hypersonic test vehicles, small jet engines and rocket systems for defense",
+    "what": "Kratos makes lower-cost military hardware, including Valkyrie combat drones, target drones, small jet engines for missiles and drones, hypersonic and rocket test systems, microwave electronics and satellite ground systems.",
+    "past": {
+      "label": "Revenue, Q3 2025",
+      "value": "$347.6M",
+      "detail": "In the third quarter of 2025 Kratos had revenue of $347.6 million, operating income of $7.1 million, net income of $8.7 million and adjusted EBITDA of $30.8 million."
+    },
+    "current": {
+      "label": "Revenue, Q3 2026 (quarter to Sept 27, reported Nov 5, 2026)",
+      "value": "$471.8M",
+      "growth": 35.7,
+      "detail": "Revenue rose 35.7% to $471.8 million, or 23.2% excluding acquisitions. Government Solutions grew 52.5% to $397.2 million, led by Defense Rocket Systems (organic growth of 149.0%) and jet engines (27.1%), while Unmanned Systems fell to $74.6 million from $87.2 million, which had included a $16.1 million international Valkyrie shipment. Adjusted EBITDA rose to $50.9 million, a 10.8% margin, from $30.8 million, but on a GAAP basis Kratos had an operating loss of $4.9 million and a net loss of $0.2 million. Bookings were $1.037 billion, a book-to-bill of 2.2 to 1."
+    },
+    "future": {
+      "label": "Record backlog and company guidance (Nov 5, 2026)",
+      "value": "$2.65B backlog",
+      "detail": "Backlog reached a record $2.650 billion, up from $2.084 billion three months earlier, of which $2.067 billion is funded, and the bid pipeline is $15.5 billion. Kratos guides to 2026 revenue of $1.780-$1.810 billion and adjusted EBITDA of $176-$180 million, and gave a first 2027 forecast of $2.1-$2.2 billion in revenue and $230-$240 million in adjusted EBITDA, about 18-22% growth, with about 1,500 turbojet engine sales mostly in the second half and a Valkyrie production ramp through 2027."
+    },
+    "drivers": [
+      "Defense budgets shifting toward cheaper, mass-produced drones and missiles",
+      "Hypersonic and rocket test work, with Defense Rocket Systems up 149% organically in Q3",
+      "Small jet engines for drones and missiles, with up to 3,000 engines planned for production in 2027",
+      "A record $2.65 billion backlog and a $15.5 billion bid pipeline"
+    ],
+    "risks": [
+      "Thin profits: Q3 had a GAAP operating loss, and the company says bid and staffing investments are hurting margins and free cash flow",
+      "Cash burn: free cash flow was negative $29.4 million in Q3 and is guided at negative $110-$120 million for 2026",
+      "Dilution: Kratos raised about $1.35 billion from new shares in the first nine months of 2026, and its share count rose to 188.8 million from 170.5 million",
+      "US budget delays: a continuing resolution is in force, and guidance assumes no government shutdown; a resolution running past March 31, 2027 would force a rethink",
+      "Parts shortages and cost increases, which the company flags as a risk"
+    ],
+    "watch": [
+      "Q4 and full-year 2026 results, expected late February 2027, when it will give 2027 cash flow guidance",
+      "Whether Unmanned Systems returns to growth as Valkyrie production ramps",
+      "Progress from GAAP losses toward operating profit",
+      "How long the federal continuing resolution lasts"
+    ],
+    "why": "Kratos is gaining as militaries buy more affordable drones, engines and hypersonic test systems: Q3 2026 revenue rose 35.7% and bookings were more than twice sales, lifting backlog to a record $2.65 billion. It has also set a 2027 forecast for about 18-22% more revenue.",
+    "expect": {
+      "company": [
+        "2026 revenue $1.780-$1.810 billion and adjusted EBITDA $176-$180 million (Nov 5, 2026)",
+        "Q4 2026 revenue $480-$510 million (Nov 5, 2026)",
+        "2027 revenue $2.1-$2.2 billion and adjusted EBITDA $230-$240 million, with Q1 2027 the lightest quarter (Nov 5, 2026)",
+        "Capital spending to continue at least through 2027 (Nov 5, 2026)"
+      ],
+      "analysts": [
+        "Q3 revenue was in line with consensus of $473.7 million, while organic growth was below expectations (StockStory)"
+      ]
+    },
+    "scenarios": {
+      "bull": "Valkyrie, engine and hypersonic programs move into full-rate production, the backlog converts on schedule and margins rise as promised for 2027.",
+      "base": "Revenue grows within the company's 2027 range, but heavy investment keeps GAAP profits and free cash flow thin.",
+      "bear": "Budget delays or a shutdown push out contracts, parts shortages raise costs, and the company has to raise more money from shareholders."
+    },
+    "updated": "2026-12-31",
+    "radar": {
+      "added": "2026-12-31",
+      "why": "Kratos reported Q3 2026 revenue up 35.7% with bookings of $1.04 billion, more than twice sales, lifting its backlog to a record $2.65 billion. It forecast 18-22% revenue growth in 2027 as drone, jet engine and hypersonic programs ramp up."
+    },
+    "sources": [
+      {
+        "name": "Kratos, Third quarter 2026 financial results (Form 8-K Exhibit 99.1), Nov 5, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001069258/000106925826000085/ktos202609278kexhibit991.htm"
+      },
+      {
+        "name": "GlobeNewswire via Morningstar, Kratos reports third quarter 2026 financial results, Nov 5, 2026",
+        "url": "https://www.morningstar.com/news/globe-newswire/9871607/kratos-reports-third-quarter-2026-financial-results"
+      },
+      {
+        "name": "StockStory, Kratos posts Q3 2026 sales in line with estimates, quarterly revenue guidance slightly exceeds expectations",
+        "url": "https://stockstory.org/us/stocks/nasdaq/ktos/news/earnings/kratos-nasdaqktos-posts-q3-2026-sales-in-line-with-estimates-quarterly-revenue-guidance-slightly-exceeds-expectations"
+      }
+    ]
   }
 ]

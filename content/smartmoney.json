@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -321,6 +321,30 @@
     }
   ],
   "flows": [
+    {
+      "title": "Bitcoin ETFs drew $449 million in three sessions after Christmas",
+      "stat": "+$449M",
+      "statLabel": "Net flows into US spot bitcoin ETFs, Dec 23, 24 and 28, 2026 (Farside data)",
+      "detail": "The 12 funds took in $20 million on Dec 23, $282 million on Christmas Eve and $148 million on Dec 28. BlackRock's IBIT and Fidelity's FBTC drew $486 million together and were the only funds with inflows every day; the other ten lost $37 million combined.",
+      "sources": [
+        {
+          "name": "CryptoSlate, Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day, Dec 29, 2026",
+          "url": "https://cryptoslate.com/bitcoin-etfs-drew-449-million-in-three-trading-days-but-only-two-funds-saw-inflows-every-day/"
+        }
+      ]
+    },
+    {
+      "title": "US stock funds drew their biggest inflow in five weeks as cash left money funds",
+      "stat": "+$54.39B",
+      "statLabel": "Net flows into global equity funds, week to Dec 23, 2026 (LSEG Lipper)",
+      "detail": "US equity funds took in $34.45 billion, European funds $8.55 billion and Asian funds $1.07 billion, while money market funds lost $46.53 billion. Sector funds lost $9.36 billion, including $5.22 billion from technology, and bond funds lost money for a ninth week. Gold and precious metals funds drew $1.7 billion.",
+      "sources": [
+        {
+          "name": "Reuters via The Star, Global equity funds draw largest weekly inflow in five weeks, Dec 28, 2026",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/28/global-equity-funds-draw-largest-weekly-inflow-in-five-weeks"
+        }
+      ]
+    },
     {
       "title": "Money market funds rose to about $8.08 trillion as savers added cash",
       "stat": "$8.08T",

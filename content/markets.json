@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "assets": [
     {
       "id": "gold",
@@ -109,17 +109,13 @@
       "unit": "US$ per barrel (futures)",
       "what": "The global oil benchmark. Moves with supply decisions by OPEC+, conflict in the Gulf, and demand from China and the US.",
       "context": {
-        "value": "about $91.12/bbl",
-        "label": "Brent crude (February contract), early Dec 28, 2026 (+0.4%)",
-        "detail": "Brent edged up at the start of the final week of 2026, holding around $91, as markets weighed Middle East energy supply risks and trade policy. US WTI was about $81.20.",
+        "value": "above $90",
+        "label": "Brent crude, Dec 29, 2026",
+        "detail": "Drone strikes in the Strait of Hormuz kept Brent above $90 a barrel in thin holiday trading; attacks on ships reached 43 in December by Dec 29, the most in any month of 2026. The US strike on Cuba had little effect on prices.",
         "sources": [
           {
-            "name": "Morgan Downey's Commodity News, Monday, December 28, 2026",
-            "url": "https://commoditynews.morgandowney.com/news"
-          },
-          {
-            "name": "Trading Economics, Week ahead - Dec 28th, Dec 24, 2026",
-            "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+            "name": "OilPrice.com, Hormuz tensions keep Brent above $90 into year-end, Dec 29, 2026",
+            "url": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html"
           }
         ]
       }
@@ -156,16 +152,16 @@
       "what": "The interest rate the US government pays to borrow for ten years. It sets the tone for mortgage rates and for how much investors pay for stocks.",
       "context": {
         "value": "about 5.06%",
-        "label": "US 10-year Treasury yield, Dec 29, 2026",
-        "detail": "Yields briefly topped 5.1%, the highest since Nov 19, after weak demand at this week's 2-year and 5-year note sales; Tuesday's $44 billion 7-year note sold at 4.985%, well above November's 4.708%. The Fed's minutes from its December rate hike are due Dec 30.",
+        "label": "US 10-year Treasury yield, Dec 30, 2026",
+        "detail": "The yield held near 5.06% after the Fed's minutes showed almost all officials expect more hikes and several have raised their estimate of the neutral rate. It rose from 4.92% to 5.07% between the Dec 9 hike and Dec 29, while the 2-year yield climbed to 4.85%, after a weak $44 billion 7-year note auction.",
         "sources": [
           {
-            "name": "Motley Fool, Stock market today, Dec. 29: Nasdaq slides as Micron leads tech sell-off and Treasury yields rise",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+            "name": "Reuters via Yahoo Finance, Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern, Dec 30, 2026",
+            "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-detail-debate-over-110136021.html"
           },
           {
-            "name": "Eurasia Business News, Stock market today, Dec 29, 2026: Treasury yields rise and stocks slip as the Santa rally stalls",
-            "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/"
+            "name": "TheStreet Pro, Fed minutes: 'almost all' see more hikes, but they don't say when, Dec 30, 2026",
+            "url": "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when"
           }
         ]
       }
@@ -254,17 +250,17 @@
       "unit": "Index points",
       "what": "500 large US companies weighted by size. The benchmark most US investors measure themselves against.",
       "context": {
-        "value": "7,393.40",
-        "label": "S&P 500 close, Dec 29, 2026 (-0.35%)",
-        "detail": "Stocks fell for a second day in thin holiday trading as chip stocks sold off and the 10-year Treasury yield rose to about 5.06%. Utilities and industrials held up best; communication services lagged.",
+        "value": "+8% YTD",
+        "label": "S&P 500, year to date through Dec 29, 2026 close of 7,393.40",
+        "detail": "The index fell almost 1% on Dec 30 after the Fed's minutes showed almost all officials see more rate hikes ahead, adding to two days of Big Tech losses. With one session left in 2026 it was up about 8% for the year, behind the Russell 2000's 8.2%.",
         "sources": [
           {
-            "name": "Motley Fool, Stock market today, Dec. 29: Nasdaq slides as Micron leads tech sell-off and Treasury yields rise",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+            "name": "AP via La Nación, How major US stock indexes fared Tuesday, 12/29/2026",
+            "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12292026-nid29122026/"
           },
           {
-            "name": "Eurasia Business News, Stock market today, Dec 29, 2026: Treasury yields rise and stocks slip as the Santa rally stalls",
-            "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/"
+            "name": "Reuters via Yahoo Finance, Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern, Dec 30, 2026",
+            "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-detail-debate-over-110136021.html"
           }
         ]
       }
@@ -277,17 +273,17 @@
       "unit": "Index points",
       "what": "Heavy in technology and AI companies, so it moves more than the S&P 500.",
       "context": {
-        "value": "24,936.33",
-        "label": "Nasdaq Composite close, Dec 29, 2026 (-0.61%)",
-        "detail": "Micron fell 4.54% to $712.35 on concerns that memory chip price increases are slowing, pulling down other AI chip stocks such as Nvidia, AMD and Astera Labs. Cisco rose 2.08% to a record on AI networking demand.",
+        "value": "+7.3% YTD",
+        "label": "Nasdaq Composite, year to date through Dec 29, 2026 close of 24,936.33",
+        "detail": "The Nasdaq lost 1% in the week to Dec 29 as chip and Big Tech shares slid, and tech-heavy funds fell again on Dec 30 after the Fed minutes. Higher expected rates weigh most on fast-growing companies whose profits lie further in the future.",
         "sources": [
           {
-            "name": "Motley Fool, Stock market today, Dec. 29: Nasdaq slides as Micron leads tech sell-off and Treasury yields rise",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+            "name": "AP via La Nación, How major US stock indexes fared Tuesday, 12/29/2026",
+            "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12292026-nid29122026/"
           },
           {
-            "name": "Eurasia Business News, Stock market today, Dec 29, 2026: Treasury yields rise and stocks slip as the Santa rally stalls",
-            "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/"
+            "name": "Stockcircle, Fed minutes: almost every official expects more rate hikes, and a couple wanted a bigger one, Dec 30, 2026",
+            "url": "https://stockcircle.com/feed/fed-minutes-almost-every-official-expects-more-rate-hikes-and-a-couple-wanted-a-ca501f28"
           }
         ]
       }

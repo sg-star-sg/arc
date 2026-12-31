@@ -2944,5 +2944,42 @@
         "url": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
       }
     ]
+  },
+  {
+    "id": "neutralrate",
+    "m": "economy",
+    "mod": "Reading the economy",
+    "title": "The neutral rate: the invisible speed limit behind every rate decision",
+    "added": "2026-12-31",
+    "layers": [
+      "The neutral rate is the interest rate at which a central bank's policy is neither pushing the economy faster nor holding it back. The New York Fed defines its real version, called r-star, as 'the real short-term interest rate expected to prevail when an economy is at full strength and inflation is stable.' Real means after subtracting inflation. Central bankers usually talk about the nominal version, the neutral rate plus their 2% inflation target. In the Fed's projections this shows up as the 'longer-run' federal funds rate, the level each official expects rates to settle at once shocks have passed. In December 2026 the median of those estimates was 3.4%, up from 3.2% in September and 3.0% a year earlier. Subtract the 2% inflation target and officials are implying a real neutral rate of about 1.4%. With the Fed's actual range at 4.00%-4.25%, policy sits somewhere around 0.6 to 0.9 percentage points above their median idea of neutral: tight, but less tight than the headline rate alone suggests.",
+      "No one can observe the neutral rate. It is inferred from how the economy behaves. The best-known method, the Laubach-Williams model, published since 2003 and now updated by the New York Fed along with a version covering the US, Canada and the euro area, looks at three things: real GDP, inflation and the Fed's rate. If the economy keeps growing faster than its potential and inflation creeps up while rates look high, the model concludes neutral must be higher than assumed; if the economy stalls even with low rates, neutral must be lower. Underneath sit two forces. One is the demand for money to invest: when companies want to build factories, data centers and power plants, they compete for savings and push up the rate that balances the market. The December 2026 Fed minutes noted that demand for data center inputs was driving up related prices. The other is the supply of savings: aging populations, cautious households and countries that save heavily push the rate down. Government borrowing adds to demand for savings, and faster productivity growth raises the return on new investment. Estimates move a lot. New York Fed research shows the real-time estimate was around 2.25% in the mid-2000s, fell by about 1.5 percentage points after the financial crisis to about 0.5% through the 2010s, and has crept up since the pandemic.",
+      "This matters because almost every decision you make about borrowing and investing quietly depends on it. If the neutral rate is higher than in the 2010s, then rates do not have to be very high to slow the economy, and they will not fall as far when the Fed eventually cuts. That changes the floor for mortgage rates, which follow the 10-year Treasury yield, the yield you can earn on cash and bonds, and the price investors pay for stocks, because future profits are discounted at a higher rate. It also explains a puzzle: an economy can keep growing with rates above 4% if neutral has risen, which is part of why several Fed officials raised their estimates in December. For a business owner, a higher neutral rate means the cost of capital, the hurdle any new project must clear, stays higher for years, so projects that only worked with cheap money need rethinking. For anyone waiting for 3% mortgages to come back, the neutral rate is the honest answer to how likely that is.",
+      "Treat the neutral rate as a range with wide error bands, not a number. Officials disagree with each other, models disagree with officials, and estimates are revised as new data arrive: the New York Fed's own research compares 'real-time' estimates with ones made later using revised data for exactly this reason. Three habits help. First, compare the Fed's actual rate with its median longer-run rate to judge how tight policy really is, rather than looking at the rate alone. Second, watch the direction: when the longer-run dot rises meeting after meeting, as it did through 2026, officials are telling you the destination for rates is moving up, which matters more for long-term loans and bond prices than any single hike. Third, look at the forces behind it, such as investment booms, government deficits and productivity, because they change slowly and tell you whether higher rates are a phase or the new normal.",
+      [
+        "What is the Fed's current rate range, and how far is it above or below the median longer-run rate in the latest projections?",
+        "Has the longer-run rate estimate risen, fallen or stayed the same over the last few meetings, and what reasons did officials give?",
+        "Would my plans, such as refinancing, buying a home or funding a business project, still work if rates never fell back below 4%?",
+        "Which forces in the economy right now, like investment booms, deficits or productivity, could be pushing the neutral rate up or down?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Federal Reserve Bank of New York, Measuring the Natural Rate of Interest",
+        "url": "https://www.newyorkfed.org/research/policy/rstar"
+      },
+      {
+        "name": "Liberty Street Economics (New York Fed), Comparing apples to apples: synthetic real-time estimates of r-star, Mar 3, 2025",
+        "url": "https://libertystreeteconomics.newyorkfed.org/2025/03/comparing-apples-to-apples-synthetic-real-time-estimates-of-r-star/"
+      },
+      {
+        "name": "TheStreet Pro, Fed minutes: 'almost all' see more hikes, but they don't say when, Dec 30, 2026",
+        "url": "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when"
+      },
+      {
+        "name": "StockAnalysis, Fed minutes show almost all officials saw more rate hikes ahead, with a couple open to larger moves, Dec 30, 2026",
+        "url": "https://stockanalysis.com/news/fed-minutes-december-2026/"
+      }
+    ]
   }
 ]
