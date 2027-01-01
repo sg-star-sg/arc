@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "funds": [
     {
       "name": "Berkshire Hathaway",
@@ -1406,76 +1406,6 @@
         {
           "name": "Insider Flow, week of November 21-28, 2026 (Amber Voss, Substack)",
           "url": "https://amberallocates.substack.com/p/insider-flow-week-of-november-2128"
-        }
-      ]
-    },
-    {
-      "company": "Galaxy Digital",
-      "ticker": "GLXY",
-      "who": "Michael Novogratz, CEO",
-      "what": "Bought 501,913 shares at an average of $11.61, about $5.8 million",
-      "date": "2026-11-20",
-      "detail": "The purchase, filed Nov 25, raised his direct holding 66% to 1,261,913 shares, during a month when bitcoin ETFs had record outflows. Insiders across the market sold $39 for every $1 they bought in the week to Nov 27.",
-      "sources": [
-        {
-          "name": "Unusual Whales, Insider buying: Galaxy Digital and Kodiak CEOs buy shares, Nov 27, 2026",
-          "url": "https://unusualwhales.com/news/insider-buying-ceos-galaxy-digital-kodiak-hornbeck-week-2026-11-27"
-        }
-      ]
-    },
-    {
-      "company": "Hornbeck Offshore Services",
-      "ticker": "HOS",
-      "who": "Todd Hornbeck, President and CEO",
-      "what": "Bought 202,300 shares at an average of $5.02, about $1.0 million",
-      "date": "2026-11-20",
-      "detail": "Hornbeck runs offshore supply vessels for the oil and gas industry.",
-      "sources": [
-        {
-          "name": "Unusual Whales, Insider buying: Galaxy Digital and Kodiak CEOs buy shares, Nov 27, 2026",
-          "url": "https://unusualwhales.com/news/insider-buying-ceos-galaxy-digital-kodiak-hornbeck-week-2026-11-27"
-        }
-      ]
-    },
-    {
-      "company": "Palantir Technologies",
-      "ticker": "PLTR",
-      "who": "Peter Thiel, director and co-founder",
-      "what": "Bought 850,100 Class A shares at about $142.91-$144.61, about $122 million",
-      "date": "2026-11-20",
-      "detail": "The shares are held through PLTR Holdings II LLC, of which he is the sole beneficial owner. In the same filings other executives sold shares under pre-set 10b5-1 plans. A purchase this size shows conviction from someone who knows the company well; it does not show the stock is cheap.",
-      "sources": [
-        {
-          "name": "Investing.com, Tuesday insider moves: Palantir, Sonida, Slide Insurance top the list, Nov 25, 2026",
-          "url": "https://www.investing.com/news/stock-market-news/tuesday-insider-moves-palantir-sonida-slide-insurance-top-the-list-93CH-5050882"
-        }
-      ]
-    },
-    {
-      "company": "Bunge Global",
-      "ticker": "BG",
-      "who": "Christopher Mahoney, director",
-      "what": "Bought 12,500 shares at $92.29-$93.36, about $1.16 million",
-      "date": "2026-11-20",
-      "detail": "He bought 7,500 shares on Nov 19 and 5,000 on Nov 20. Bunge processes and trades grains and oilseeds, a business driven by crop prices and crushing margins.",
-      "sources": [
-        {
-          "name": "ShareSEER, The Insider Brief, Nov 24, 2026",
-          "url": "https://shareseer.substack.com/p/copy-the-insider-brief-transactions-8a8"
-        }
-      ]
-    },
-    {
-      "company": "Williams Companies",
-      "ticker": "WMB",
-      "who": "Robb E. Turner, director",
-      "what": "Bought 10,000 shares at $64.65, $646,500",
-      "date": "2026-11-20",
-      "detail": "After the purchase he owns 94,000 shares. Williams runs natural gas pipelines, which earn fees on volumes moved more than on gas prices.",
-      "sources": [
-        {
-          "name": "ShareSEER, The Insider Brief, Nov 24, 2026",
-          "url": "https://shareseer.substack.com/p/copy-the-insider-brief-transactions-8a8"
         }
       ]
     }

@@ -2981,5 +2981,38 @@
         "url": "https://stockanalysis.com/news/fed-minutes-december-2026/"
       }
     ]
+  },
+  {
+    "id": "tariffspread",
+    "m": "world",
+    "mod": "Commodities",
+    "title": "Tariff spreads: how one metal ends up with two prices",
+    "added": "2027-01-01",
+    "layers": [
+      "Copper is the same metal everywhere, yet it trades on three big exchanges: COMEX in New York, the London Metal Exchange (LME) and the Shanghai Futures Exchange. Normally their prices sit within the cost of shipping, insurance and financing between them, because traders buy in the cheap place and sell in the dear one until the gap closes. That trade is called arbitrage, and the gap is called the spread. A tariff breaks this: once metal entering one country pays an extra charge, the price inside that country can rise above the world price by up to the tariff plus the cost of getting metal there. On Dec 31, 2026, the day after the US announced a 15% tariff on refined copper, New York copper jumped as much as 18.6% while London rose only about 1%, and the US price ended the morning 8.6% above London.",
+      "Think of the spread as having a ceiling and a floor. The ceiling is the landed cost of new imports: the world price, plus freight and insurance, plus the tariff. If the US price went above that, importers would ship in more until it fell. The floor is set by metal already inside the country, which pays no tariff. If warehouses are full, holders compete to sell, and the premium stays well below the full tariff. That is what happened this time: after more than a year of traders shipping metal into the US ahead of possible tariffs, US refined stocks were estimated at about 1.7 million tonnes in December 2026 (CRU), and the spread priced only part of the 15% duty. Timing matters too. The US tariff doubles to 30% in 2028, so every tonne brought in during 2027 avoids a higher charge later; ING's Ewa Manthey said this 'will encourage traders to keep moving metal into the US.' Front-running like this pulls imports forward, swells inventories and can temporarily hold the domestic premium down, and the reverse happens when a tariff is cancelled or narrowed: metal stockpiled for a premium that vanishes has to be sold, and the domestic price can collapse in a day, as New York copper did in July 2025 when refined copper was left out of that year's tariff.",
+      "Who wins and loses depends on which price each party is tied to. A US mine or refiner whose contracts reference the New York price gets the premium on every pound it sells, even though its costs did not change, which is why Freeport-McMoRan jumped about 12.5% on the news. Owners of metal already in US warehouses get a windfall. US buyers, such as wire and cable makers, plumbing suppliers, homebuilders and electrical contractors, pay more, and building construction used 42% of US copper in 2025. Producers outside the US can lose a customer or have to accept a lower price to sell elsewhere, and non-US buyers can end up with less supply: as Manthey put it, tariffs 'won't create more copper. They will redistribute existing supply.' The government's aim is different again: the proclamation says US refining must grow faster to cut reliance on imports. A durable premium is the signal meant to pay for new refineries, but building one takes years, so for a long while the main effect is a transfer from domestic buyers to domestic sellers and holders of stock.",
+      "When a tariff lands on a traded commodity, do not look only at the headline price. Ask which contract the price you pay or receive is tied to, how far the domestic premium could go (up to the tariff plus shipping) and what is holding it below that (usually inventory already inside the border). Watch the spread, not just the level: a wide and stable spread means the market believes the tariff will last; a spread that jumps and then collapses means stockpiles or doubts about the policy are winning. For a company, the spread can turn into a sudden profit or cost that has nothing to do with how well it is run, so read earnings for how much of the gain came from the premium, and whether it can last once stockpiles run down or the policy changes.",
+      [
+        "Is the price I pay or receive tied to the domestic contract or the world contract?",
+        "How large is the gap between the two prices, compared with the tariff plus shipping costs?",
+        "How much of the commodity is already stockpiled inside the border, and how fast is it being used?",
+        "Could the tariff be raised, lowered or waived, and what would that do to stockpiled inventory?"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "The White House, Further Strengthening Actions Taken to Adjust Imports of Copper into the United States, Dec 30, 2026",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+      },
+      {
+        "name": "Reuters via Business Recorder, Copper surges on Trump tariffs as more metal due to move to US, Dec 31, 2026",
+        "url": "https://www.brecorder.com/news/40456191/copper-surges-on-trump-tariffs-as-more-metal-due-to-move-to-us"
+      },
+      {
+        "name": "Al Jazeera, Trump announces 15 percent tariff on copper imports to US, Jan 1, 2027",
+        "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
+      }
+    ]
   }
 ]

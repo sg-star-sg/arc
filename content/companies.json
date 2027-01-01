@@ -4699,5 +4699,83 @@
         "url": "https://stockstory.org/us/stocks/nasdaq/ktos/news/earnings/kratos-nasdaqktos-posts-q3-2026-sales-in-line-with-estimates-quarterly-revenue-guidance-slightly-exceeds-expectations"
       }
     ]
+  },
+  {
+    "ticker": "SCCO",
+    "name": "Southern Copper",
+    "country": "Mexico",
+    "sector": "Materials",
+    "theme": "Copper mining and refining in Mexico and Peru, with a large project pipeline",
+    "what": "Southern Copper, controlled by Grupo Mexico, mines, smelts and refines copper in Mexico and Peru and also produces molybdenum, zinc and silver as by-products.",
+    "past": {
+      "label": "Net sales, Q3 2025",
+      "value": "$3.38B",
+      "detail": "In the third quarter of 2025 Southern Copper had net sales of $3,377.3 million, net income of $1,107.6 million and adjusted EBITDA of $1,975.4 million, a 58.5% margin."
+    },
+    "current": {
+      "label": "Net sales, Q3 2026 (reported Oct 20, 2026)",
+      "value": "$4.70B",
+      "growth": 39.1,
+      "detail": "Net sales rose 39.1% to a record $4,696.6 million and net income rose 62.7% to $1,801.8 million, as the LME copper price averaged $6.41 a pound, up 44.4%, and silver, molybdenum and zinc also rose. Adjusted EBITDA reached a record $3,040.2 million, a 64.7% margin. Mined copper output slipped 1.1% to 232,396 tonnes on lower ore grades in Peru, but by-product credits pushed cash cost net of by-products down to about 9.5 cents a pound from 42.0 cents. For the first nine months, sales rose 38.6% to $13.24 billion."
+    },
+    "future": {
+      "label": "Announced capital program (Oct 20, 2026)",
+      "value": "$15B+ this decade",
+      "detail": "The company says its capital program for this decade exceeds $15 billion. Tia Maria in Peru, a 120,000-tonne-a-year copper cathode project that was 49.6% complete at Sept 30, is expected to start operating in the first half of 2028; El Pilar in Mexico is due to start construction in Q1 2027 and produce from the second half of 2029. With those two, it says output will pass one million tonnes, and later Peruvian projects (Los Chancas, Michiquillay, the Cuajone expansion) support a stated goal of 1.6 million tonnes."
+    },
+    "drivers": [
+      "Copper prices, with the LME average up 44.4% year over year in Q3 2026",
+      "By-product metals (silver, molybdenum, zinc) that cut its net cash cost to near zero",
+      "Growing smelting and refining output, up 17.8% and 16.1% in Q3",
+      "A new 15% US tariff on refined copper from Jan 1, 2027, which lifts the US price over the world price"
+    ],
+    "risks": [
+      "Falling ore grades in Peru, which cut mined output 2.9% in the first nine months",
+      "Permits and local opposition in Peru, plus illegal miners around Los Chancas",
+      "Mexican projects such as El Arco depend on government action, including power connections",
+      "Earnings swing with metal prices, which are cyclical",
+      "A US tariff can redirect trade flows and could be changed or waived"
+    ],
+    "watch": [
+      "Q4 and full-year 2026 results, expected in late January or early February 2027",
+      "Whether Tia Maria stays on track for first half 2028",
+      "Whether mined copper output returns to growth",
+      "How the COMEX premium over London copper behaves under the new tariff"
+    ],
+    "why": "Southern Copper's Q3 2026 sales rose 39.1% to a record $4.70 billion and its adjusted EBITDA margin reached 64.7%, as higher copper and silver prices fell almost straight to profit. It is also one of the few large producers with new mines under construction, aiming to pass one million tonnes a year.",
+    "expect": {
+      "company": [
+        "Tia Maria start of operations expected in the first half of 2028 (Oct 20, 2026)",
+        "El Pilar construction to begin Q1 2027, production in the second half of 2029 (Oct 20, 2026)",
+        "Capital program for this decade above $15 billion (Oct 20, 2026)"
+      ],
+      "analysts": [
+        "ING's Ewa Manthey expects US copper prices to command a higher premium over London prices in the short term after the tariff (Reuters, Dec 31, 2026)"
+      ]
+    },
+    "scenarios": {
+      "bull": "Copper and silver prices stay high, Tia Maria starts on schedule, and output grows toward the one-million-tonne mark.",
+      "base": "Output stays roughly flat until new projects start, and profits move mostly with metal prices.",
+      "bear": "Metal prices fall back, Peruvian permits or protests delay projects, and lower grades keep shrinking output."
+    },
+    "updated": "2027-01-01",
+    "radar": {
+      "added": "2027-01-01",
+      "why": "Southern Copper posted record Q3 2026 sales of $4.70 billion, up 39.1%, with a 64.7% adjusted EBITDA margin. A new 15% US tariff on refined copper took effect on Jan 1, 2027, pushing US copper to a premium over the world price."
+    },
+    "sources": [
+      {
+        "name": "Southern Copper, Third quarter and nine months 2026 results (Form 8-K Exhibit 99.1), Oct 20, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001001838/000110465926117588/scco-ex99d1.htm"
+      },
+      {
+        "name": "Shanghai Metals Market, Southern Copper 2026 Q3 output falls 1.1% to 232,396 tonnes, Oct 22, 2026",
+        "url": "https://news.metal.com/newscontent/104173689-southern-copper-2026-q3-output-falls-11-qoq-to-232396-tonnes"
+      },
+      {
+        "name": "Reuters via Business Recorder, Copper surges on Trump tariffs as more metal due to move to US, Dec 31, 2026",
+        "url": "https://www.brecorder.com/news/40456191/copper-surges-on-trump-tariffs-as-more-metal-due-to-move-to-us"
+      }
+    ]
   }
 ]
